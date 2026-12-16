@@ -1,0 +1,11 @@
+loaded 475 stations, 16953 trips (2 days), 461618 connections in 1.105s
+hand seed: 24:02:00 (first train 02:42:00), 46 legs kept
+greedy: 8 complete routes, best 24:02:00, median 24:02:00 (3s)
+  [   0s] worker 0 new best 23:42:00 (45 legs)
+  [   0s] worker 0 new best 22:27:30 (41 legs)
+annealing evals: 67000
+station-order seed decodes to 25:27:30
+perm annealing evals: ~0
+
+BEST ROUTE: 25:27:30  (first train 03:02:00, last new station +1 04:29:30), 475/475 stations, ~28.8 km on foot
+wrote swarm/sa8/nv1-shiftstart_1.json

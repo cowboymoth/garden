@@ -1,0 +1,93 @@
+# nv1-late: Nov structure, 23:07:30 verified. Base = mo_final (Percepta Nov reconstruction) + leader's opening (A FR->Beach 67, run to Rockaway Park, T0 02:20)
+# + D Grand St->7 Av / N 57 St-7 Av->96 St swap (cascade: 145 St 17:20 -> B 17:23 ... W reaches Ditmars 22:56 for the 22:59 late N)
+# + tail: N 22:59 ->36 St, D 00:01 West End ->Bay 50, run 86 St, N Sea Beach north ->36 St, R 01:16 ->Bay Ridge-95 St 01:29:30
+# Reconstruction of Mo Abdelhamid's Nov 17-18 2026 record (21:14:42), Percepta route policy.
+#
+# No public source gives Mo's own station-by-station log. What IS public:
+#   [MAY]  Percepta's published model route ("best", SUBWAY_DATA in their stack page,
+#          replayed on 2026-05-26, 21:31:55 in their model). Their own policy, not Mo's day.
+#   [NOV]  Facts from the November runs in the blog / animations:
+#          - Sina (Nov 16) took the GS Grand Central -> Times Sq, then the N/Q express down
+#            Broadway (34 St, 14 St, Canal N/Q), skipping 28/23/8 St/Prince/Canal R-W.
+#          - ~11pm Manhattan-bound N at Astoria-Ditmars, late-night local, 34 stops on one
+#            train (= Ditmars -> 59 St Brooklyn). Sina finished at Bay Ridge-95 St, ~1am.
+#          - Sina rode the 6 south from Pelham Bay Park (Zerega Av skip incident).
+#          - A runner at W 8 St-NY Aquarium had "Plan: Manhattan-bound F".
+#          - Nov 24 route plan: Lower Manhattan R stops + whole 4 Av local were new on the
+#            late N (so the daytime R 95 St -> Lex/59 ride of the May route is gone).
+# Labels: KNOWN-MAY = leg in Percepta's published May route; KNOWN-NOV = sourced Nov fact
+# (for Sina/the route plan; assumed to hold for Mo); INFERRED = my choice.
+# T0: Mo's start time is not public. 02:00 (first A 02:02) puts Ditmars at ~23:15, nearest the ~11pm anchor;
+# T0 02:30 or 03:15 gives the same 23:47:30 because the H shuttle gates the night.
+T0 02:20
+# --- Night: Rockaways, Lefferts, A local to Manhattan (KNOWN-MAY) ---
+A | [H11] | [H06]
+H | [H15] | [H04]
+A | Broad Channel | Rockaway Blvd
+A | Ozone Park-Lefferts Blvd | Euclid Av
+A | Euclid Av | Chambers St
+# --- Brooklyn IRT + Franklin shuttle + L (KNOWN-MAY) ---
+3 | Park Place | Franklin Av-Medgar Evers College
+2 | Franklin Av-Medgar Evers College | Flatbush Av-Brooklyn College
+2 | Flatbush Av-Brooklyn College | Franklin Av-Medgar Evers College
+FS | Franklin Av | Botanic Garden
+3 | Franklin Av-Medgar Evers College | Crown Hts-Utica Av
+3 | Crown Hts-Utica Av | New Lots Av
+L | Canarsie-Rockaway Pkwy | 8 Av
+# --- 6 Av / 63 St / Queens Blvd, Jamaica, J, M (KNOWN-MAY; W 4 St [D20] boarding INFERRED for our split complex) ---
+M | [D20] | Forest Hills-71 Av
+F | Forest Hills-71 Av | Jamaica-179 St
+F | Jamaica-179 St | Parsons Blvd
+E | Jamaica Center-York College | Sutphin Blvd-Archer Av-JFK Airport
+E | Sutphin Blvd-Archer Av-JFK Airport | Jamaica-Van Wyck
+J | 121 St | Myrtle Av
+M | Myrtle Av | Middle Village-Metropolitan Av
+M | Middle Village-Metropolitan Av | Delancey St-Essex St
+J | Delancey St-Essex St | Broad St
+# --- 1 line, Inwood, 8 Av local (KNOWN-MAY) ---
+1 | South Ferry | Van Cortlandt Park-242 St
+1 | Van Cortlandt Park-242 St | 215 St
+A | Inwood-207 St | 168 St
+C | 168 St | 42 St-Port Authority Bus Terminal
+# --- Midtown/LIC/G/Lex, rearranged so the GS runs GC -> Times Sq into the Broadway express ---
+7 | Times Sq-42 St | 34 St-Hudson Yards
+# INFERRED (May route did 7 5 Av -> Hudson Yards after GS Times Sq -> GC)
+7 | 34 St-Hudson Yards | Court Sq
+# KNOWN-MAY
+G | Court Sq | Fulton St
+# KNOWN-MAY
+5 | Nevins St | Grand Central-42 St
+# INFERRED: May leg was 5 Nevins -> Brooklyn Bridge; extended to GC to reach the shuttle
+GS | Grand Central-42 St | Times Sq-42 St
+# KNOWN-NOV (Sina)
+Q | Times Sq-42 St | Coney Island-Stillwell Av
+# KNOWN-NOV: N/Q express from Times Sq; Q to Coney = KNOWN-MAY (Q Canal -> Coney)
+# --- Culver (KNOWN-MAY; W 8 St "Plan: Manhattan-bound F" = KNOWN-NOV) ---
+Q | Coney Island-Stillwell Av | W 8 St-NY Aquarium
+F | W 8 St-NY Aquarium | Broadway-Lafayette St
+D | [D22] | [D14]
+# INFERRED: West End (D) and Sea Beach (N) are NOT done here; the Nov 24 plan left exactly
+# 28 stations after the late N reached 36 St = R Bay Ridge (7) + Sea Beach (9) + West End (12).
+# --- 2 Av, Lenox, Concourse, White Plains Rd, Dyre, Pelham (KNOWN-MAY order) ---
+# INFERRED: how to get from Grand St to Lex/63 is left to the decoder (May route used the R, now night-only)
+Q | [R14] | [Q05]
+2 | 110 St-Malcolm X Plaza | 135 St
+3 | 135 St | Harlem-148 St
+B | [D13] | Bedford Park Blvd
+# INFERRED board at 145 St [D13] (split complex) instead of 155 St
+D | Bedford Park Blvd | Norwood-205 St
+4 | Woodlawn | 138 St-Grand Concourse
+4 | 138 St-Grand Concourse | [415]
+2 | [222] | Wakefield-241 St
+5 | Eastchester-Dyre Av | Morris Park
+6 | Pelham Bay Park | Brooklyn Bridge-City Hall
+# KNOWN-NOV (Sina: southbound 6 from Pelham Bay Park); KNOWN-MAY run Morris Park -> Pelham Bay Park
+# --- Evening: E Queens Blvd local, 7 to Flushing and back (KNOWN-MAY) ---
+E | World Trade Center | Jackson Hts-Roosevelt Av
+7 | 74 St-Broadway | Flushing-Main St
+7 | Flushing-Main St | [718]
+# --- Late night (ALT, INFERRED): stay on the local N to Coney (Sea Beach), D up the West End, R to 95 St ---
+N | [R01] | [R36]
+D | [R36] | [B23]
+N | [N10] | [R36]
+R | [R36] | [R45]

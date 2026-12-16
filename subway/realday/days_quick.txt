@@ -1,0 +1,9 @@
+# 8 training days for fast iteration (score on train before claiming a result)
+2026-11-03
+2026-11-06
+2026-11-10
+2026-11-13
+2026-11-17
+2026-11-20
+2026-12-01
+2026-12-03

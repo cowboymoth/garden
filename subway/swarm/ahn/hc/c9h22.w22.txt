@@ -1,0 +1,103 @@
+T0 01:30
+A | Far Rockaway-Mott Av | Broad Channel
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Rockaway Blvd | Ozone Park-Lefferts Blvd
+A | Rockaway Blvd | Inwood-207 St
+1 | Van Cortlandt Park-242 St | South Ferry
+6 | Brooklyn Bridge-City Hall | Pelham Bay Park
+5 | Morris Park | Eastchester-Dyre Av
+2 | Wakefield-241 St | [222]
+4 | 138 St-Grand Concourse | Woodlawn
+A | Broad Channel | Rockaway Blvd
+D | Norwood-205 St | Coney Island-Stillwell Av
+F | Coney Island-Stillwell Av | Jamaica-179 St
+E | Jamaica Center-York College | Jamaica-Van Wyck
+J | Sutphin Blvd-Archer Av-JFK Airport | Myrtle Av
+D | Norwood-205 St | Coney Island-Stillwell Av
+F | Coney Island-Stillwell Av | Church Av
+M | Middle Village-Metropolitan Av | Forest Hills-71 Av
+7 | 74 St-Broadway | Queensboro Plaza
+H | Broad Channel | Rockaway Park-Beach 116 St
+W | Astoria-Ditmars Blvd | Whitehall St-South Ferry
+F | Coney Island-Stillwell Av | Church Av
+A | 145 St | 34 St-Penn Station
+J | Broad St | Bowery
+2 | Park Place | Flatbush Av-Brooklyn College
+FS | Franklin Av | Botanic Garden
+J | Broad St | Bowery
+3 | Franklin Av-Medgar Evers College | New Lots Av
+1 | Van Cortlandt Park-242 St | South Ferry
+A | Broad Channel | Rockaway Blvd
+L | Canarsie-Rockaway Pkwy | 8 Av
+F | Coney Island-Stillwell Av | Church Av
+H | Broad Channel | Rockaway Park-Beach 116 St
+F | Coney Island-Stillwell Av | Jamaica-179 St
+GS | Times Sq-42 St | Grand Central-42 St
+L | Lorimer St | 8 Av
+H | Rockaway Park-Beach 116 St | Broad Channel
+D | Norwood-205 St | Coney Island-Stillwell Av
+2 | Franklin Av-Medgar Evers College | Flatbush Av-Brooklyn College
+7 | Grand Central-42 St | Court Sq
+A | Far Rockaway-Mott Av | Broad Channel
+G | Court Sq | Hoyt-Schermerhorn Sts
+5 | Nevins St | Borough Hall
+L | Lorimer St | 8 Av
+N | Queensboro Plaza | Astoria-Ditmars Blvd
+7 | 74 St-Broadway | Queensboro Plaza
+N | Astoria-Ditmars Blvd | Times Sq-42 St
+R | Court St | Bay Ridge-95 St
+J | Myrtle Av | Broad St
+GS | Times Sq-42 St | Grand Central-42 St
+1 | 215 St | Van Cortlandt Park-242 St
+L | Canarsie-Rockaway Pkwy | 8 Av
+H | Rockaway Park-Beach 116 St | Broad Channel
+J | Myrtle Av | Broad St
+R | Times Sq-42 St | Bay Ridge-95 St
+M | Myrtle Av | Middle Village-Metropolitan Av
+L | Canarsie-Rockaway Pkwy | Lorimer St
+N | Astoria-Ditmars Blvd | Times Sq-42 St
+N | 8 Av | Coney Island-Stillwell Av
+M | Middle Village-Metropolitan Av | Forest Hills-71 Av
+N | Queensboro Plaza | Astoria-Ditmars Blvd
+Q | Coney Island-Stillwell Av | 96 St
+A | Far Rockaway-Mott Av | Broad Channel
+E | Jamaica Center-York College | Jamaica-Van Wyck
+M | Myrtle Av | Middle Village-Metropolitan Av
+N | Queensboro Plaza | Astoria-Ditmars Blvd
+J | Myrtle Av | Broad St
+R | Times Sq-42 St | Bay Ridge-95 St
+2 | Wakefield-241 St | [222]
+H | Rockaway Park-Beach 116 St | Broad Channel
+Q | Coney Island-Stillwell Av | 96 St
+7 | Grand Central-42 St | Court Sq
+D | Norwood-205 St | Coney Island-Stillwell Av
+1 | Van Cortlandt Park-242 St | South Ferry
+3 | Harlem-148 St | 110 St-Malcolm X Plaza
+4 | Bowling Green | Brooklyn Bridge-City Hall
+3 | Franklin Av-Medgar Evers College | New Lots Av
+H | Rockaway Park-Beach 116 St | Broad Channel
+2 | Park Place | Flatbush Av-Brooklyn College
+Q | Coney Island-Stillwell Av | 96 St
+H | Rockaway Park-Beach 116 St | Broad Channel
+3 | Harlem-148 St | 110 St-Malcolm X Plaza
+FS | Botanic Garden | Franklin Av
+GS | Times Sq-42 St | Grand Central-42 St
+R | Court St | Bay Ridge-95 St
+FS | Prospect Park | Franklin Av
+7 | 74 St-Broadway | Queensboro Plaza
+J | Myrtle Av | Broad St
+M | Middle Village-Metropolitan Av | Myrtle Av
+GS | Times Sq-42 St | Grand Central-42 St
+7 | 34 St-Hudson Yards | Flushing-Main St
+A | Broad Channel | Rockaway Blvd
+L | Canarsie-Rockaway Pkwy | Lorimer St
+F | Coney Island-Stillwell Av | Church Av
+G | Metropolitan Av | Court Sq
+6 | Brooklyn Bridge-City Hall | Pelham Bay Park
+H | Rockaway Park-Beach 116 St | Broad Channel
+N | Queensboro Plaza | Astoria-Ditmars Blvd
+7 | Times Sq-42 St | 34 St-Hudson Yards
+A | Rockaway Blvd | Inwood-207 St
+7 | 74 St-Broadway | Queensboro Plaza
+J | Sutphin Blvd-Archer Av-JFK Airport | Myrtle Av
+G | Church Av | Metropolitan Av

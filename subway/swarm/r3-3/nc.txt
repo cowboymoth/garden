@@ -1,0 +1,5 @@
+T0 00:15
+2 | Wakefield-241 St | Flatbush Av-Brooklyn College
+Q | Newkirk Plaza | Coney Island-Stillwell Av
+F | Coney Island-Stillwell Av | Jamaica-179 St
+J | Jamaica Center-York College | Broad St

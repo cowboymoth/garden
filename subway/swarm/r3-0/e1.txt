@@ -1,0 +1,10 @@
+T0 21:15
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | Inwood-207 St
+1 | 215 St | Van Cortlandt Park-242 St
+4 | Woodlawn | New Lots Av
+L | Livonia Av | Canarsie-Rockaway Pkwy
+L | Canarsie-Rockaway Pkwy | 8 Av
+F | 14 St | Jamaica-179 St
+J | Jamaica Center-York College | Broad St

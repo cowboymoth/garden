@@ -1,0 +1,15 @@
+T0 03:55
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | Rockaway Blvd
+A | Rockaway Blvd | Inwood-207 St
+1 | 207 St | South Ferry
+5 | Bowling Green | Flatbush Av-Brooklyn College
+Q | Avenue H | Coney Island-Stillwell Av
+F | Coney Island-Stillwell Av | Jamaica-179 St
+J | Jamaica Center-York College | Broad St
+3 | Park Place | New Lots Av
+L | Livonia Av | Canarsie-Rockaway Pkwy
+L | Canarsie-Rockaway Pkwy | Myrtle-Wyckoff Avs
+M | Myrtle-Wyckoff Avs | Middle Village-Metropolitan Av
+M | Middle Village-Metropolitan Av | Forest Hills-71 Av

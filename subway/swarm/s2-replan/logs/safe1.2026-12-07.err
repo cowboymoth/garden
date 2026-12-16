@@ -1,0 +1,24 @@
+SAFE@03:53:52 gain=179s worst=0s accept=false
+REPLAN@03:53:52 nvis=14 lag=622 rem=48  fcOld=+1 08:45:16 fcNew=+1 08:45:16  realOld=+1 05:36:29 realNew=+1 05:36:29
+SAFE@09:18:43 gain=546s worst=0s accept=true
+REPLAN@09:18:43 nvis=150 lag=253 rem=41  fcOld=+1 04:30:52 fcNew=+1 04:21:46  realOld=+1 05:36:29 realNew=+1 05:36:29
+SAFE@18:50:38 gain=851s worst=0s accept=true
+REPLAN@18:50:38 nvis=323 lag=758 rem=19  fcOld=+1 05:02:30 fcNew=+1 04:48:18  realOld=+1 05:36:29 realNew=+1 05:36:29
+       46.61 real        45.98 user         0.29 sys
+           840761344  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               51734  page reclaims
+                   1  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                1896  signals received
+                  21  voluntary context switches
+               19884  involuntary context switches
+        368441041358  instructions retired
+        151742900408  cycles elapsed
+           839010816  peak memory footprint

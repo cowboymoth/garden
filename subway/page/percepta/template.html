@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Percepta subway data</title>
+<meta name="claude:search" content="A viewer for the route data published alongside a subway challenge blog post: an animated night map of a planned route that visits every New York subway station, a strip of 56 replayed days against record lines, and tables of every ride, wait and run. Dark transit-map look with a play button and time scrubber.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0f14;--panel:#121820;--ink:#e9eef3;--dim:#8d99a6;--line:#24303c;--acc:#ffd23f;--rec:#ff4d4d}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-inline:max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-stretch:112%;font-weight:800;font-size:clamp(30px,4.6vw,50px);line-height:1.05;margin:0 0 12px;max-width:22ch}
+h2{font-stretch:110%;font-weight:750;font-size:clamp(22px,2.6vw,30px);line-height:1.1;margin:0 0 10px}
+p{max-width:70ch;margin:0 0 12px}
+.dim{color:var(--dim)}
+.src{font-size:14px;color:var(--dim)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:22px 0 0}
+.fig{border-top:3px solid var(--line);padding-top:8px}
+.fig b{display:block;font-size:clamp(26px,3.4vw,38px);font-stretch:108%;font-weight:750;line-height:1.1}
+.fig span{font-size:14px;color:var(--dim)}
+.fig.hot{border-color:var(--acc)}
+.fig.hot b{color:var(--acc)}
+.mapgrid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:20px;align-items:start}
+@media(max-width:860px){.mapgrid{grid-template-columns:minmax(0,1fr)}}
+#map{width:100%;height:min(78vh,820px);display:block;background:#0e1620;border-radius:6px;touch-action:none}
+.hud{font-size:15px}
+.clock{font-size:44px;font-weight:800;font-stretch:112%;line-height:1;font-variant-numeric:tabular-nums}
+.ctrl{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+button{font:inherit;font-size:15px;min-height:44px;padding:0 14px;border-radius:6px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+button:focus-visible,input:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+button[aria-pressed=true]{background:var(--acc);color:#111;border-color:var(--acc)}
+input[type=range]{width:100%;height:44px;accent-color:var(--acc)}
+.now{border-top:1px solid var(--line);padding-top:10px;margin-top:6px;font-size:15px;min-height:4.5em}
+.bars{display:flex;align-items:flex-end;gap:3px;height:240px;position:relative;margin-top:16px;border-bottom:1px solid var(--line)}
+.bars div.b{flex:1;background:#4c6a85;border-radius:2px 2px 0 0;position:relative}
+.bars div.b.u{background:var(--acc)}
+.bars .ref{position:absolute;left:0;right:0;border-top:2px dashed var(--rec);font-size:13px;color:var(--rec);padding-left:4px}
+.bars .ref.mo{border-color:#ff9a3c;color:#ff9a3c}
+.axis{display:flex;justify-content:space-between;font-size:13px;color:var(--dim);margin-top:4px}
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px}
+.stack3{display:flex;height:34px;border-radius:4px;overflow:hidden;margin:6px 0 4px}
+.stack3 div{display:flex;align-items:center;padding-left:8px;font-size:13px;color:#111;white-space:nowrap;overflow:hidden}
+.legend3{font-size:14px;color:var(--dim)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--dim);font-weight:600}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.scroll{overflow-x:auto}
+.pill{display:inline-block;min-width:26px;padding:1px 6px;border-radius:12px;text-align:center;font-weight:700;font-size:13px;color:#111}
+.tbls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:28px}
+.keys td:first-child{white-space:nowrap;font-weight:600}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--dim)}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<section class="band">
+<div class="wrap">
+<h1>Percepta's best plan runs 21:31:55, but beat 22:14:10 on only 6 of 56 real days</h1>
+<p class="dim">This is the data their blog post embeds in its interactive page (<code>window.SUBWAY_DATA</code>), shown as published. Their planned route starts at Far Rockaway at 02:33 and ends at Astoria-Ditmars. They replayed it against 56 recorded weekdays from May 26 to Aug 14, 2026.</p>
+<div class="figs" id="figs"></div>
+</div>
+</section>
+
+<section class="band" style="padding-top:0">
+<div class="wrap mapgrid">
+<svg id="map" role="img" aria-label="Map of the planned route across New York City"></svg>
+<div class="hud">
+<div class="dim" id="dayl"></div>
+<div class="clock" id="clock">02:33</div>
+<div id="stat" class="dim"></div>
+<div class="ctrl">
+<button id="play" aria-pressed="false">Play</button>
+<button id="back">−1 h</button>
+<button id="fwd">+1 h</button>
+<button id="spd">Speed 1×</button>
+</div>
+<label for="t" class="dim" style="font-size:14px">Time into the run</label>
+<input type="range" id="t" min="0" max="77515" step="15" value="0">
+<div class="now" id="now"></div>
+<p class="src" style="margin-top:12px">Coloured lines are rides in the route's line colour. White dashes are runs or walks between stations. The faint network is the full subway map from the same data.</p>
+</div>
+</div>
+</section>
+
+<section class="band" style="background:var(--panel)">
+<div class="wrap">
+<h2>The same plan on 56 real days</h2>
+<p>Each bar is one recorded weekday, replayed with real train movements. Yellow bars beat the 22:14:10 record that stood when they published (the data's <code>record</code> field is 80050 s, which is 22:14:10). None beat Mo Abdelhamid's later 21:14:42.</p>
+<div class="bars" id="bars"></div>
+<div class="axis"><span id="d0"></span><span id="d1"></span></div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap split">
+<div>
+<h2>Where the time goes</h2>
+<p>Riding, waiting on platforms and running between stations, for the best plan (May 26) and the second route in the data, labelled <code>pace</code> (Jul 9). The data doesn't say what <code>pace</code> is.</p>
+<div id="budget"></div>
+<p class="legend3"><span class="pill" style="background:#6fb3ff">ride</span> <span class="pill" style="background:#ffd23f">wait</span> <span class="pill" style="background:#ff8a65">walk/run</span></p>
+</div>
+<div>
+<h2>What's in the file</h2>
+<div class="scroll"><table class="keys"><tbody id="keys"></tbody></table></div>
+</div>
+</div>
+</section>
+
+<section class="band" style="background:var(--panel)">
+<div class="wrap">
+<h2>Their runs vs our walking model</h2>
+<p>Their 47 runs (both routes, distances straight-line) fit <b>57 s + distance ÷ 2.48 m/s</b>. Our model charged a flat 120 s per run plus 7 mph with a 1.3× detour: that's about right for long runs, but 13 minutes too harsh over their 11 short walks. Cutting our fixed charge to 60 s leaves us slightly cautious (+13 s per run).</p>
+<div class="scroll"><table class="stack"><thead><tr><th>From</th><th>To</th><th class="n">Distance</th><th class="n">Their time</th><th class="n">Their m/s</th></tr></thead><tbody id="walks"></tbody></table></div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap tbls">
+<div>
+<h2>Every ride, best plan</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Line</th><th>From</th><th>To</th><th class="n">Minutes</th></tr></thead><tbody id="rides"></tbody></table></div>
+</div>
+<div>
+<h2>Every platform wait</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Station</th><th class="n">Minutes</th></tr></thead><tbody id="waits"></tbody></table></div>
+</div>
+</div>
+</section>
+
+<section class="band" style="padding-top:0">
+<div class="wrap">
+<p class="src">Source: the data object embedded in Percepta's public post "Solving the New York subway challenge" (percepta.ai/blog). Copied as published; two arrays not shown here (<code>raster</code>, a map shading grid, and <code>first</code>, an unlabelled 89-value series) are left out. The walking-model comparison is our own calculation.</p>
+</div>
+</section>
+
+<script>
+{
+const D=/*DATA*/null;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const hms=s=>`${Math.floor(s/3600)}:${String(Math.floor(s/60)%60).padStart(2,'0')}:${String(s%60).padStart(2,'0')}`;
+const clk=s=>{s=((s%86400)+86400)%86400;return `${String(Math.floor(s/3600)).padStart(2,'0')}:${String(Math.floor(s/60)%60).padStart(2,'0')}`};
+const COL={red:'#ee352e',green:'#00933c',purple:'#b933ad',blue:'#2850ad',orange:'#ff6319',yellow:'#fccc0a',lime:'#6cbe45',grey:'#a7a9ac',brown:'#996633',slate:'#808183'};
+const rcol={};for(const r of D.routes)rcol[r[0]]=COL[r[1]]||'#ccc';
+const S=D.stations,B=D.best;
+
+// ----- key figures
+const ds=D.days.map(x=>x[1]).sort((a,b)=>a-b);
+const med=ds.length%2?ds[(ds.length-1)/2]:Math.round((ds[ds.length/2-1]+ds[ds.length/2])/2);
+const under=ds.filter(x=>x<D.record).length, underMo=ds.filter(x=>x<76482).length;
+document.getElementById('figs').innerHTML=[
+ [hms(B.total),'best day (May 26), planned',1],
+ [hms(med),'median of 56 days'],
+ [`${under} of ${ds.length}`,'days under 22:14:10'],
+ [`${underMo} of ${ds.length}`,'days under 21:14:42'],
+ [hms(ds[ds.length-1]),'worst day']
+].map(f=>`<div class="fig${f[2]?' hot':''}"><b>${esc(f[0])}</b><span>${esc(f[1])}</span></div>`).join('');
+
+// ----- map
+const svg=document.getElementById('map');
+const xs=S.map(s=>s[2]),ys=S.map(s=>s[3]);
+const pad=0.6,minx=Math.min(...xs)-pad,maxx=Math.max(...xs)+pad,miny=Math.min(...ys)-pad,maxy=Math.max(...ys)+pad;
+svg.setAttribute('viewBox',`${minx} ${-maxy} ${maxx-minx} ${maxy-miny}`);
+svg.setAttribute('preserveAspectRatio','xMidYMid meet');
+const P=i=>[S[i][2],-S[i][3]];
+let h='';
+for(const [name,poly] of D.land){h+=`<polygon points="${poly.map(p=>p[0]+','+(-p[1])).join(' ')}" fill="#18222d" stroke="#25323f" stroke-width="0.04"/>`}
+for(const [c,idx] of D.lines){h+=`<polyline points="${idx.map(i=>P(i).join(',')).join(' ')}" fill="none" stroke="${COL[c]||'#666'}" stroke-opacity="0.22" stroke-width="0.09" stroke-linecap="round" stroke-linejoin="round"/>`}
+for(let i=0;i<S.length;i++){const [x,y]=P(i);h+=`<circle cx="${x}" cy="${y}" r="0.055" fill="#3a4a5a"/>`}
+// route segments with times
+const seg=[];const firstSeen=new Array(S.length).fill(Infinity);
+for(const L of B.legs){
+ if(L[0]==='r'){const st=L[2];for(let k=0;k<st.length;k++){firstSeen[st[k][0]]=Math.min(firstSeen[st[k][0]],st[k][1]);if(k)seg.push({a:st[k-1][0],b:st[k][0],t0:st[k-1][1],t1:st[k][1],c:rcol[L[1]]||'#fff',r:L[1]})}}
+ else{seg.push({a:L[1],b:L[2],t0:L[3],t1:L[4],c:'#ffffff',w:1})}
+}
+h+='<g id="rt">'+seg.map((s,i)=>{const [x1,y1]=P(s.a),[x2,y2]=P(s.b);return `<line data-i="${i}" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${s.c}" stroke-width="${s.w?0.07:0.14}" ${s.w?'stroke-dasharray="0.12 0.1"':''} stroke-linecap="round" opacity="0.08"/>`}).join('')+'</g>';
+h+='<circle id="me" r="0.22" fill="#ffd23f" stroke="#0b0f14" stroke-width="0.06"/>';
+svg.innerHTML=h;
+const lines=[...svg.querySelectorAll('#rt line')],me=svg.getElementById('me');
+const T=document.getElementById('t'),clock=document.getElementById('clock'),stat=document.getElementById('stat'),now=document.getElementById('now');
+T.max=B.total;
+document.getElementById('dayl').textContent=`Service day ${B.day}, start ${clk(B.start)}`;
+const uniq=[...new Set(seg.filter(s=>!s.w).flatMap(s=>[s.a,s.b]))].length;
+function show(t){
+ let cur=null;
+ for(let i=0;i<seg.length;i++){const s=seg[i];const on=s.t1<=t;lines[i].setAttribute('opacity',on?(s.w?0.9:1):0.08);if(s.t0<=t&&t<s.t1)cur=s}
+ let x,y;
+ if(cur){const f=(t-cur.t0)/Math.max(1,cur.t1-cur.t0);const [x1,y1]=P(cur.a),[x2,y2]=P(cur.b);x=x1+(x2-x1)*f;y=y1+(y2-y1)*f}
+ else{let last=seg[0];for(const s of seg)if(s.t1<=t)last=s;[x,y]=P(t<=0?seg[0].a:last.b)}
+ me.setAttribute('cx',x);me.setAttribute('cy',y);
+ const seen=firstSeen.filter(v=>v<=t).length;
+ clock.textContent=clk(B.start+t);
+ stat.textContent=`${hms(Math.round(t))} elapsed · ${seen} of ${S.length} stations`;
+ now.innerHTML=cur?(cur.w?`Running/walking<br><b>${esc(S[cur.a][1])}</b> → <b>${esc(S[cur.b][1])}</b>`:`Riding the <span class="pill" style="background:${cur.c}">${esc(cur.r)}</span><br><b>${esc(S[cur.a][1])}</b> → <b>${esc(S[cur.b][1])}</b>`):(t>=B.total?'Finished at '+esc(S[seg[seg.length-1].b][1]):'Waiting on a platform');
+}
+T.addEventListener('input',()=>show(+T.value));
+let playing=false,last=0,speeds=[1,4,16],si=0;
+const play=document.getElementById('play'),spd=document.getElementById('spd');
+function tick(ts){if(!playing)return;const dt=last?(ts-last)/1000:0;last=ts;let v=+T.value+dt*600*speeds[si];if(v>=B.total){v=B.total;playing=false;play.textContent='Play';play.setAttribute('aria-pressed','false')}T.value=v;show(v);if(playing)requestAnimationFrame(tick)}
+play.addEventListener('click',()=>{playing=!playing;play.textContent=playing?'Pause':'Play';play.setAttribute('aria-pressed',playing);if(playing){if(+T.value>=B.total)T.value=0;last=0;requestAnimationFrame(tick)}});
+spd.addEventListener('click',()=>{si=(si+1)%speeds.length;spd.textContent=`Speed ${speeds[si]}×`});
+document.getElementById('back').addEventListener('click',()=>{T.value=Math.max(0,+T.value-3600);show(+T.value)});
+document.getElementById('fwd').addEventListener('click',()=>{T.value=Math.min(B.total,+T.value+3600);show(+T.value)});
+show(0);
+
+// ----- 56-day bars
+const lo=Math.min(...ds)-1800,hi=Math.max(...ds)+600;
+const yp=v=>100*(v-lo)/(hi-lo);
+document.getElementById('bars').innerHTML=D.days.map(([day,s])=>`<div class="b${s<D.record?' u':''}" style="height:${yp(s)}%" title="${esc(day)}: ${hms(s)}"></div>`).join('')
+ +`<div class="ref" style="bottom:${yp(D.record)}%">22:14:10 record they targeted</div><div class="ref mo" style="bottom:${yp(76482)}%">21:14:42 Mo's record</div>`;
+document.getElementById('d0').textContent=D.days[0][0];document.getElementById('d1').textContent=D.days[D.days.length-1][0];
+
+// ----- budget
+const bud=(o,lab)=>{const t=o.ride+o.wait+o.walk;return `<p style="margin:14px 0 0"><b>${esc(lab)}</b> <span class="dim">${hms(o.total)} total · ${o.boards} trains boarded</span></p><div class="stack3"><div style="width:${100*o.ride/t}%;background:#6fb3ff">${hms(o.ride)}</div><div style="width:${100*o.wait/t}%;background:#ffd23f">${hms(o.wait)}</div><div style="width:${100*o.walk/t}%;background:#ff8a65">${hms(o.walk)}</div></div>`};
+document.getElementById('budget').innerHTML=bud(B,`Best plan, ${B.day}`)+bud(D.pace,`"pace", ${D.pace.day}`);
+
+// ----- keys
+document.getElementById('keys').innerHTML=[
+ ['record',`${D.record} s = ${hms(D.record)}, the record at the time`],
+ ['stations',`${S.length} stations: id, name, x/y in km, line colour, borough`],
+ ['n_platforms / n_trips / n_hops',`${D.n_platforms} / ${D.n_trips.toLocaleString()} / ${D.n_hops.toLocaleString()}: size of their timetable model`],
+ ['lines / routes / land',`${D.lines.length} line drawings, ${D.routes.length} routes, ${D.land.length} land outlines (the map)`],
+ ['best',`the May 26 plan: ${B.legs.length} legs with per-stop times, plus ride, wait and walk lists`],
+ ['pace',`a second route (Jul 9, ${hms(D.pace.total)}), unlabelled`],
+ ['days',`${D.days.length} replay results, one per recorded weekday`]
+].map(r=>`<tr><td><code>${esc(r[0])}</code></td><td>${esc(r[1])}</td></tr>`).join('');
+
+// ----- tables
+const all=[...B.walks.map(w=>[...w,'best']),...D.pace.walks.map(w=>[...w,'pace'])].sort((a,b)=>b[2]-a[2]);
+document.getElementById('walks').innerHTML=B.walks.slice().sort((a,b)=>b[2]-a[2]).map(w=>`<tr><td>${esc(w[0])}</td><td>${esc(w[1])}</td><td class="n">${w[3].toFixed(2)} km</td><td class="n">${Math.floor(w[2]/60)}:${String(w[2]%60).padStart(2,'0')}</td><td class="n">${w[2]?(w[3]*1000/w[2]).toFixed(2):''}</td></tr>`).join('');
+document.getElementById('rides').innerHTML=B.rides.map(r=>`<tr><td><span class="pill" style="background:${rcol[r[0]]||'#ccc'}">${esc(r[0])}</span></td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td class="n">${(r[3]/60).toFixed(1)}</td></tr>`).join('');
+document.getElementById('waits').innerHTML=B.waits.map(w=>`<tr><td>${esc(w[0])}</td><td class="n">${(w[1]/60).toFixed(1)}</td></tr>`).join('');
+}
+</script>
+</body>
+</html>

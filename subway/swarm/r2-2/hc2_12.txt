@@ -1,0 +1,213 @@
+T0 03:50
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | Inwood-207 St
+4 | [401] | [623]
+E | [A31] | [A32]
+5 | [416] | [621]
+6 | [621] | [601]
+5 | [505] | [504]
+2 | [201] | [205]
+3 | [301] | [257]
+3 | 135 St | Harlem-148 St
+L | [L29] | [L01]
+J | [M22] | [M23]
+E | World Trade Center | 14 St
+M | [M01] | [M10]
+J | [M11] | [J17]
+A | [A65] | [A61]
+J | 111 St | Myrtle Av
+E | [G05] | [G06]
+J | 111 St | Myrtle Av
+L | [L01] | [L14]
+E | [G06] | [F06]
+M | [M05] | [M09]
+M | [M01] | [M10]
+M | [M01] | [M09]
+J | [M11] | [M23]
+M | [M01] | [M12]
+F | [F01] | [G15]
+L | [L28] | [L02]
+4 | [415] | Woodlawn
+4 | [401] | [621]
+R | [G10] | [G11]
+GS | Times Sq-42 St | Grand Central-42 St
+F | [G14] | [F01]
+E | [E01] | [A34]
+M | Myrtle Av | Middle Village-Metropolitan Av
+E | Jamaica Center-York College | Jamaica-Van Wyck
+F | [F04] | [F03]
+F | Jamaica-179 St | Forest Hills-71 Av
+3 | [250] | [257]
+L | [L27] | [L01]
+L | [L29] | [L28]
+M | [M12] | [M04]
+7 | [724] | [726]
+3 | Crown Hts-Utica Av | New Lots Av
+M | [M06] | [M01]
+A | [H11] | [H04]
+E | [G09] | [G05]
+7 | [724] | [719]
+J | [G06] | [M19]
+5 | [423] | [247]
+G | Court Sq | Hoyt-Schermerhorn Sts
+L | [L29] | [L05]
+3 | [256] | [257]
+Q | [D26] | [D27]
+F | [F01] | [F06]
+G | [A42] | [G28]
+J | [M23] | [G05]
+N | [D43] | [R34]
+Q | [D43] | [D34]
+J | [J20] | [M21]
+FS | [S01] | [S03]
+L | [L21] | [L01]
+J | [M23] | [J13]
+2 | [222] | Wakefield-241 St
+L | [L29] | [L01]
+J | [G05] | [M16]
+M | Middle Village-Metropolitan Av | Myrtle Av
+Q | Prospect Park | 96 St
+2 | [224] | [247]
+M | [M05] | [M11]
+F | Sutphin Blvd | Jamaica-179 St
+L | [L02] | [L29]
+F | Sutphin Blvd | Jamaica-179 St
+3 | [302] | [224]
+M | Middle Village-Metropolitan Av | Myrtle-Wyckoff Avs
+H | Broad Channel | Rockaway Park-Beach 116 St
+G | [A42] | [G29]
+H | [H14] | [H15]
+3 | [239] | [257]
+4 | Woodlawn | 138 St-Grand Concourse
+6 | [622] | [640]
+4 | [401] | [629]
+L | [L28] | [L21]
+L | [L25] | [L28]
+A | [A60] | [A61]
+Q | [R20] | [B08]
+E | [G06] | [G07]
+F | [G21] | [F02]
+J | Jamaica Center-York College | Broad St
+3 | New Lots Av | Franklin Av-Medgar Evers College
+J | [M18] | [G06]
+4 | Woodlawn | [415]
+J | Myrtle Av | 111 St
+F | Sutphin Blvd | Jamaica-179 St
+Q | Coney Island-Stillwell Av | 96 St
+N | [R31] | [D43]
+3 | [225] | [257]
+G | Hoyt-Schermerhorn Sts | Court Sq
+J | [J13] | [M11]
+J | [J31] | [J13]
+L | Livonia Av | Canarsie-Rockaway Pkwy
+L | [L29] | [L19]
+Q | [D43] | [D34]
+L | [L29] | [L06]
+3 | Crown Hts-Utica Av | New Lots Av
+FS | [S01] | [D26]
+N | [R31] | [N09]
+3 | [253] | [301]
+5 | [505] | [501]
+6 | Brooklyn Bridge-City Hall | Pelham Bay Park
+2 | Wakefield-241 St | Flatbush Av-Brooklyn College
+N | [Q01] | [D43]
+A | [H09] | [H04]
+Q | Prospect Park | Newkirk Plaza
+N | [R36] | [D43]
+N | [D43] | [R30]
+A | [A65] | [A61]
+4 | Woodlawn | [415]
+N | Coney Island-Stillwell Av | 59 St
+2 | 135 St | Flatbush Av-Brooklyn College
+5 | [222] | [629]
+J | [J28] | [J12]
+6 | [611] | [638]
+J | Jamaica Center-York College | Myrtle Av
+L | [L21] | [L29]
+FS | [D26] | [S01]
+L | [L01] | [L14]
+A | [H11] | [H07]
+Q | [Q05] | [D31]
+E | [G05] | [G07]
+2 | [247] | [237]
+Q | [D43] | [D35]
+L | Canarsie-Rockaway Pkwy | Livonia Av
+F | Kew Gardens-Union Tpke | Jamaica-179 St
+4 | Woodlawn | 138 St-Grand Concourse
+3 | [257] | [248]
+F | [F05] | [F02]
+A | Rockaway Blvd | Ozone Park-Lefferts Blvd
+E | [G05] | [G13]
+A | Broad Channel | Far Rockaway-Mott Av
+E | Jamaica Center-York College | Forest Hills-71 Av
+M | Middle Village-Metropolitan Av | Myrtle Av
+5 | [247] | [235]
+F | [F03] | [F07]
+J | [M20] | [J15]
+2 | Wakefield-241 St | Flatbush Av-Brooklyn College
+M | [M10] | [M01]
+J | [G05] | [M23]
+GS | Grand Central-42 St | Times Sq-42 St
+E | World Trade Center | 14 St
+6 | [604] | [640]
+5 | Morris Park | Eastchester-Dyre Av
+E | Jamaica-Van Wyck | Jamaica Center-York College
+6 | [636] | [601]
+M | [M09] | [M01]
+N | [D43] | [R32]
+GS | [901] | [902]
+3 | [226] | [302]
+6 | [640] | [601]
+E | World Trade Center | 14 St
+Q | Newkirk Plaza | Coney Island-Stillwell Av
+J | Myrtle Av | Jamaica Center-York College
+N | [N04] | [N03]
+6 | [640] | [604]
+H | [H13] | [H15]
+M | Myrtle-Wyckoff Avs | Middle Village-Metropolitan Av
+3 | [238] | [257]
+Q | [D42] | [D24]
+F | Sutphin Blvd | Jamaica-179 St
+2 | [242] | [245]
+Q | [D28] | [Q05]
+F | Jamaica-179 St | Forest Hills-71 Av
+4 | [621] | [415]
+2 | Wakefield-241 St | Flatbush Av-Brooklyn College
+5 | [222] | 125 St
+Q | Coney Island-Stillwell Av | Prospect Park
+L | [L28] | [L29]
+5 | Franklin Av-Medgar Evers College | Flatbush Av-Brooklyn College
+M | Middle Village-Metropolitan Av | Myrtle-Wyckoff Avs
+F | [G14] | [F01]
+Q | [D26] | [D43]
+M | [M08] | [M01]
+Q | Avenue H | Coney Island-Stillwell Av
+M | Middle Village-Metropolitan Av | Myrtle Av
+J | Myrtle Av | Broad St
+M | [M10] | [M06]
+A | [H11] | [A06]
+2 | [221] | [247]
+Q | Newkirk Plaza | 96 St
+Q | [R30] | [D43]
+J | [G05] | [M16]
+L | [L15] | [L24]
+J | Jamaica Center-York College | Broad St
+3 | [257] | [250]
+N | Atlantic Av-Barclays Ctr | Coney Island-Stillwell Av
+E | Forest Hills-71 Av | Jamaica Center-York College
+J | [M11] | [G05]
+E | Jamaica-Van Wyck | Jamaica Center-York College
+J | [J30] | [M23]
+Q | 96 St | Prospect Park
+Q | Avenue H | Coney Island-Stillwell Av
+J | [G06] | [M21]
+3 | [302] | [224]
+1 | South Ferry | Van Cortlandt Park-242 St
+D | Norwood-205 St | Coney Island-Stillwell Av
+F | Coney Island-Stillwell Av | Jackson Hts-Roosevelt Av
+7 | 74 St-Broadway | Flushing-Main St
+7 | Flushing-Main St | Queensboro Plaza
+N | Queensboro Plaza | Astoria-Ditmars Blvd
+N | Astoria-Ditmars Blvd | 59 St
+R | 59 St | Bay Ridge-95 St

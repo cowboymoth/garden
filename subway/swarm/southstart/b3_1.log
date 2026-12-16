@@ -1,0 +1,20 @@
+start 34 4 miss 10 ['248', '249', '720', '721', 'D27', 'D28', 'D29', 'D30', 'M09', 'M10']
+[    0s it 2] best 32:53:30 miss 6
+[    0s it 3] best 32:14:00 miss 7
+[    0s it 5] best 31:24:00 miss 6
+[    0s it 7] best 31:13:30 miss 4
+[    0s it 15] best 30:45:30 miss 3
+[    0s it 19] best 30:15:30 miss 2
+[    0s it 59] best 29:55:30 miss 2
+[    0s it 105] best 29:15:30 miss 2
+[    0s it 406] best 28:53:30 miss 2
+[    1s it 792] best 28:45:30 miss 1
+[    1s it 893] best 28:25:00 miss 0
+[    1s it 978] best 27:55:30 miss 0
+[    1s it 979] best 27:35:30 miss 0
+[    2s it 1970] best 27:13:30 miss 0
+[    6s it 5162] best 27:04:00 miss 0
+[    9s it 7547] best 26:44:00 miss 0
+[    9s it 7551] best 26:24:00 miss 0
+iterations 244653
+wrote b3o_1.txt

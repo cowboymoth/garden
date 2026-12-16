@@ -1,0 +1,66 @@
+# bsa score 96570
+T0 00:01
+## pre fixed
+F | [F01] | [D43]   # Jamaica-179 St -> Coney Island-Stillwell Av
+Q | [D43] | [D31]   # Coney Island-Stillwell Av -> Newkirk Plaza
+2 | [247] | [201]   # Flatbush Av-Brooklyn College -> Wakefield-241 St
+5 | [501] | [505]   # Eastchester-Dyre Av -> Morris Park
+6X | [601] | [608]   # Pelham Bay Park -> Parkchester
+6 | [608] | [640]   # Parkchester -> Brooklyn Bridge-City Hall
+## je
+J | [M23] | [G05]   # Broad St -> Jamaica Center-York College
+E | [G05] | [E01]   # Jamaica Center-York College -> World Trade Center
+## rN norev
+R | [R25] | [R45]   # Cortlandt St -> Bay Ridge-95 St
+N | [N02] | [D43]   # 8 Av -> Coney Island-Stillwell Av
+## dwe norev
+D | [D43] | [D01]   # Coney Island-Stillwell Av -> Norwood-205 St
+4 | [401] | [415]   # Woodlawn -> 149 St-Hostos
+## g
+G | [A42] | [G22]   # Hoyt-Schermerhorn Sts -> Court Sq
+## seven norev
+7 | [719] | [723]   # Court Sq -> Grand Central-42 St
+GS | [901] | [902]   # Grand Central-42 St -> Times Sq-42 St
+7 | [725] | [726]   # Times Sq-42 St -> 34 St-Hudson Yards
+7 | [726] | [701]   # 34 St-Hudson Yards -> Flushing-Main St
+7 | [701] | [718]   # Flushing-Main St -> Queensboro Plaza
+## ast norev
+W | [R09] | [R01]   # Queensboro Plaza -> Astoria-Ditmars Blvd
+W | [R01] | [R27]   # Astoria-Ditmars Blvd -> Whitehall St-South Ferry
+## lirt
+4 | [423] | [420]   # Borough Hall -> Bowling Green
+## one norev
+1 | [142] | [101]   # South Ferry -> Van Cortlandt Park-242 St
+1 | [101] | [107]   # Van Cortlandt Park-242 St -> 215 St
+## ac norev
+A | [A02] | [A09]   # Inwood-207 St -> 168 St
+C | [A09] | [A55]   # 168 St -> Euclid Av
+## q2
+Q | [D26] | [Q05]   # Prospect Park -> 96 St
+## h148
+3 | [224] | [301]   # 135 St -> Harlem-148 St
+## lw
+L | [L01] | [L22]   # 8 Av -> Broadway Junction
+## fs
+FS | [S04] | [D26]   # Botanic Garden -> Prospect Park
+## m
+M | [M11] | [M01]   # Myrtle Av -> Middle Village-Metropolitan Av
+M | [M01] | [M08]   # Middle Village-Metropolitan Av -> Myrtle-Wyckoff Avs
+## lc
+L | [L22] | [L29]   # Broadway Junction -> Canarsie-Rockaway Pkwy
+## rock norev
+A | [A55] | [A65]   # Euclid Av -> Ozone Park-Lefferts Blvd
+A | [A65] | [A61]   # Ozone Park-Lefferts Blvd -> Rockaway Blvd
+A | [A61] | [H04]   # Rockaway Blvd -> Broad Channel
+H | [H04] | [H15]   # Broad Channel -> Rockaway Park-Beach 116 St
+H | [H15] | [H04]   # Rockaway Park-Beach 116 St -> Broad Channel
+A | [H04] | [H11]   # Broad Channel -> Far Rockaway-Mott Av
+A | [H11] | [H01]   # Far Rockaway-Mott Av -> Aqueduct Racetrack
+## three
+3 | [257] | [239]   # New Lots Av -> Franklin Av-Medgar Evers College
+## lmy opt off
+L | [L17] | [L22]   # Myrtle-Wyckoff Avs -> Broadway Junction
+## qb
+Q | [D24] | [D43]   # Atlantic Av-Barclays Ctr -> Coney Island-Stillwell Av
+## x138 opt
+4 | [621] | [416]   # 125 St -> 138 St-Grand Concourse

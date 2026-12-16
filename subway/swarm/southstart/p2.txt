@@ -1,0 +1,31 @@
+T0 00:30
+# night: 2 local Flatbush -> Wakefield, Bronx east, 6 local, 4 local to New Lots
+2 | Flatbush Av-Brooklyn College | Wakefield-241 St
+5 | Eastchester-Dyre Av | Morris Park
+6 | Pelham Bay Park | Brooklyn Bridge-City Hall
+4 | Brooklyn Bridge-City Hall | New Lots Av
+L | Livonia Av | Canarsie-Rockaway Pkwy
+L | Canarsie-Rockaway Pkwy | Myrtle-Wyckoff Avs
+M | Myrtle-Wyckoff Avs | Middle Village-Metropolitan Av
+M | Middle Village-Metropolitan Av | Forest Hills-71 Av
+E | Forest Hills-71 Av | Jamaica Center-York College
+J | Jamaica Center-York College | Broad St
+F | Delancey St-Essex St | Coney Island-Stillwell Av
+Q | Coney Island-Stillwell Av | Prospect Park
+FS | Prospect Park | Franklin Av
+G | Classon Av | Court Sq
+7 | Court Sq | Flushing-Main St
+7X | Flushing-Main St | Queensboro Plaza
+N | Queensboro Plaza | Astoria-Ditmars Blvd
+W | Astoria-Ditmars Blvd | Whitehall St-South Ferry
+R | Whitehall St-South Ferry | Bay Ridge-95 St
+N | 8 Av | Coney Island-Stillwell Av
+D | Coney Island-Stillwell Av | Norwood-205 St
+4 | Woodlawn | 125 St
+3 | 125 St | Harlem-148 St
+A | 145 St | Inwood-207 St
+1 | 215 St | Van Cortlandt Park-242 St
+1 | Van Cortlandt Park-242 St | South Ferry
+C | Chambers St | Euclid Av
+A | Euclid Av | Ozone Park-Lefferts Blvd
+A | Rockaway Blvd | Far Rockaway-Mott Av

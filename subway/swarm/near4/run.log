@@ -1,0 +1,13 @@
+RSA start: fit 14 days | under 3 | good 21:22:32 | p25 21:31:00 | median 21:46:13 | best 20:53:42
+00:35:32 NEW BEST under 3 | p25 21:31:00 | median 21:46:13 | best day 20:53:42 | mean 21:57:19 | legs 50 | start 2:17:00 -> swarm/near4/rsa_213100.legs
+00:35:52 NEW BEST under 3 | p25 21:31:00 | median 21:46:13 | best day 20:53:42 | mean 21:57:19 | legs 48 | start 2:16:00 -> swarm/near4/rsa_213100.legs
+00:35:52 NEW BEST under 3 | p25 21:31:00 | median 21:46:13 | best day 20:53:42 | mean 21:57:19 | legs 47 | start 2:16:00 -> swarm/near4/rsa_213100.legs
+00:35:55 NEW BEST under 3 | p25 21:31:00 | median 21:46:13 | best day 20:53:42 | mean 21:57:19 | legs 46 | start 2:18:00 -> swarm/near4/rsa_213100.legs
+00:35:56 NEW BEST under 3 | p25 21:31:00 | median 21:46:13 | best day 20:53:42 | mean 21:50:39 | legs 46 | start 2:18:00 -> swarm/near4/rsa_213100.legs
+00:36:00 NEW BEST under 3 | p25 21:31:00 | median 21:46:13 | best day 20:53:42 | mean 21:50:39 | legs 44 | start 2:18:00 -> swarm/near4/rsa_213100.legs
+00:38:30 lns 64 raced-out 448 kicks 1 tried 800 (4.1/s) accepted 287 | current good 22:24:02 | fit best good 21:22:32 p25 21:31:00 | val best good 0:00:00 p25 0:00:00
+00:39:19 lns 78 raced-out 555 kicks 2 tried 1000 (4.1/s) accepted 354 | current good 21:36:54 | fit best good 21:22:32 p25 21:31:00 | val best good 0:00:00 p25 0:00:00
+00:39:57 lns 93 raced-out 659 kicks 2 tried 1200 (4.2/s) accepted 429 | current good 21:34:42 | fit best good 21:22:32 p25 21:31:00 | val best good 0:00:00 p25 0:00:00
+00:40:38 lns 107 raced-out 771 kicks 3 tried 1400 (4.3/s) accepted 505 | current good 21:56:02 | fit best good 21:22:32 p25 21:31:00 | val best good 0:00:00 p25 0:00:00
+00:41:30 lns 123 raced-out 875 kicks 3 tried 1600 (4.2/s) accepted 583 | current good 21:56:02 | fit best good 21:22:32 p25 21:31:00 | val best good 0:00:00 p25 0:00:00
+00:42:09 lns 134 raced-out 978 kicks 4 tried 1800 (4.3/s) accepted 664 | current good 22:36:04 | fit best good 21:22:32 p25 21:31:00 | val best good 0:00:00 p25 0:00:00

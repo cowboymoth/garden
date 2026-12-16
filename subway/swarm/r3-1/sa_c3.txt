@@ -1,0 +1,24 @@
+T0 03:00
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | Inwood-207 St
+1 | Van Cortlandt Park-242 St | South Ferry
+GS | [901] | [902]
+7X | [718] | [726]
+Q | Coney Island-Stillwell Av | 96 St
+4 | [401] | [639]
+D | [A15] | [R32]
+2 | [204] | [201]
+5 | Eastchester-Dyre Av | Morris Park
+6X | Pelham Bay Park | Parkchester
+6 | Parkchester | Brooklyn Bridge-City Hall
+J | Myrtle Av | Jamaica Center-York College
+M | [D20] | [M01]
+FS | [S01] | [S04]
+2 | Flatbush Av-Brooklyn College | Clark St
+L | 8 Av | Canarsie-Rockaway Pkwy
+3 | New Lots Av | Franklin Av-Medgar Evers College
+7X | [718] | [701]
+G | [G29] | [A42]
+W | Astoria-Ditmars Blvd | 86 St
+F | Coney Island-Stillwell Av | Jamaica-179 St

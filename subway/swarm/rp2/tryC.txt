@@ -1,0 +1,7 @@
+loaded 472 stations, 16953 trips (2 days), 461618 connections in 483ms
+hand seed: 21:46:30 (first train 02:22:00), 47 legs kept
+greedy: 8 complete routes, best 21:46:30, median 21:46:30 (3s)
+  [   0s] worker 4 new best 21:19:30 (47 legs)
+  [   0s] worker 6 new best 21:12:30 (47 legs)
+  [   0s] worker 7 new best 21:06:30 (46 legs)
+  [   1s] worker 1 new best 20:59:30 (38 legs)

@@ -1,0 +1,11 @@
+loaded 475 stations, 16953 trips (2 days), 461618 connections in 460ms
+hand seed: 23:03:00 (first train 02:02:00), 47 legs kept
+greedy: 8 complete routes, best 23:03:00, median 23:03:00 (1s)
+annealing evals: 70983
+station-order seed decodes to 25:43:00
+  [   2s] perm worker 0 new best 25:23:00
+  [  22s] perm worker 0 new best 25:03:00
+perm annealing evals: ~176000
+
+BEST ROUTE: 25:03:00  (first train 02:02:00, last new station +1 03:05:00), 475/475 stations, ~31.4 km on foot
+wrote swarm/mo/polished.json

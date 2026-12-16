@@ -1,0 +1,13 @@
+L | Livonia Av | Canarsie-Rockaway Pkwy
+L | Canarsie-Rockaway Pkwy | Broadway Junction
+J | Broadway Junction | 111 St
+A | Ozone Park-Lefferts Blvd | 104 St
+J | 104 St | Jamaica Center-York College
+F | Jamaica-179 St | Forest Hills-71 Av
+R | Forest Hills-71 Av | Jackson Hts-Roosevelt Av
+E | Jackson Hts-Roosevelt Av | World Trade Center
+J | Broad St | Myrtle Av
+M | Myrtle Av | Middle Village-Metropolitan Av
+M | Middle Village-Metropolitan Av | Myrtle Av
+J | Myrtle Av | Broadway Junction
+L | Broadway Junction | 8 Av

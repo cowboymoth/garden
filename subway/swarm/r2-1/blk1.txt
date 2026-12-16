@@ -1,0 +1,115 @@
+PREFIX
+T0 03:50
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | Rockaway Blvd
+A | Rockaway Blvd | Ozone Park-Lefferts Blvd
+A | Ozone Park-Lefferts Blvd | Euclid Av
+C | Euclid Av | 168 St
+A | 168 St | Inwood-207 St
+1 | 207 St | Van Cortlandt Park-242 St
+1 | Van Cortlandt Park-242 St | South Ferry
+== Jam
+J | Broad St | 121 St
+E | Jamaica-Van Wyck | Jamaica Center-York College
+F | Jamaica-179 St | Forest Hills-71 Av
+--
+J | Broad St | Jamaica Center-York College
+E | Jamaica Center-York College | Jamaica-Van Wyck
+F | Sutphin Blvd | Jamaica-179 St
+F | Jamaica-179 St | Forest Hills-71 Av
+== M
+M | Forest Hills-71 Av | Middle Village-Metropolitan Av
+M | Middle Village-Metropolitan Av | Myrtle-Wyckoff Avs
+== Leq
+L | Myrtle-Wyckoff Avs | Canarsie-Rockaway Pkwy
+3 | New Lots Av | Franklin Av-Medgar Evers College
+--
+L | Myrtle-Wyckoff Avs | Canarsie-Rockaway Pkwy
+3 | New Lots Av | Atlantic Av-Barclays Ctr
+== FS
+FS | Botanic Garden | Franklin Av
+FS | Franklin Av | Prospect Park
+--
+FS | Prospect Park | Franklin Av
+FS | Franklin Av | Botanic Garden
+== Bri
+Q | Prospect Park | Coney Island-Stillwell Av
+--
+Q | Coney Island-Stillwell Av | Prospect Park
+--
+Q | Coney Island-Stillwell Av | 96 St
+--
+Q | 96 St | Coney Island-Stillwell Av
+== SB
+N | Coney Island-Stillwell Av | Atlantic Av-Barclays Ctr
+--
+N | Atlantic Av-Barclays Ctr | Coney Island-Stillwell Av
+--
+N | Coney Island-Stillwell Av | 14 St-Union Sq
+== G
+G | Fulton St | Court Sq
+--
+G | Court Sq | Fulton St
+== Sev
+7 | Court Sq | 34 St-Hudson Yards
+7 | 34 St-Hudson Yards | Times Sq-42 St
+GS | Times Sq-42 St | Grand Central-42 St
+--
+7 | 34 St-Hudson Yards | Court Sq
+--
+7 | Times Sq-42 St | 34 St-Hudson Yards
+7 | 34 St-Hudson Yards | Court Sq
+== GS
+GS | Times Sq-42 St | Grand Central-42 St
+--
+GS | Grand Central-42 St | Times Sq-42 St
+== E
+E | Queens Plaza | World Trade Center
+--
+E | World Trade Center | Queens Plaza
+--
+E | 14 St | World Trade Center
+== Lex
+6 | 96 St | 116 St
+6 | 116 St | Brooklyn Bridge-City Hall
+--
+6 | Brooklyn Bridge-City Hall | 116 St
+6 | 116 St | 96 St
+--
+6 | Grand Central-42 St | 116 St
+6 | 116 St | Brooklyn Bridge-City Hall
+== TwoAv
+Q | 96 St | 14 St-Union Sq
+--
+Q | 14 St-Union Sq | 96 St
+--
+Q | 96 St | Prospect Park
+== Lw
+L | 8 Av | Myrtle-Wyckoff Avs
+--
+L | Myrtle-Wyckoff Avs | 8 Av
+--
+L | 14 St-Union Sq | Myrtle-Wyckoff Avs
+--
+L | 14 St-Union Sq | 8 Av
+== FF
+4 | Brooklyn Bridge-City Hall | Franklin Av-Medgar Evers College
+--
+5 | Brooklyn Bridge-City Hall | Flatbush Av-Brooklyn College
+--
+4 | Franklin Av-Medgar Evers College | Brooklyn Bridge-City Hall
+SUFFIX
+2 | Flatbush Av-Brooklyn College | 135 St
+3 | 135 St | Harlem-148 St
+2 | [222] | Wakefield-241 St
+5 | Eastchester-Dyre Av | Morris Park
+6 | Pelham Bay Park | 125 St
+4 | 125 St | Woodlawn
+D | Norwood-205 St | Coney Island-Stillwell Av
+F | Coney Island-Stillwell Av | Jackson Hts-Roosevelt Av
+7 | 74 St-Broadway | Flushing-Main St
+7 | Flushing-Main St | Queensboro Plaza
+N | Queensboro Plaza | Astoria-Ditmars Blvd
+N | Astoria-Ditmars Blvd | 59 St
+R | 59 St | Bay Ridge-95 St

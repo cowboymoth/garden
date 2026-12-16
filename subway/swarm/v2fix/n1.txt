@@ -1,0 +1,8 @@
+T0 22:20
+F | Jamaica-179 St | Coney Island-Stillwell Av
+Q | Coney Island-Stillwell Av | 96 St
+A | Inwood-207 St | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | Broad Channel
+H | Broad Channel | Rockaway Park-Beach 116 St
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Ozone Park-Lefferts Blvd

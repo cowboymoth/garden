@@ -1,0 +1,4 @@
+T0 20:30
+W | Astoria-Ditmars Blvd | 86 St
+F | Coney Island-Stillwell Av | Sutphin Blvd
+J | Sutphin Blvd-Archer Av-JFK Airport | Broad St

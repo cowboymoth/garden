@@ -1,0 +1,16 @@
+loaded 475 stations, 16953 trips (2 days), 461618 connections in 422ms
+hand seed: 24:09:00 (first train 04:00:30), 39 legs kept
+greedy: 8 complete routes, best 24:09:00, median 24:09:00 (1s)
+  [  22s] worker 1 new best 24:07:30 (29 legs)
+  [  35s] worker 1 new best 23:50:00 (31 legs)
+  [  35s] worker 1 new best 23:45:00 (31 legs)
+annealing evals: 61321
+station-order seed decodes to 26:33:30
+  [   0s] perm worker 1 new best 26:32:00
+  [   0s] perm worker 1 new best 26:24:30
+  [   0s] perm worker 1 new best 26:14:30
+  [  39s] perm worker 1 new best 26:06:00
+perm annealing evals: ~170000
+
+BEST ROUTE: 26:06:00  (first train 04:02:00, last new station +1 06:08:00), 475/475 stations, ~26.3 km on foot
+wrote /Users/arakelian/Desktop/garden/subway/swarm/r2-1/polished.json

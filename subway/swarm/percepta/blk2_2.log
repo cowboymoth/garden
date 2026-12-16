@@ -1,0 +1,8 @@
+start +1 08:26:30 5
+it 5 best dit +1 07:31:30 end +1 08:44:00 miss 3
+it 44 best dit +1 07:10:30 end +1 08:26:30 miss 3
+it 192 best dit +1 06:22:30 end +1 07:36:30 miss 3
+it 249 best dit +1 05:05:00 end +1 06:29:00 miss 0
+it 354 best dit +1 04:05:00 end +1 05:29:30 miss 1
+it 444 best dit +1 04:05:00 end +1 05:29:30 miss 0
+BEST +1 05:29:30 elapsed +1 01:29:00 miss []

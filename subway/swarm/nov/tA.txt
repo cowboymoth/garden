@@ -1,0 +1,4 @@
+T0 22:57
+N | Astoria-Ditmars Blvd | Coney Island-Stillwell Av
+D | Coney Island-Stillwell Av | 36 St
+R | [R36] | Bay Ridge-95 St

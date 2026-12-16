@@ -1,0 +1,16 @@
+T0 01:30
+A | Far Rockaway-Mott Av | Broad Channel
+H | Broad Channel | Rockaway Park-Beach 116 St
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Rockaway Blvd
+A | Rockaway Blvd | Ozone Park-Lefferts Blvd
+A | Rockaway Blvd | Inwood-207 St
+1 | 215 St | Van Cortlandt Park-242 St
+1 | Van Cortlandt Park-242 St | South Ferry
+5 | Brooklyn Bridge-City Hall | Flatbush Av-Brooklyn College
+Q | Avenue H | Coney Island-Stillwell Av
+F | Coney Island-Stillwell Av | Jamaica-179 St
+E | Jamaica Center-York College | Jamaica-Van Wyck
+J | Sutphin Blvd-Archer Av-JFK Airport | Broadway Junction
+L | Broadway Junction | Canarsie-Rockaway Pkwy
+3 | New Lots Av | Harlem-148 St

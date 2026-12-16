@@ -1,0 +1,93 @@
+T0 03:35
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Far Rockaway-Mott Av
+A | Ozone Park-Lefferts Blvd | [A24]
+A | Inwood-207 St | [A24]
+6 | 125 St | Pelham Bay Park
+D | [A24] | Norwood-205 St
+4 | Woodlawn | [415]
+5 | [222] | 125 St
+5 | Morris Park | Eastchester-Dyre Av
+2 | Wakefield-241 St | 135 St
+3 | Harlem-148 St | New Lots Av
+L | Canarsie-Rockaway Pkwy | 8 Av
+J | Broad St | Myrtle Av
+M | Middle Village-Metropolitan Av | Myrtle Av
+E | Jamaica Center-York College | Jamaica-Van Wyck
+F | Jamaica-179 St | Forest Hills-71 Av
+L | Livonia Av | Canarsie-Rockaway Pkwy
+M | Forest Hills-71 Av | Jackson Hts-Roosevelt Av
+GS | Times Sq-42 St | Grand Central-42 St
+7 | 34 St-Hudson Yards | Grand Central-42 St
+2 | Wakefield-241 St | 135 St
+GS | Grand Central-42 St | Times Sq-42 St
+7 | Times Sq-42 St | Court Sq
+R | [R36] | Bay Ridge-95 St
+N | 8 Av | Coney Island-Stillwell Av
+FS | Prospect Park | Botanic Garden
+5 | Franklin Av-Medgar Evers College | Flatbush Av-Brooklyn College
+H | Rockaway Park-Beach 116 St | Broad Channel
+E | Jamaica Center-York College | Kew Gardens-Union Tpke
+E | Kew Gardens-Union Tpke | Jackson Hts-Roosevelt Av
+J | Myrtle Av | Broad St
+GS | Grand Central-42 St | Times Sq-42 St
+G | Court Sq | Hoyt-Schermerhorn Sts
+7 | 34 St-Hudson Yards | Grand Central-42 St
+2 | Wakefield-241 St | Flatbush Av-Brooklyn College
+6 | 96 St | Brooklyn Bridge-City Hall
+Q | Coney Island-Stillwell Av | 96 St
+2 | Wakefield-241 St | [222]
+5 | Franklin Av-Medgar Evers College | Flatbush Av-Brooklyn College
+E | Kew Gardens-Union Tpke | Jackson Hts-Roosevelt Av
+L | Canarsie-Rockaway Pkwy | 8 Av
+6 | 103 St | 116 St
+F | Forest Hills-71 Av | Jamaica-179 St
+D | [A24] | Norwood-205 St
+1 | South Ferry | Van Cortlandt Park-242 St
+D | [A24] | Norwood-205 St
+R | [R36] | Bay Ridge-95 St
+R | [R36] | Bay Ridge-95 St
+R | Forest Hills-71 Av | Jackson Hts-Roosevelt Av
+A | Inwood-207 St | [A24]
+D | [A24] | Coney Island-Stillwell Av
+D | Norwood-205 St | Coney Island-Stillwell Av
+Q | Newkirk Plaza | 96 St
+3 | Harlem-148 St | New Lots Av
+M | Forest Hills-71 Av | Myrtle Av
+R | 59 St | Bay Ridge-95 St
+6 | 96 St | Brooklyn Bridge-City Hall
+D | [A24] | Coney Island-Stillwell Av
+F | Kew Gardens-Union Tpke | Jamaica-179 St
+R | Forest Hills-71 Av | Jackson Hts-Roosevelt Av
+5 | Franklin Av-Medgar Evers College | Flatbush Av-Brooklyn College
+J | Jamaica Center-York College | Myrtle Av
+F | Kew Gardens-Union Tpke | Jamaica-179 St
+2 | Wakefield-241 St | [222]
+FS | Franklin Av | Botanic Garden
+7 | 5 Av | Court Sq
+F | Sutphin Blvd | Jackson Hts-Roosevelt Av
+E | Jamaica Center-York College | Kew Gardens-Union Tpke
+M | Myrtle Av | Middle Village-Metropolitan Av
+5 | Brooklyn Bridge-City Hall | Bowling Green
+M | Middle Village-Metropolitan Av | Myrtle Av
+D | Norwood-205 St | 36 St
+1 | South Ferry | Van Cortlandt Park-242 St
+4 | Borough Hall | Nevins St
+6 | 96 St | 116 St
+7 | 34 St-Hudson Yards | Grand Central-42 St
+J | Myrtle Av | 111 St
+FS | Franklin Av | Botanic Garden
+F | Jamaica-179 St | Forest Hills-71 Av
+6 | 96 St | Brooklyn Bridge-City Hall
+F | Forest Hills-71 Av | Jamaica-179 St
+F | Coney Island-Stillwell Av | 42 St-Bryant Pk
+7 | Flushing-Main St | Queensboro Plaza
+G | Court Sq | Hoyt-Schermerhorn Sts
+R | Forest Hills-71 Av | Jackson Hts-Roosevelt Av
+H | Rockaway Park-Beach 116 St | Broad Channel
+2 | Wakefield-241 St | 135 St
+G | Court Sq | Fulton St
+4 | Woodlawn | 125 St
+N | Astoria-Ditmars Blvd | Jay St-MetroTech
+5 | [222] | 125 St
+4 | Borough Hall | Nevins St

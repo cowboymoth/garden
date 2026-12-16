@@ -1,0 +1,50 @@
+T0 03:50
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | Inwood-207 St
+#BODY
+1 | [108] | [101]   # 207 St -> Van Cortlandt Park-242 St
+4 | [401] | [415]   # Woodlawn -> 149 St-Hostos
+5 | [222] | [621]   # 149 St-Hostos -> 125 St
+6 | [621] | [601]   # 125 St -> Pelham Bay Park
+5 | [505] | [501]   # Morris Park -> Eastchester-Dyre Av
+2 | [201] | [224]   # Wakefield-241 St -> 135 St
+3 | [301] | [257]   # Harlem-148 St -> New Lots Av
+L | [L26] | [L29]   # Livonia Av -> Canarsie-Rockaway Pkwy
+L | [L29] | [L01]   # Canarsie-Rockaway Pkwy -> 8 Av
+A | [A42] | [A51]   # Hoyt-Schermerhorn Sts -> Broadway Junction
+7 | [726] | [723]   # 34 St-Hudson Yards -> Grand Central-42 St
+GS | [901] | [902]   # Grand Central-42 St -> Times Sq-42 St
+7 | [725] | [719]   # Times Sq-42 St -> Court Sq
+G | [G22] | [A42]   # Court Sq -> Hoyt-Schermerhorn Sts
+J | [J27] | [M13]   # Broadway Junction -> Lorimer St
+M | [M01] | [M11]   # Middle Village-Metropolitan Av -> Myrtle Av
+J | [M23] | [M11]   # Broad St -> Myrtle Av
+J | [M11] | [J13]   # Myrtle Av -> 111 St
+M | [M11] | [M01]   # Myrtle Av -> Middle Village-Metropolitan Av
+A | [A65] | [A63]   # Ozone Park-Lefferts Blvd -> 104 St
+J | [J14] | [G05]   # 104 St -> Jamaica Center-York College
+E | [G05] | [F06]   # Jamaica Center-York College -> Kew Gardens-Union Tpke
+F | [F06] | [F01]   # Kew Gardens-Union Tpke -> Jamaica-179 St
+F | [F01] | [G08]   # Jamaica-179 St -> Forest Hills-71 Av
+R | [G08] | [G14]   # Forest Hills-71 Av -> Jackson Hts-Roosevelt Av
+E | [A32] | [E01]   # W 4 St-Wash Sq -> World Trade Center
+4 | [235] | [239]   # Atlantic Av-Barclays Ctr -> Franklin Av-Medgar Evers College
+1 | [142] | [101]   # South Ferry -> Van Cortlandt Park-242 St
+D | [D01] | [D43]   # Norwood-205 St -> Coney Island-Stillwell Av
+N | [D43] | [R41]   # Coney Island-Stillwell Av -> 59 St
+FS | [S01] | [S04]   # Franklin Av -> Botanic Garden
+2 | [247] | [239]   # Flatbush Av-Brooklyn College -> Franklin Av-Medgar Evers College
+4 | [239] | [640]   # Franklin Av-Medgar Evers College -> Brooklyn Bridge-City Hall
+6 | [640] | [632]   # Brooklyn Bridge-City Hall -> 33 St
+5 | [239] | [247]   # Franklin Av-Medgar Evers College -> Flatbush Av-Brooklyn College
+6 | [622] | [625]   # 116 St -> 96 St
+Q | [Q05] | [D43]   # 96 St -> Coney Island-Stillwell Av
+F | [D43] | [B04]   # Coney Island-Stillwell Av -> 21 St-Queensbridge
+F | [B04] | [G14]   # 21 St-Queensbridge -> Jackson Hts-Roosevelt Av
+7 | [710] | [701]   # 74 St-Broadway -> Flushing-Main St
+3 | [224] | [301]   # 135 St -> Harlem-148 St
+#END
+N | Queensboro Plaza | Astoria-Ditmars Blvd
+N | Astoria-Ditmars Blvd | 59 St
+R | 59 St | Bay Ridge-95 St

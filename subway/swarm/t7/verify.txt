@@ -1,0 +1,6 @@
+rides: 94, walks: 44
+stations stopped at: 475 / 475 served by weekday subway trips
+missing: []
+street distance on foot: 22.8 mi, fastest pace used: 7.0 mph
+elapsed (first train -> last new station): 24:50:00
+no timing/stop errors []

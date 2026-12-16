@@ -1,0 +1,35 @@
+# re-downloadable / regenerable data (subwaydata.nyc archive, MTA GTFS, live feed recordings)
+realday/2026-*/
+realday/raw/
+realday/raw_built_backup/
+realday_clean/
+gtfs/
+live/raw/
+live/supp/
+live/plan_*/
+live/actual_*/
+swarm/**/cache/
+swarm/**/*.pkl
+swarm/**/stop_times.txt
+*.tar.xz
+*.zip
+# compiled solver binaries (build with: go build -o solver solver.go)
+solver
+solver_*
+fixwork
+!*.go
+# other compiled binaries found in swarm/
+swarm/m1-brooklyn/bsolver
+swarm/percepta/dec/dec
+swarm/r2-1/dec/dec
+swarm/r2-3/dec/dec
+swarm/r3-0/decbin
+swarm/r3-1/dec/dec
+swarm/r3-1/dec2/dec2
+swarm/r3-2/tools/dec
+swarm/r3-2/tools/solv/solv
+swarm/rd1-diagnose/tools/fsolver
+swarm/rd1-midday/fsolver
+swarm/rd1-slack/mysolver/mysolver
+swarm/s2-plan/msolver/msolver
+swarm/southstart/dec/dec

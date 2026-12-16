@@ -1,0 +1,14 @@
+E | Jamaica Center-York College | Kew Gardens-Union Tpke
+F | Kew Gardens-Union Tpke | Jamaica-179 St
+F | Jamaica-179 St | Forest Hills-71 Av
+--
+E | Jamaica Center-York College | Jamaica-Van Wyck
+F | Sutphin Blvd | Jamaica-179 St
+F | Jamaica-179 St | Forest Hills-71 Av
+--
+E | Jamaica Center-York College | Jamaica-Van Wyck
+F | Parsons Blvd | Jamaica-179 St
+F | Jamaica-179 St | Forest Hills-71 Av
+--
+E | Jamaica Center-York College | Jamaica-Van Wyck
+F | Jamaica-179 St | Forest Hills-71 Av

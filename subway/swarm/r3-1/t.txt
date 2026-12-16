@@ -1,0 +1,23 @@
+T0 03:00
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | Inwood-207 St
+1 | Van Cortlandt Park-242 St | South Ferry
+G | [A42] | [G22]
+7X | [726] | [725]
+Q | Coney Island-Stillwell Av | 96 St
+2 | [201] | [211]
+D | [D01] | [D13]
+Z | [G05] | [M23]
+GS | [901] | [902]
+L | [L01] | [L29]
+3 | New Lots Av | Franklin Av-Medgar Evers College
+FS | [S04] | [S01]
+2 | [247] | [246]
+2 | [219] | [214]
+5 | Morris Park | Eastchester-Dyre Av
+6X | Pelham Bay Park | Parkchester
+6 | Parkchester | Brooklyn Bridge-City Hall
+M | [M11] | [M01]
+7 | [701] | [718]
+N | [R09] | [R01]

@@ -1,0 +1,37 @@
+T0 03:40
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | Rockaway Blvd
+A | Ozone Park-Lefferts Blvd | Inwood-207 St
+1 | 215 St | Van Cortlandt Park-242 St
+1 | Van Cortlandt Park-242 St | South Ferry
+4 | Bowling Green | Brooklyn Bridge-City Hall
+6 | Brooklyn Bridge-City Hall | Pelham Bay Park
+5 | Morris Park | Eastchester-Dyre Av
+2 | Wakefield-241 St | [222]
+4 | [415] | [416]
+4 | [416] | Woodlawn
+D | Norwood-205 St | [D13]
+3 | Harlem-148 St | [227]
+3 | [227] | New Lots Av
+L | Canarsie-Rockaway Pkwy | 8 Av
+E | [A31] | World Trade Center
+D | Grand St | Broadway-Lafayette St
+J | Bowery | Broad St
+M | Middle Village-Metropolitan Av | Myrtle Av
+E | Jamaica Center-York College | 5 Av/53 St
+E | [D14] | [F11]
+G | Court Sq | Hoyt-Schermerhorn Sts
+4 | [423] | [235]
+R | [R31] | [R45]
+D | [R36] | Coney Island-Stillwell Av
+Q | Coney Island-Stillwell Av | Prospect Park
+FS | Prospect Park | Franklin Av
+6 | 96 St | Grand Central-42 St
+5 | Franklin Av-Medgar Evers College | Flatbush Av-Brooklyn College
+Q | Newkirk Plaza | 96 St
+GS | Times Sq-42 St | Grand Central-42 St
+7 | 34 St-Hudson Yards | Times Sq-42 St
+7 | Queensboro Plaza | Flushing-Main St
+W | Astoria-Ditmars Blvd | 86 St
+F | Coney Island-Stillwell Av | Jamaica-179 St

@@ -1,0 +1,57 @@
+T0 02:00
+A | Far Rockaway-Mott Av | Broad Channel
+H | Broad Channel | Rockaway Park-Beach 116 St
+A | Broad Channel | Rockaway Blvd
+A | Rockaway Blvd | Ozone Park-Lefferts Blvd
+A | Rockaway Blvd | Inwood-207 St
+E | Forest Hills-71 Av | Jamaica Center-York College
+1 | 215 St | Van Cortlandt Park-242 St
+1 | Van Cortlandt Park-242 St | South Ferry
+4 | Borough Hall | Brooklyn Bridge-City Hall
+6 | Brooklyn Bridge-City Hall | Pelham Bay Park
+5 | Morris Park | Eastchester-Dyre Av
+4 | Bowling Green | Borough Hall
+2 | Wakefield-241 St | 135 St
+3 | 135 St | Harlem-148 St
+3 | Harlem-148 St | 110 St-Malcolm X Plaza
+5 | Brooklyn Bridge-City Hall | Flatbush Av-Brooklyn College
+E | Jamaica Center-York College | Jamaica-Van Wyck
+D | Norwood-205 St | Coney Island-Stillwell Av
+F | Coney Island-Stillwell Av | Jamaica-179 St
+J | Sutphin Blvd-Archer Av-JFK Airport | Myrtle Av
+E | Jamaica Center-York College | Jamaica-Van Wyck
+M | Middle Village-Metropolitan Av | Forest Hills-71 Av
+7 | 74 St-Broadway | Queensboro Plaza
+3 | 135 St | Harlem-148 St
+W | Astoria-Ditmars Blvd | Whitehall St-South Ferry
+J | Broad St | Bowery
+A | Broad Channel | Rockaway Blvd
+N | Lexington Av/59 St | Astoria-Ditmars Blvd
+2 | Park Place | Flatbush Av-Brooklyn College
+4 | [415] | Woodlawn
+J | Sutphin Blvd-Archer Av-JFK Airport | Myrtle Av
+3 | 96 St | Harlem-148 St
+3 | Franklin Av-Medgar Evers College | New Lots Av
+F | Jamaica-179 St | Coney Island-Stillwell Av
+W | Astoria-Ditmars Blvd | Whitehall St-South Ferry
+L | Canarsie-Rockaway Pkwy | 8 Av
+G | Court Sq | Hoyt-Schermerhorn Sts
+5 | Morris Park | Eastchester-Dyre Av
+5 | Eastchester-Dyre Av | Morris Park
+R | Court St | Bay Ridge-95 St
+E | Jamaica Center-York College | Jamaica-Van Wyck
+E | Forest Hills-71 Av | Jamaica Center-York College
+J | Sutphin Blvd-Archer Av-JFK Airport | Broadway Junction
+Q | Coney Island-Stillwell Av | Prospect Park
+2 | [222] | Wakefield-241 St
+FS | Prospect Park | Franklin Av
+Q | Prospect Park | 96 St
+E | [A34] | World Trade Center
+GS | Grand Central-42 St | Times Sq-42 St
+J | Jamaica Center-York College | Myrtle Av
+F | Church Av | Coney Island-Stillwell Av
+4 | [415] | Woodlawn
+J | Sutphin Blvd-Archer Av-JFK Airport | Broad St
+7 | Times Sq-42 St | 34 St-Hudson Yards
+7 | 34 St-Hudson Yards | Flushing-Main St
+D | 145 St | Norwood-205 St

@@ -1,0 +1,33 @@
+T0 21:15
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | Inwood-207 St
+1 | 215 St | Van Cortlandt Park-242 St
+4 | Woodlawn | [235]
+D | [R31] | Coney Island-Stillwell Av
+F | Coney Island-Stillwell Av | Jamaica-179 St
+J | Jamaica Center-York College | Broad St
+1 | South Ferry | Van Cortlandt Park-242 St
+D | Norwood-205 St | Bedford Park Blvd
+B | Bedford Park Blvd | 161 St-Yankee Stadium
+2 | [222] | Wakefield-241 St
+5 | Eastchester-Dyre Av | Morris Park
+6X | Pelham Bay Park | Parkchester
+6 | Parkchester | 3 Av-138 St
+3 | Harlem-148 St | New Lots Av
+L | Livonia Av | Canarsie-Rockaway Pkwy
+L | Canarsie-Rockaway Pkwy | Myrtle-Wyckoff Avs
+M | Myrtle-Wyckoff Avs | Middle Village-Metropolitan Av
+M | Middle Village-Metropolitan Av | Myrtle Av
+G | Flushing Av | Court Sq
+7 | Court Sq | Flushing-Main St
+7 | Flushing-Main St | 34 St-Hudson Yards
+L | 8 Av | Lorimer St
+G | Metropolitan Av | Hoyt-Schermerhorn Sts
+2 | Hoyt St | Flatbush Av-Brooklyn College
+Q | Newkirk Plaza | Prospect Park
+FS | Prospect Park | Franklin Av
+FS | Franklin Av | Prospect Park
+Q | Prospect Park | Coney Island-Stillwell Av
+N | Coney Island-Stillwell Av | 59 St
+R | 59 St | Bay Ridge-95 St

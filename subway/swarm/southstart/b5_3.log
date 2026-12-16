@@ -1,0 +1,12 @@
+start 29 25 miss 2 ['248', '249']
+[    0s it 2] best 29:22:30 miss 2
+[    0s it 3] best 26:41:00 miss 0
+[    0s it 24] best 26:40:30 miss 0
+[    0s it 87] best 26:34:00 miss 0
+[    0s it 91] best 26:14:30 miss 0
+[    0s it 216] best 26:14:00 miss 0
+[    2s it 3202] best 25:55:30 miss 0
+[   18s it 20481] best 25:44:00 miss 0
+[   27s it 29101] best 25:35:30 miss 0
+iterations 120877
+wrote b5o_3.txt

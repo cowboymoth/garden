@@ -1,0 +1,17 @@
+T0 00:00
+2 | Wakefield-241 St | Flatbush Av-Brooklyn College
+Q | Newkirk Plaza | Coney Island-Stillwell Av
+N | Coney Island-Stillwell Av | Astoria-Ditmars Blvd
+E | Queens Plaza | Jamaica Center-York College
+J | Jamaica Center-York College | Broad St
+1 | South Ferry | Van Cortlandt Park-242 St
+D | Norwood-205 St | Bedford Park Blvd
+B | Bedford Park Blvd | [D11]
+4 | [414] | Woodlawn
+5 | Eastchester-Dyre Av | Morris Park
+6X | Pelham Bay Park | Parkchester
+6 | Parkchester | Brooklyn Bridge-City Hall
+4 | Brooklyn Bridge-City Hall | Franklin Av-Medgar Evers College
+3 | Franklin Av-Medgar Evers College | New Lots Av
+L | Livonia Av | Canarsie-Rockaway Pkwy
+L | Canarsie-Rockaway Pkwy | Broadway Junction

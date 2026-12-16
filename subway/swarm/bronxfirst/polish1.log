@@ -1,0 +1,23 @@
+loaded 475 stations, 16953 trips (2 days), 461618 connections in 677ms
+hand seed: 28:27:30 (first train 00:19:00), 35 legs kept
+greedy: 8 complete routes, best 28:27:30, median 28:27:30 (1s)
+  [   0s] worker 1 new best 28:24:30 (33 legs)
+  [   9s] worker 0 new best 28:05:30 (35 legs)
+  [  20s] worker 1 new best 27:56:30 (28 legs)
+annealing evals: 50553
+station-order seed decodes to 30:13:00
+  [   0s] perm worker 1 new best 30:01:00
+  [   0s] perm worker 1 new best 29:46:30
+  [   6s] perm worker 0 new best 29:34:30
+  [   6s] perm worker 0 new best 29:23:00
+  [   8s] perm worker 0 new best 29:03:00
+  [   9s] perm worker 0 new best 28:56:00
+  [  10s] perm worker 0 new best 28:25:30
+  [  15s] perm worker 1 new best 28:23:00
+  [  33s] perm worker 1 new best 28:18:30
+  [  61s] perm worker 1 new best 28:07:30
+  [ 138s] perm worker 0 new best 27:47:30
+perm annealing evals: ~152000
+
+BEST ROUTE: 27:47:30  (first train 00:39:00, last new station +1 04:26:30), 475/475 stations, ~36.5 km on foot
+wrote /Users/arakelian/Desktop/garden/subway/swarm/bronxfirst/polished1.json

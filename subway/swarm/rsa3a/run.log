@@ -1,0 +1,4 @@
+RSA start: fit 42 days | under 0 | good 25:51:21 | p25 26:01:23 | median 28:47:23 | best 22:41:04
+           val 14 days | under 0 | good 27:19:50 | p25 28:31:41 | median 29:45:13 | best 22:27:05
+21:38:20 NEW BEST (fit good 25:47:46 p25 25:20:37 best 22:41:04) | VAL under 0 good 27:19:50 p25 28:31:41 median 29:45:13 best 22:14:48 | legs 54 start 2:20:00 -> swarm/rsa3a/rsa_val283141.legs
+21:39:22 tried 200 (3.0/s) accepted 103 | current good 26:33:23 | fit best good 25:47:46 p25 25:20:37 | val best good 27:19:50 p25 28:31:41

@@ -1,0 +1,2153 @@
+1 | [101] | [106]
+1 | [101] | [107]
+1 | [101] | [120]
+1 | [101] | [123]
+1 | [101] | [142]
+1 | [103] | [101]
+1 | [103] | [142]
+1 | [104] | [101]
+1 | [106] | [103]
+1 | [106] | [104]
+1 | [107] | [101]
+1 | [107] | [106]
+1 | [108] | [101]
+1 | [108] | [106]
+1 | [108] | [107]
+1 | [108] | South Ferry
+1 | [108] | Van Cortlandt Park-242 St
+1 | [112] | [142]
+1 | [112] | South Ferry
+1 | [112] | Van Cortlandt Park-242 St
+1 | [114] | [113]
+1 | [116] | [114]
+1 | [120] | [123]
+1 | [127] | [121]
+1 | [128] | [142]
+1 | [129] | [112]
+1 | [136] | [110]
+1 | [137] | [138]
+1 | [137] | South Ferry
+1 | [139] | [142]
+1 | [142] | [101]
+1 | [142] | [103]
+1 | [142] | [120]
+1 | [142] | [124]
+1 | [142] | [138]
+1 | [142] | [139]
+1 | [142] | 215 St
+1 | 168 St | Van Cortlandt Park-242 St
+1 | 168 St-Washington Hts | 215 St
+1 | 168 St-Washington Hts | South Ferry
+1 | 168 St-Washington Hts | Van Cortlandt Park-242 St
+1 | 207 St | 215 St
+1 | 207 St | 238 St
+1 | 207 St | South Ferry
+1 | 207 St | Van Cortlandt Park-242 St
+1 | 215 St | 145 St
+1 | 215 St | Chambers St
+1 | 215 St | Van Cortlandt Park-242 St
+1 | 34 St-Penn Station | South Ferry
+1 | 34 St-Penn Station | Van Cortlandt Park-242 St
+1 | 96 St | [101]
+1 | 96 St | Chambers St
+1 | 96 St | South Ferry
+1 | 96 St | Van Cortlandt Park-242 St
+1 | Chambers St | South Ferry
+1 | Chambers St | Van Cortlandt Park-242 St
+1 | Dyckman St | South Ferry
+1 | South Ferry | [107]
+1 | South Ferry | 231 St
+1 | South Ferry | 238 St
+1 | South Ferry | 96 St
+1 | South Ferry | Chambers St
+1 | South Ferry | Van Cortlandt Park-242 St
+1 | Times Sq-42 St | Van Cortlandt Park-242 St
+1 | Van Cortlandt Park-242 St | [142]
+1 | Van Cortlandt Park-242 St | 145 St
+1 | Van Cortlandt Park-242 St | 207 St
+1 | Van Cortlandt Park-242 St | 215 St
+1 | Van Cortlandt Park-242 St | 238 St
+1 | Van Cortlandt Park-242 St | 96 St
+1 | Van Cortlandt Park-242 St | Chambers St
+1 | Van Cortlandt Park-242 St | South Ferry
+1 | Van Cortlandt Park-242 St | Times Sq-42 St
+1 | WTC Cortlandt | [101]
+1 | WTC Cortlandt | [142]
+1 | WTC Cortlandt | Van Cortlandt Park-242 St
+2 | [120] | [127]
+2 | [120] | Flatbush Av-Brooklyn College
+2 | [120] | Wakefield-241 St
+2 | [123] | [122]
+2 | [124] | [123]
+2 | [124] | Flatbush Av-Brooklyn College
+2 | [136] | [134]
+2 | [136] | Flatbush Av-Brooklyn College
+2 | [201] | [205]
+2 | [201] | [208]
+2 | [201] | [210]
+2 | [201] | [211]
+2 | [201] | [215]
+2 | [201] | [217]
+2 | [201] | [218]
+2 | [201] | [219]
+2 | [201] | [221]
+2 | [201] | [222]
+2 | [201] | [224]
+2 | [201] | [226]
+2 | [201] | [237]
+2 | [201] | [247]
+2 | [204] | [224]
+2 | [210] | [214]
+2 | [214] | [215]
+2 | [217] | [219]
+2 | [217] | [247]
+2 | [219] | [224]
+2 | [220] | [201]
+2 | [221] | [224]
+2 | [221] | [227]
+2 | [221] | [247]
+2 | [222] | [201]
+2 | [222] | [208]
+2 | [222] | [218]
+2 | [222] | Wakefield-241 St
+2 | [224] | [239]
+2 | [224] | [247]
+2 | [224] | Franklin Av-Medgar Evers College
+2 | [227] | [201]
+2 | [228] | [235]
+2 | [232] | [224]
+2 | [232] | [247]
+2 | [232] | 110 St-Malcolm X Plaza
+2 | [232] | Flatbush Av-Brooklyn College
+2 | [232] | Park Place
+2 | [232] | Wakefield-241 St
+2 | [237] | [257]
+2 | [239] | [201]
+2 | [239] | [224]
+2 | [239] | [247]
+2 | [242] | [224]
+2 | [242] | [245]
+2 | [242] | [247]
+2 | [243] | [241]
+2 | [243] | [246]
+2 | [243] | [247]
+2 | [243] | Flatbush Av-Brooklyn College
+2 | [244] | [237]
+2 | [244] | Wakefield-241 St
+2 | [245] | [201]
+2 | [246] | [247]
+2 | [247] | [201]
+2 | [247] | [218]
+2 | [247] | [222]
+2 | [247] | [224]
+2 | [247] | [235]
+2 | [247] | [237]
+2 | [247] | [238]
+2 | [247] | [239]
+2 | [247] | Times Sq-42 St
+2 | [250] | [222]
+2 | [250] | [236]
+2 | [257] | [208]
+2 | 110 St-Malcolm X Plaza | Wakefield-241 St
+2 | 135 St | Atlantic Av-Barclays Ctr
+2 | 135 St | Flatbush Av-Brooklyn College
+2 | 135 St | Franklin Av-Medgar Evers College
+2 | 34 St-Penn Station | 96 St
+2 | 96 St | Flatbush Av-Brooklyn College
+2 | 96 St | Times Sq-42 St
+2 | 96 St | Wakefield-241 St
+2 | Atlantic Av-Barclays Ctr | [123]
+2 | Atlantic Av-Barclays Ctr | Flatbush Av-Brooklyn College
+2 | Atlantic Av-Barclays Ctr | Franklin Av-Medgar Evers College
+2 | Clark St | Flatbush Av-Brooklyn College
+2 | Flatbush Av-Brooklyn College | [127]
+2 | Flatbush Av-Brooklyn College | [201]
+2 | Flatbush Av-Brooklyn College | 135 St
+2 | Flatbush Av-Brooklyn College | Atlantic Av-Barclays Ctr
+2 | Flatbush Av-Brooklyn College | Borough Hall
+2 | Flatbush Av-Brooklyn College | Chambers St
+2 | Flatbush Av-Brooklyn College | Franklin Av-Medgar Evers College
+2 | Flatbush Av-Brooklyn College | Times Sq-42 St
+2 | Flatbush Av-Brooklyn College | Wakefield-241 St
+2 | Franklin Av-Medgar Evers College | [222]
+2 | Franklin Av-Medgar Evers College | Flatbush Av-Brooklyn College
+2 | Franklin Av-Medgar Evers College | Times Sq-42 St
+2 | Franklin Av-Medgar Evers College | Wakefield-241 St
+2 | Hoyt St | Flatbush Av-Brooklyn College
+2 | Park Place | [232]
+2 | Park Place | [235]
+2 | Park Place | [247]
+2 | Park Place | Flatbush Av-Brooklyn College
+2 | Wakefield-241 St | [134]
+2 | Wakefield-241 St | [208]
+2 | Wakefield-241 St | [222]
+2 | Wakefield-241 St | [235]
+2 | Wakefield-241 St | [236]
+2 | Wakefield-241 St | 110 St-Malcolm X Plaza
+2 | Wakefield-241 St | 135 St
+2 | Wakefield-241 St | 138 St-Grand Concourse
+2 | Wakefield-241 St | 3 Av-149 St
+2 | Wakefield-241 St | 96 St
+2 | Wakefield-241 St | Borough Hall
+2 | Wakefield-241 St | Central Park North-110 St
+2 | Wakefield-241 St | E 180 St
+2 | Wakefield-241 St | Flatbush Av-Brooklyn College
+2 | Wakefield-241 St | Franklin Av-Medgar Evers College
+2 | Wall St | [239]
+2 | Wall St | Flatbush Av-Brooklyn College
+3 | [128] | [132]
+3 | [132] | [224]
+3 | [132] | [237]
+3 | [132] | 135 St
+3 | [132] | Harlem-148 St
+3 | [224] | [120]
+3 | [224] | [132]
+3 | [224] | [225]
+3 | [224] | [257]
+3 | [224] | [301]
+3 | [224] | Nevins St
+3 | [224] | New Lots Av
+3 | [225] | [226]
+3 | [225] | [227]
+3 | [225] | [257]
+3 | [226] | [302]
+3 | [228] | [231]
+3 | [229] | [231]
+3 | [229] | Harlem-148 St
+3 | [229] | New Lots Av
+3 | [230] | [231]
+3 | [230] | [257]
+3 | [230] | Harlem-148 St
+3 | [230] | New Lots Av
+3 | [231] | [248]
+3 | [232] | Clark St
+3 | [232] | Park Place
+3 | [234] | [257]
+3 | [237] | [238]
+3 | [237] | [254]
+3 | [237] | [257]
+3 | [238] | [257]
+3 | [239] | [257]
+3 | [239] | [301]
+3 | [239] | [302]
+3 | [239] | New Lots Av
+3 | [248] | [132]
+3 | [248] | [256]
+3 | [249] | [257]
+3 | [250] | [257]
+3 | [250] | Harlem-148 St
+3 | [250] | New Lots Av
+3 | [253] | [254]
+3 | [253] | [255]
+3 | [253] | [256]
+3 | [253] | [301]
+3 | [254] | [239]
+3 | [254] | [249]
+3 | [254] | [257]
+3 | [254] | [302]
+3 | [254] | Crown Hts-Utica Av
+3 | [254] | Franklin Av-Medgar Evers College
+3 | [255] | [249]
+3 | [256] | [249]
+3 | [256] | [255]
+3 | [256] | [257]
+3 | [256] | [302]
+3 | [257] | [120]
+3 | [257] | [224]
+3 | [257] | [237]
+3 | [257] | [238]
+3 | [257] | [239]
+3 | [257] | [248]
+3 | [257] | [249]
+3 | [257] | [250]
+3 | [257] | [301]
+3 | [301] | [224]
+3 | [301] | [225]
+3 | [301] | [226]
+3 | [301] | [227]
+3 | [301] | [229]
+3 | [301] | [230]
+3 | [301] | [232]
+3 | [301] | [233]
+3 | [301] | [234]
+3 | [301] | [239]
+3 | [301] | [254]
+3 | [301] | [257]
+3 | [301] | [302]
+3 | [301] | New Lots Av
+3 | [302] | [123]
+3 | [302] | [224]
+3 | [302] | [301]
+3 | [302] | Harlem-148 St
+3 | [302] | Wall St
+3 | 110 St-Malcolm X Plaza | Harlem-148 St
+3 | 125 St | Harlem-148 St
+3 | 135 St | 14 St
+3 | 135 St | Harlem-148 St
+3 | 96 St | Harlem-148 St
+3 | 96 St | Nevins St
+3 | Chambers St | New Lots Av
+3 | Clark St | Harlem-148 St
+3 | Clark St | New Lots Av
+3 | Crown Hts-Utica Av | [120]
+3 | Crown Hts-Utica Av | [301]
+3 | Crown Hts-Utica Av | Harlem-148 St
+3 | Crown Hts-Utica Av | New Lots Av
+3 | Franklin Av-Medgar Evers College | [301]
+3 | Franklin Av-Medgar Evers College | 110 St-Malcolm X Plaza
+3 | Franklin Av-Medgar Evers College | Harlem-148 St
+3 | Franklin Av-Medgar Evers College | New Lots Av
+3 | Harlem-148 St | [132]
+3 | Harlem-148 St | [224]
+3 | Harlem-148 St | [231]
+3 | Harlem-148 St | [232]
+3 | Harlem-148 St | [302]
+3 | Harlem-148 St | 110 St-Malcolm X Plaza
+3 | Harlem-148 St | 135 St
+3 | Harlem-148 St | 14 St
+3 | Harlem-148 St | 145 St
+3 | Harlem-148 St | 96 St
+3 | Harlem-148 St | Borough Hall
+3 | Harlem-148 St | Central Park North-110 St
+3 | Harlem-148 St | Chambers St
+3 | Harlem-148 St | Crown Hts-Utica Av
+3 | Harlem-148 St | Franklin Av-Medgar Evers College
+3 | Harlem-148 St | Fulton St
+3 | Harlem-148 St | Nevins St
+3 | Harlem-148 St | New Lots Av
+3 | Harlem-148 St | Times Sq-42 St
+3 | Harlem-148 St | Wall St
+3 | Hoyt St | New Lots Av
+3 | Nevins St | [302]
+3 | Nevins St | New Lots Av
+3 | New Lots Av | [132]
+3 | New Lots Av | [250]
+3 | New Lots Av | 96 St
+3 | New Lots Av | Atlantic Av-Barclays Ctr
+3 | New Lots Av | Chambers St
+3 | New Lots Av | Crown Hts-Utica Av
+3 | New Lots Av | Franklin Av-Medgar Evers College
+3 | New Lots Av | Harlem-148 St
+3 | New Lots Av | Pennsylvania Av
+3 | New Lots Av | Wall St
+3 | Park Place | Harlem-148 St
+3 | Park Place | New Lots Av
+3 | Times Sq-42 St | Harlem-148 St
+3 | Wall St | Harlem-148 St
+3 | Wall St | New Lots Av
+4 | [234] | [423]
+4 | [235] | [239]
+4 | [235] | [249]
+4 | [235] | [420]
+4 | [235] | [621]
+4 | [235] | [640]
+4 | [235] | Bowling Green
+4 | [238] | [239]
+4 | [239] | [640]
+4 | [250] | [257]
+4 | [250] | [621]
+4 | [250] | Grand Central-42 St
+4 | [257] | [239]
+4 | [257] | [250]
+4 | [401] | [408]
+4 | [401] | [410]
+4 | [401] | [415]
+4 | [401] | [416]
+4 | [401] | [420]
+4 | [401] | [621]
+4 | [401] | [623]
+4 | [401] | [624]
+4 | [401] | [629]
+4 | [401] | Bowling Green
+4 | [402] | [401]
+4 | [402] | Crown Hts-Utica Av
+4 | [408] | [401]
+4 | [411] | [629]
+4 | [413] | [402]
+4 | [414] | Crown Hts-Utica Av
+4 | [414] | Franklin Av-Medgar Evers College
+4 | [414] | Woodlawn
+4 | [415] | [401]
+4 | [415] | [423]
+4 | [415] | 125 St
+4 | [415] | 138 St-Grand Concourse
+4 | [415] | 86 St
+4 | [415] | Nevins St
+4 | [415] | Woodlawn
+4 | [416] | [401]
+4 | [416] | [621]
+4 | [416] | [622]
+4 | [416] | [624]
+4 | [416] | 86 St
+4 | [416] | New Lots Av
+4 | [418] | [239]
+4 | [418] | [401]
+4 | [418] | [420]
+4 | [418] | [423]
+4 | [418] | [640]
+4 | [418] | 125 St
+4 | [418] | Franklin Av-Medgar Evers College
+4 | [420] | [423]
+4 | [420] | [621]
+4 | [420] | [640]
+4 | [420] | 86 St
+4 | [420] | Borough Hall
+4 | [423] | [234]
+4 | [423] | [236]
+4 | [423] | [250]
+4 | [423] | [420]
+4 | [423] | [640]
+4 | [423] | Bowling Green
+4 | [423] | Crown Hts-Utica Av
+4 | [423] | Franklin Av-Medgar Evers College
+4 | [423] | Nevins St
+4 | [621] | [401]
+4 | [621] | [415]
+4 | [621] | [416]
+4 | [621] | [423]
+4 | [621] | Woodlawn
+4 | [622] | [638]
+4 | [627] | [416]
+4 | [627] | [633]
+4 | [627] | Bowling Green
+4 | [632] | [419]
+4 | [632] | [634]
+4 | [633] | [636]
+4 | [634] | [420]
+4 | [634] | [636]
+4 | [640] | [250]
+4 | [640] | [416]
+4 | [640] | [423]
+4 | [640] | Franklin Av-Medgar Evers College
+4 | 125 St | [415]
+4 | 125 St | [423]
+4 | 125 St | 138 St-Grand Concourse
+4 | 125 St | 86 St
+4 | 125 St | New Lots Av
+4 | 125 St | Woodlawn
+4 | 138 St-Grand Concourse | 125 St
+4 | 138 St-Grand Concourse | 86 St
+4 | 138 St-Grand Concourse | Brooklyn Bridge-City Hall
+4 | 138 St-Grand Concourse | Grand Central-42 St
+4 | 138 St-Grand Concourse | New Lots Av
+4 | 138 St-Grand Concourse | Woodlawn
+4 | 149 St-Hostos | Bowling Green
+4 | Atlantic Av-Barclays Ctr | [415]
+4 | Atlantic Av-Barclays Ctr | Borough Hall
+4 | Atlantic Av-Barclays Ctr | Bowling Green
+4 | Atlantic Av-Barclays Ctr | Crown Hts-Utica Av
+4 | Atlantic Av-Barclays Ctr | Franklin Av-Medgar Evers College
+4 | Atlantic Av-Barclays Ctr | Nevins St
+4 | Borough Hall | [239]
+4 | Borough Hall | [416]
+4 | Borough Hall | Atlantic Av-Barclays Ctr
+4 | Borough Hall | Bowling Green
+4 | Borough Hall | Brooklyn Bridge-City Hall
+4 | Borough Hall | Crown Hts-Utica Av
+4 | Borough Hall | Franklin Av-Medgar Evers College
+4 | Borough Hall | Fulton St
+4 | Borough Hall | Nevins St
+4 | Borough Hall | Woodlawn
+4 | Bowling Green | [401]
+4 | Bowling Green | [415]
+4 | Bowling Green | [423]
+4 | Bowling Green | 125 St
+4 | Bowling Green | 138 St-Grand Concourse
+4 | Bowling Green | 86 St
+4 | Bowling Green | Borough Hall
+4 | Bowling Green | Brooklyn Bridge-City Hall
+4 | Bowling Green | Crown Hts-Utica Av
+4 | Bowling Green | Franklin Av-Medgar Evers College
+4 | Bowling Green | Mosholu Pkwy
+4 | Bowling Green | Nevins St
+4 | Bowling Green | Woodlawn
+4 | Brooklyn Bridge-City Hall | [257]
+4 | Brooklyn Bridge-City Hall | [416]
+4 | Brooklyn Bridge-City Hall | [423]
+4 | Brooklyn Bridge-City Hall | 138 St-Grand Concourse
+4 | Brooklyn Bridge-City Hall | Borough Hall
+4 | Brooklyn Bridge-City Hall | Bowling Green
+4 | Brooklyn Bridge-City Hall | Crown Hts-Utica Av
+4 | Brooklyn Bridge-City Hall | Franklin Av-Medgar Evers College
+4 | Brooklyn Bridge-City Hall | Grand Central-42 St
+4 | Brooklyn Bridge-City Hall | New Lots Av
+4 | Crown Hts-Utica Av | Borough Hall
+4 | Crown Hts-Utica Av | Bowling Green
+4 | Crown Hts-Utica Av | Woodlawn
+4 | Franklin Av-Medgar Evers College | [640]
+4 | Franklin Av-Medgar Evers College | Borough Hall
+4 | Franklin Av-Medgar Evers College | Bowling Green
+4 | Franklin Av-Medgar Evers College | Brooklyn Bridge-City Hall
+4 | Fulton St | Borough Hall
+4 | Fulton St | Crown Hts-Utica Av
+4 | Fulton St | Wall St
+4 | Grand Central-42 St | [415]
+4 | Grand Central-42 St | Borough Hall
+4 | Grand Central-42 St | Bowling Green
+4 | Mosholu Pkwy | Woodlawn
+4 | Nevins St | Borough Hall
+4 | New Lots Av | [416]
+4 | New Lots Av | [621]
+4 | New Lots Av | Crown Hts-Utica Av
+4 | Wall St | [416]
+4 | Wall St | 125 St
+4 | Wall St | 138 St-Grand Concourse
+4 | Wall St | 86 St
+4 | Wall St | Borough Hall
+4 | Wall St | Brooklyn Bridge-City Hall
+4 | Wall St | Franklin Av-Medgar Evers College
+4 | Wall St | Grand Central-42 St
+4 | Wall St | Mosholu Pkwy
+4 | Woodlawn | [235]
+4 | Woodlawn | [415]
+4 | Woodlawn | [416]
+4 | Woodlawn | [423]
+4 | Woodlawn | 125 St
+4 | Woodlawn | 138 St-Grand Concourse
+4 | Woodlawn | 86 St
+4 | Woodlawn | Borough Hall
+4 | Woodlawn | Bowling Green
+4 | Woodlawn | Brooklyn Bridge-City Hall
+4 | Woodlawn | Crown Hts-Utica Av
+4 | Woodlawn | Franklin Av-Medgar Evers College
+4 | Woodlawn | Grand Central-42 St
+4 | Woodlawn | Mosholu Pkwy
+4 | Woodlawn | New Lots Av
+5 | [209] | [211]
+5 | [209] | Flatbush Av-Brooklyn College
+5 | [213] | [504]
+5 | [222] | [416]
+5 | [222] | [419]
+5 | [222] | [505]
+5 | [222] | [621]
+5 | [222] | [626]
+5 | [222] | [629]
+5 | [222] | 125 St
+5 | [222] | 138 St-Grand Concourse
+5 | [222] | 86 St
+5 | [222] | Eastchester-Dyre Av
+5 | [222] | Flatbush Av-Brooklyn College
+5 | [234] | [423]
+5 | [239] | [241]
+5 | [239] | [247]
+5 | [239] | [626]
+5 | [239] | [631]
+5 | [239] | Eastchester-Dyre Av
+5 | [244] | [247]
+5 | [245] | [241]
+5 | [245] | [247]
+5 | [247] | [235]
+5 | [247] | [245]
+5 | [247] | [246]
+5 | [415] | 138 St-Grand Concourse
+5 | [416] | [621]
+5 | [416] | 125 St
+5 | [416] | 86 St
+5 | [419] | [631]
+5 | [420] | [211]
+5 | [420] | [247]
+5 | [420] | [419]
+5 | [420] | Eastchester-Dyre Av
+5 | [420] | Morris Park
+5 | [423] | [247]
+5 | [423] | [640]
+5 | [423] | Flatbush Av-Brooklyn College
+5 | [501] | [213]
+5 | [501] | [218]
+5 | [501] | [505]
+5 | [501] | [621]
+5 | [501] | 86 St
+5 | [501] | Wall St
+5 | [502] | [501]
+5 | [503] | [505]
+5 | [503] | Eastchester-Dyre Av
+5 | [505] | [501]
+5 | [505] | [502]
+5 | [505] | [503]
+5 | [505] | [504]
+5 | [621] | [416]
+5 | [626] | [416]
+5 | [629] | [247]
+5 | [629] | [505]
+5 | [629] | Wall St
+5 | [631] | [416]
+5 | [631] | [419]
+5 | [640] | [239]
+5 | [640] | [247]
+5 | [640] | [501]
+5 | 125 St | [222]
+5 | 125 St | [416]
+5 | 125 St | 138 St-Grand Concourse
+5 | 125 St | 86 St
+5 | 138 St-Grand Concourse | 125 St
+5 | 138 St-Grand Concourse | 86 St
+5 | Borough Hall | Flatbush Av-Brooklyn College
+5 | Bowling Green | [222]
+5 | Bowling Green | Flatbush Av-Brooklyn College
+5 | Brooklyn Bridge-City Hall | Borough Hall
+5 | Brooklyn Bridge-City Hall | Bowling Green
+5 | Brooklyn Bridge-City Hall | Eastchester-Dyre Av
+5 | Brooklyn Bridge-City Hall | Flatbush Av-Brooklyn College
+5 | E 180 St | [419]
+5 | E 180 St | Eastchester-Dyre Av
+5 | Eastchester-Dyre Av | [222]
+5 | Eastchester-Dyre Av | [247]
+5 | Eastchester-Dyre Av | 86 St
+5 | Eastchester-Dyre Av | Morris Park
+5 | Eastchester-Dyre Av | Wall St
+5 | Flatbush Av-Brooklyn College | [419]
+5 | Flatbush Av-Brooklyn College | Atlantic Av-Barclays Ctr
+5 | Flatbush Av-Brooklyn College | Borough Hall
+5 | Flatbush Av-Brooklyn College | Bowling Green
+5 | Flatbush Av-Brooklyn College | Franklin Av-Medgar Evers College
+5 | Flatbush Av-Brooklyn College | Wall St
+5 | Franklin Av-Medgar Evers College | Eastchester-Dyre Av
+5 | Franklin Av-Medgar Evers College | Flatbush Av-Brooklyn College
+5 | Fulton St | Flatbush Av-Brooklyn College
+5 | Morris Park | Eastchester-Dyre Av
+5 | Morris Park | Wall St
+5 | Nevins St | Borough Hall
+5 | Nevins St | Flatbush Av-Brooklyn College
+6 | [601] | [637]
+6 | [601] | 96 St
+6 | [603] | [601]
+6 | [604] | [601]
+6 | [604] | [640]
+6 | [608] | [601]
+6 | [608] | [621]
+6 | [608] | [640]
+6 | [608] | 116 St
+6 | [608] | Brooklyn Bridge-City Hall
+6 | [609] | [601]
+6 | [611] | [638]
+6 | [616] | [601]
+6 | [617] | [601]
+6 | [618] | [601]
+6 | [619] | [601]
+6 | [621] | [601]
+6 | [621] | [624]
+6 | [621] | [640]
+6 | [622] | [625]
+6 | [622] | [631]
+6 | [622] | [632]
+6 | [622] | [636]
+6 | [622] | [637]
+6 | [622] | [638]
+6 | [622] | [640]
+6 | [623] | [624]
+6 | [624] | [604]
+6 | [625] | [622]
+6 | [625] | [626]
+6 | [625] | [638]
+6 | [625] | Brooklyn Bridge-City Hall
+6 | [626] | [604]
+6 | [627] | [622]
+6 | [631] | [640]
+6 | [634] | [638]
+6 | [635] | [631]
+6 | [636] | [601]
+6 | [639] | [640]
+6 | [640] | [601]
+6 | [640] | [604]
+6 | [640] | [607]
+6 | [640] | [621]
+6 | [640] | [622]
+6 | [640] | [625]
+6 | [640] | [632]
+6 | [640] | [637]
+6 | [640] | 96 St
+6 | 103 St | 116 St
+6 | 103 St | Brooklyn Bridge-City Hall
+6 | 103 St | Pelham Bay Park
+6 | 116 St | [625]
+6 | 116 St | [637]
+6 | 116 St | 96 St
+6 | 116 St | Brooklyn Bridge-City Hall
+6 | 116 St | Pelham Bay Park
+6 | 125 St | [637]
+6 | 125 St | 103 St
+6 | 125 St | 96 St
+6 | 125 St | Brooklyn Bridge-City Hall
+6 | 125 St | Pelham Bay Park
+6 | 3 Av-138 St | [621]
+6 | 3 Av-138 St | Pelham Bay Park
+6 | 51 St | Grand Central-42 St
+6 | 59 St | 116 St
+6 | 86 St | [601]
+6 | 86 St | 125 St
+6 | 86 St | Brooklyn Bridge-City Hall
+6 | 86 St | Pelham Bay Park
+6 | 96 St | [621]
+6 | 96 St | 116 St
+6 | 96 St | 125 St
+6 | 96 St | 3 Av-138 St
+6 | 96 St | Brooklyn Bridge-City Hall
+6 | 96 St | Grand Central-42 St
+6 | 96 St | Pelham Bay Park
+6 | Brooklyn Bridge-City Hall | [626]
+6 | Brooklyn Bridge-City Hall | 116 St
+6 | Brooklyn Bridge-City Hall | 125 St
+6 | Brooklyn Bridge-City Hall | 96 St
+6 | Brooklyn Bridge-City Hall | Grand Central-42 St
+6 | Brooklyn Bridge-City Hall | Parkchester
+6 | Brooklyn Bridge-City Hall | Pelham Bay Park
+6 | Grand Central-42 St | 116 St
+6 | Grand Central-42 St | 125 St
+6 | Grand Central-42 St | 96 St
+6 | Grand Central-42 St | Pelham Bay Park
+6 | Parkchester | [625]
+6 | Parkchester | [626]
+6 | Parkchester | [635]
+6 | Parkchester | 125 St
+6 | Parkchester | 3 Av-138 St
+6 | Parkchester | Brooklyn Bridge-City Hall
+6 | Parkchester | Pelham Bay Park
+6 | Pelham Bay Park | [621]
+6 | Pelham Bay Park | [631]
+6 | Pelham Bay Park | 125 St
+6 | Pelham Bay Park | 3 Av-138 St
+6 | Pelham Bay Park | Brooklyn Bridge-City Hall
+6X | [601] | [606]
+6X | [601] | [608]
+6X | [601] | [613]
+6X | [603] | [602]
+6X | [621] | [622]
+6X | [621] | [631]
+6X | [622] | [640]
+6X | [624] | [623]
+6X | [624] | [632]
+6X | [625] | [630]
+6X | [631] | [637]
+6X | [636] | [630]
+6X | Parkchester | [630]
+6X | Parkchester | Pelham Bay Park
+6X | Pelham Bay Park | [630]
+6X | Pelham Bay Park | Brooklyn Bridge-City Hall
+6X | Pelham Bay Park | Parkchester
+7 | [701] | [714]
+7 | [701] | [716]
+7 | [701] | [718]
+7 | [701] | [719]
+7 | [701] | [726]
+7 | [701] | 34 St-Hudson Yards
+7 | [701] | Court Sq
+7 | [708] | [706]
+7 | [710] | [701]
+7 | [710] | [702]
+7 | [710] | [706]
+7 | [710] | [709]
+7 | [710] | [719]
+7 | [710] | Flushing-Main St
+7 | [712] | [701]
+7 | [714] | [710]
+7 | [715] | [716]
+7 | [718] | [701]
+7 | [718] | [710]
+7 | [718] | [726]
+7 | [718] | Flushing-Main St
+7 | [718] | Times Sq-42 St
+7 | [719] | [701]
+7 | [719] | [718]
+7 | [719] | [723]
+7 | [719] | [726]
+7 | [719] | 34 St-Hudson Yards
+7 | [719] | Flushing-Main St
+7 | [720] | [719]
+7 | [721] | [718]
+7 | [723] | [718]
+7 | [723] | [719]
+7 | [723] | [720]
+7 | [723] | [721]
+7 | [723] | [726]
+7 | [723] | 34 St-Hudson Yards
+7 | [723] | Court Sq
+7 | [723] | Flushing-Main St
+7 | [724] | [719]
+7 | [724] | [723]
+7 | [724] | [726]
+7 | [725] | [718]
+7 | [725] | [719]
+7 | [725] | [726]
+7 | [726] | [701]
+7 | [726] | [702]
+7 | [726] | [715]
+7 | [726] | [718]
+7 | [726] | [719]
+7 | [726] | [720]
+7 | [726] | [721]
+7 | [726] | [723]
+7 | [726] | [724]
+7 | [726] | [725]
+7 | [726] | Court Sq
+7 | [726] | Flushing-Main St
+7 | 34 St-Hudson Yards | [701]
+7 | 34 St-Hudson Yards | [723]
+7 | 34 St-Hudson Yards | Court Sq
+7 | 34 St-Hudson Yards | Flushing-Main St
+7 | 34 St-Hudson Yards | Grand Central-42 St
+7 | 34 St-Hudson Yards | Queensboro Plaza
+7 | 34 St-Hudson Yards | Times Sq-42 St
+7 | 5 Av | 34 St-Hudson Yards
+7 | 5 Av | Court Sq
+7 | 74 St-Broadway | [718]
+7 | 74 St-Broadway | [719]
+7 | 74 St-Broadway | Flushing-Main St
+7 | 74 St-Broadway | Queensboro Plaza
+7 | 74 St-Broadway | Times Sq-42 St
+7 | Court Sq | [701]
+7 | Court Sq | [710]
+7 | Court Sq | [726]
+7 | Court Sq | 34 St-Hudson Yards
+7 | Court Sq | Flushing-Main St
+7 | Court Sq | Grand Central-42 St
+7 | Court Sq | Queensboro Plaza
+7 | Court Sq | Times Sq-42 St
+7 | Flushing-Main St | [719]
+7 | Flushing-Main St | [720]
+7 | Flushing-Main St | [726]
+7 | Flushing-Main St | 34 St-Hudson Yards
+7 | Flushing-Main St | 74 St-Broadway
+7 | Flushing-Main St | Court Sq
+7 | Flushing-Main St | Grand Central-42 St
+7 | Flushing-Main St | Queensboro Plaza
+7 | Flushing-Main St | Times Sq-42 St
+7 | Grand Central-42 St | [719]
+7 | Grand Central-42 St | [726]
+7 | Grand Central-42 St | 34 St-Hudson Yards
+7 | Grand Central-42 St | Court Sq
+7 | Grand Central-42 St | Flushing-Main St
+7 | Queensboro Plaza | [719]
+7 | Queensboro Plaza | 34 St-Hudson Yards
+7 | Queensboro Plaza | Flushing-Main St
+7 | Times Sq-42 St | 34 St-Hudson Yards
+7 | Times Sq-42 St | Court Sq
+7 | Times Sq-42 St | Flushing-Main St
+7 | Times Sq-42 St | Grand Central-42 St
+7X | [701] | [716]
+7X | [701] | [718]
+7X | [712] | [701]
+7X | [716] | [707]
+7X | [716] | 34 St-Hudson Yards
+7X | [718] | [701]
+7X | [718] | [707]
+7X | [718] | [725]
+7X | [721] | [701]
+7X | [721] | [707]
+7X | [721] | [726]
+7X | [723] | [701]
+7X | [724] | [701]
+7X | [726] | [701]
+7X | [726] | [712]
+7X | [726] | [718]
+7X | [726] | [724]
+7X | Flushing-Main St | [707]
+7X | Flushing-Main St | [718]
+7X | Flushing-Main St | [725]
+7X | Flushing-Main St | [726]
+7X | Flushing-Main St | 34 St-Hudson Yards
+7X | Flushing-Main St | Queensboro Plaza
+7X | Queensboro Plaza | Flushing-Main St
+A | [A02] | [A09]
+A | [A02] | Broadway Junction
+A | [A06] | [H11]
+A | [A09] | [A02]
+A | [A09] | [A65]
+A | [A09] | Far Rockaway-Mott Av
+A | [A09] | Inwood-207 St
+A | [A11] | [H07]
+A | [A22] | [A30]
+A | [A31] | [A02]
+A | [A32] | [A41]
+A | [A42] | [A51]
+A | [A42] | Inwood-207 St
+A | [A42] | Ozone Park-Lefferts Blvd
+A | [A49] | [A18]
+A | [A51] | [A02]
+A | [A51] | [H04]
+A | [A51] | Broad Channel
+A | [A51] | Far Rockaway-Mott Av
+A | [A55] | [A02]
+A | [A55] | [A61]
+A | [A55] | [A65]
+A | [A55] | [H11]
+A | [A55] | [H15]
+A | [A55] | Broadway Junction
+A | [A57] | [H02]
+A | [A57] | [H04]
+A | [A60] | [A61]
+A | [A60] | [A65]
+A | [A61] | [A02]
+A | [A61] | [A42]
+A | [A61] | [A57]
+A | [A61] | [A63]
+A | [A61] | [A65]
+A | [A61] | [H04]
+A | [A61] | [H11]
+A | [A61] | Broad Channel
+A | [A61] | Inwood-207 St
+A | [A61] | Jay St-MetroTech
+A | [A63] | [A65]
+A | [A64] | [A61]
+A | [A64] | [A63]
+A | [A65] | [A09]
+A | [A65] | [A30]
+A | [A65] | [A42]
+A | [A65] | [A57]
+A | [A65] | [A60]
+A | [A65] | [A61]
+A | [A65] | [A63]
+A | [A65] | [A64]
+A | [A65] | Inwood-207 St
+A | [A65] | Rockaway Blvd
+A | [H02] | [A51]
+A | [H02] | [A55]
+A | [H02] | [A61]
+A | [H02] | 168 St
+A | [H02] | Jay St-MetroTech
+A | [H04] | [A61]
+A | [H04] | [H08]
+A | [H04] | [H09]
+A | [H04] | [H10]
+A | [H04] | [H11]
+A | [H04] | Inwood-207 St
+A | [H06] | [H09]
+A | [H06] | [H11]
+A | [H07] | [A60]
+A | [H07] | [H08]
+A | [H07] | [H10]
+A | [H08] | [H09]
+A | [H09] | [A06]
+A | [H09] | [H04]
+A | [H09] | [H08]
+A | [H11] | [A02]
+A | [H11] | [A05]
+A | [H11] | [A06]
+A | [H11] | [A30]
+A | [H11] | [A55]
+A | [H11] | [A61]
+A | [H11] | [H01]
+A | [H11] | [H03]
+A | [H11] | [H04]
+A | [H11] | [H07]
+A | [H15] | [A55]
+A | [H15] | [H13]
+A | [H15] | [H14]
+A | [H15] | 168 St
+A | 104 St | 168 St
+A | 104 St | Ozone Park-Lefferts Blvd
+A | 111 St | Ozone Park-Lefferts Blvd
+A | 14 St | Chambers St
+A | 145 St | [A61]
+A | 145 St | 34 St-Penn Station
+A | 145 St | Broadway Junction
+A | 145 St | Inwood-207 St
+A | 168 St | [A51]
+A | 168 St | [A61]
+A | 168 St | [H11]
+A | 168 St | Inwood-207 St
+A | 34 St-Penn Station | Far Rockaway-Mott Av
+A | Aqueduct Racetrack | [A42]
+A | Aqueduct Racetrack | [A55]
+A | Aqueduct Racetrack | Broadway Junction
+A | Beach 67 St | [A57]
+A | Beach 67 St | [H11]
+A | Beach 67 St | Broadway Junction
+A | Beach 67 St | Far Rockaway-Mott Av
+A | Broad Channel | Far Rockaway-Mott Av
+A | Broad Channel | Inwood-207 St
+A | Broad Channel | Ozone Park-Lefferts Blvd
+A | Broad Channel | Rockaway Blvd
+A | Broadway Junction | [H11]
+A | Broadway Junction | Broad Channel
+A | Broadway Junction | Inwood-207 St
+A | Broadway Junction | Ozone Park-Lefferts Blvd
+A | Euclid Av | Broadway Junction
+A | Euclid Av | Far Rockaway-Mott Av
+A | Euclid Av | Inwood-207 St
+A | Euclid Av | Jay St-MetroTech
+A | Euclid Av | Ozone Park-Lefferts Blvd
+A | Euclid Av | Rockaway Blvd
+A | Euclid Av | Rockaway Park-Beach 116 St
+A | Far Rockaway-Mott Av | [A02]
+A | Far Rockaway-Mott Av | [A24]
+A | Far Rockaway-Mott Av | [A61]
+A | Far Rockaway-Mott Av | [H01]
+A | Far Rockaway-Mott Av | 168 St
+A | Far Rockaway-Mott Av | Broad Channel
+A | Far Rockaway-Mott Av | Broadway Junction
+A | Far Rockaway-Mott Av | Inwood-207 St
+A | Far Rockaway-Mott Av | Jay St-MetroTech
+A | Far Rockaway-Mott Av | Rockaway Blvd
+A | Franklin Av | Broad Channel
+A | Franklin Av | Broadway Junction
+A | Franklin Av | Inwood-207 St
+A | Franklin Av | Rockaway Blvd
+A | Fulton St | 145 St
+A | Hoyt-Schermerhorn Sts | Broadway Junction
+A | Inwood-207 St | [A09]
+A | Inwood-207 St | [A12]
+A | Inwood-207 St | [A24]
+A | Inwood-207 St | [A65]
+A | Inwood-207 St | 168 St
+A | Inwood-207 St | Broad Channel
+A | Inwood-207 St | Broadway Junction
+A | Inwood-207 St | Far Rockaway-Mott Av
+A | Inwood-207 St | Ozone Park-Lefferts Blvd
+A | Ozone Park-Lefferts Blvd | [A12]
+A | Ozone Park-Lefferts Blvd | [A24]
+A | Ozone Park-Lefferts Blvd | 104 St
+A | Ozone Park-Lefferts Blvd | 111 St
+A | Ozone Park-Lefferts Blvd | Broadway Junction
+A | Ozone Park-Lefferts Blvd | Euclid Av
+A | Ozone Park-Lefferts Blvd | Inwood-207 St
+A | Ozone Park-Lefferts Blvd | Rockaway Blvd
+A | Rockaway Blvd | [A57]
+A | Rockaway Blvd | [H11]
+A | Rockaway Blvd | Broad Channel
+A | Rockaway Blvd | Broadway Junction
+A | Rockaway Blvd | Far Rockaway-Mott Av
+A | Rockaway Blvd | Fulton St
+A | Rockaway Blvd | Inwood-207 St
+A | Rockaway Blvd | Jay St-MetroTech
+A | Rockaway Blvd | Ozone Park-Lefferts Blvd
+B | [A17] | [D31]
+B | [A24] | [D14]
+B | [D03] | [D13]
+B | [D03] | [D26]
+B | [D13] | [D03]
+B | [D13] | Bedford Park Blvd
+B | [D13] | Prospect Park
+B | [D14] | [D16]
+B | [D15] | [D26]
+B | [D17] | [D06]
+B | [D24] | [D31]
+B | [D31] | [D03]
+B | [D31] | [D24]
+B | [D31] | Bedford Park Blvd
+B | 145 St | [D11]
+B | 145 St | Bedford Park Blvd
+B | Bedford Park Blvd | [D11]
+B | Bedford Park Blvd | [D13]
+B | Bedford Park Blvd | 161 St-Yankee Stadium
+B | Bedford Park Blvd | Brighton Beach
+B | Bedford Park Blvd | Prospect Park
+B | Prospect Park | 96 St
+C | [A09] | [A12]
+C | [A09] | [A24]
+C | [A09] | [A32]
+C | [A09] | [A55]
+C | [A12] | 168 St
+C | [A21] | [A16]
+C | [A22] | [A15]
+C | [A25] | [A28]
+C | [A27] | [A24]
+C | [A28] | [A27]
+C | [A30] | [A19]
+C | [A31] | [A24]
+C | [A31] | [A27]
+C | [A34] | [A21]
+C | [A34] | [A54]
+C | [A42] | [A12]
+C | [A42] | [A36]
+C | [A42] | [A45]
+C | [A43] | [A45]
+C | [A43] | [A51]
+C | [A43] | 168 St
+C | [A45] | [A36]
+C | [A45] | [A42]
+C | [A45] | [A51]
+C | [A46] | [A45]
+C | [A55] | [A09]
+C | [A55] | [A36]
+C | [A55] | [A45]
+C | 168 St | [A51]
+C | 168 St | Euclid Av
+C | Chambers St | [A09]
+C | Chambers St | [A42]
+C | Chambers St | 168 St
+C | Chambers St | Euclid Av
+C | Euclid Av | [A09]
+C | Euclid Av | 145 St
+C | Euclid Av | 168 St
+C | Franklin Av | [A32]
+C | Franklin Av | Broadway Junction
+C | Franklin Av | Euclid Av
+C | Franklin Av | Hoyt-Schermerhorn Sts
+C | Hoyt-Schermerhorn Sts | Franklin Av
+D | [A24] | [R36]
+D | [A24] | Coney Island-Stillwell Av
+D | [A24] | Norwood-205 St
+D | [B12] | [D43]
+D | [B16] | [R31]
+D | [D01] | [A24]
+D | [D01] | [D03]
+D | [D01] | [D13]
+D | [D01] | [D14]
+D | [D01] | [D43]
+D | [D01] | [R36]
+D | [D01] | 145 St
+D | [D01] | Coney Island-Stillwell Av
+D | [D03] | [D01]
+D | [D04] | [B12]
+D | [D04] | [D01]
+D | [D04] | [D03]
+D | [D04] | 145 St
+D | [D10] | [D14]
+D | [D10] | [R36]
+D | [D12] | Norwood-205 St
+D | [D13] | [A15]
+D | [D13] | [D01]
+D | [D13] | [D03]
+D | [D13] | [D15]
+D | [D13] | Coney Island-Stillwell Av
+D | [D13] | Norwood-205 St
+D | [D14] | Coney Island-Stillwell Av
+D | [D17] | [D43]
+D | [D21] | [B16]
+D | [D22] | [D21]
+D | [D43] | [B12]
+D | [D43] | [D01]
+D | [D43] | [R36]
+D | [D43] | 145 St
+D | [R31] | Coney Island-Stillwell Av
+D | [R32] | [R30]
+D | [R35] | [B17]
+D | [R35] | [R34]
+D | [R36] | [B17]
+D | [R36] | [D01]
+D | [R36] | [D14]
+D | [R36] | [R31]
+D | [R36] | 145 St
+D | [R36] | Coney Island-Stillwell Av
+D | [R36] | Norwood-205 St
+D | 145 St | [R31]
+D | 145 St | Coney Island-Stillwell Av
+D | 145 St | Norwood-205 St
+D | 36 St | [D14]
+D | 36 St | Coney Island-Stillwell Av
+D | 36 St | Grand St
+D | 9 Av | 7 Av
+D | 9 Av | Coney Island-Stillwell Av
+D | 9 Av | Norwood-205 St
+D | Atlantic Av-Barclays Ctr | 36 St
+D | Atlantic Av-Barclays Ctr | Coney Island-Stillwell Av
+D | Bedford Park Blvd | [D14]
+D | Bedford Park Blvd | Norwood-205 St
+D | Coney Island-Stillwell Av | [D03]
+D | Coney Island-Stillwell Av | [D14]
+D | Coney Island-Stillwell Av | [D22]
+D | Coney Island-Stillwell Av | [R36]
+D | Coney Island-Stillwell Av | 145 St
+D | Coney Island-Stillwell Av | 36 St
+D | Coney Island-Stillwell Av | 59 St
+D | Coney Island-Stillwell Av | 7 Av
+D | Coney Island-Stillwell Av | 9 Av
+D | Coney Island-Stillwell Av | Atlantic Av-Barclays Ctr
+D | Coney Island-Stillwell Av | Norwood-205 St
+D | Grand St | 145 St
+D | Grand St | Coney Island-Stillwell Av
+D | Norwood-205 St | [B12]
+D | Norwood-205 St | [D11]
+D | Norwood-205 St | [D13]
+D | Norwood-205 St | [D43]
+D | Norwood-205 St | [R36]
+D | Norwood-205 St | 145 St
+D | Norwood-205 St | 36 St
+D | Norwood-205 St | 7 Av
+D | Norwood-205 St | Bedford Park Blvd
+D | Norwood-205 St | Coney Island-Stillwell Av
+E | [A25] | [E01]
+E | [A31] | [A32]
+E | [A31] | [E01]
+E | [A31] | Lexington Av/53 St
+E | [A31] | World Trade Center
+E | [A32] | [E01]
+E | [A32] | [F09]
+E | [A32] | [G05]
+E | [A32] | Jamaica Center-York College
+E | [A33] | [A28]
+E | [A33] | World Trade Center
+E | [A34] | [A33]
+E | [A34] | World Trade Center
+E | [D14] | [G14]
+E | [D14] | Jamaica Center-York College
+E | [D14] | Queens Plaza
+E | [D14] | World Trade Center
+E | [E01] | [A33]
+E | [E01] | [A34]
+E | [E01] | [F09]
+E | [E01] | [G05]
+E | [E01] | [G14]
+E | [E01] | Court Sq-23 St
+E | [E01] | Jackson Hts-Roosevelt Av
+E | [E01] | Jamaica Center-York College
+E | [E01] | Kew Gardens-Union Tpke
+E | [F05] | [A28]
+E | [F05] | [G05]
+E | [F06] | [G05]
+E | [F09] | [E01]
+E | [F09] | [F07]
+E | [F09] | [G05]
+E | [F09] | [G07]
+E | [F09] | 34 St-Penn Station
+E | [G05] | [E01]
+E | [G05] | [F06]
+E | [G05] | [F07]
+E | [G05] | [G06]
+E | [G05] | [G07]
+E | [G05] | [G08]
+E | [G05] | [G09]
+E | [G05] | [G10]
+E | [G05] | [G11]
+E | [G05] | [G13]
+E | [G05] | [G21]
+E | [G05] | Queens Plaza
+E | [G06] | [F05]
+E | [G06] | [F06]
+E | [G06] | [G07]
+E | [G06] | [G10]
+E | [G06] | [G12]
+E | [G07] | [G06]
+E | [G08] | [A30]
+E | [G08] | [D14]
+E | [G09] | [G05]
+E | [G12] | [G05]
+E | [G12] | [G09]
+E | [G14] | [E01]
+E | [G18] | [G07]
+E | [G21] | [F09]
+E | [G21] | [F11]
+E | [G21] | [G05]
+E | [G21] | [G09]
+E | [G21] | [G14]
+E | 14 St | World Trade Center
+E | 34 St-Penn Station | 14 St
+E | 34 St-Penn Station | Jamaica Center-York College
+E | 34 St-Penn Station | Queens Plaza
+E | 42 St-Port Authority Bus Terminal | Court Sq-23 St
+E | 5 Av/53 St | Queens Plaza
+E | 5 Av/53 St | World Trade Center
+E | 50 St | Court Sq-23 St
+E | 7 Av | Queens Plaza
+E | Briarwood | Jamaica Center-York College
+E | Court Sq-23 St | Jamaica Center-York College
+E | Court Sq-23 St | Queens Plaza
+E | Court Sq-23 St | World Trade Center
+E | Forest Hills-71 Av | [G05]
+E | Forest Hills-71 Av | Jamaica Center-York College
+E | Forest Hills-71 Av | Jamaica-Van Wyck
+E | Forest Hills-71 Av | Queens Plaza
+E | Forest Hills-71 Av | World Trade Center
+E | Jackson Hts-Roosevelt Av | 42 St-Port Authority Bus Terminal
+E | Jackson Hts-Roosevelt Av | 7 Av
+E | Jackson Hts-Roosevelt Av | Jamaica Center-York College
+E | Jackson Hts-Roosevelt Av | W 4 St-Wash Sq
+E | Jackson Hts-Roosevelt Av | World Trade Center
+E | Jamaica Center-York College | [D14]
+E | Jamaica Center-York College | [E01]
+E | Jamaica Center-York College | Briarwood
+E | Jamaica Center-York College | Court Sq-23 St
+E | Jamaica Center-York College | Forest Hills-71 Av
+E | Jamaica Center-York College | Jamaica-Van Wyck
+E | Jamaica Center-York College | Kew Gardens-Union Tpke
+E | Jamaica Center-York College | Queens Plaza
+E | Jamaica Center-York College | World Trade Center
+E | Jamaica-Van Wyck | [F09]
+E | Jamaica-Van Wyck | [G05]
+E | Jamaica-Van Wyck | 74 St-Broadway
+E | Jamaica-Van Wyck | Forest Hills-71 Av
+E | Jamaica-Van Wyck | Jamaica Center-York College
+E | Jamaica-Van Wyck | Kew Gardens-Union Tpke
+E | Jamaica-Van Wyck | Lexington Av/53 St
+E | Jamaica-Van Wyck | Sutphin Blvd-Archer Av-JFK Airport
+E | Jamaica-Van Wyck | World Trade Center
+E | Kew Gardens-Union Tpke | [A30]
+E | Kew Gardens-Union Tpke | Jackson Hts-Roosevelt Av
+E | Kew Gardens-Union Tpke | Jamaica Center-York College
+E | Kew Gardens-Union Tpke | Queens Plaza
+E | Lexington Av/53 St | Jamaica Center-York College
+E | Queens Plaza | 42 St-Port Authority Bus Terminal
+E | Queens Plaza | 7 Av
+E | Queens Plaza | Jamaica Center-York College
+E | Queens Plaza | World Trade Center
+E | World Trade Center | [A30]
+E | World Trade Center | [G05]
+E | World Trade Center | 14 St
+E | World Trade Center | 34 St-Penn Station
+E | World Trade Center | Court Sq-23 St
+E | World Trade Center | Jackson Hts-Roosevelt Av
+E | World Trade Center | Jamaica Center-York College
+E | World Trade Center | Kew Gardens-Union Tpke
+E | World Trade Center | Queens Plaza
+F | [A41] | [D43]
+F | [A41] | [F14]
+F | [B04] | [F27]
+F | [B04] | [G14]
+F | [B08] | [G18]
+F | [B08] | Church Av
+F | [D16] | [G20]
+F | [D17] | [G13]
+F | [D19] | [B08]
+F | [D19] | Coney Island-Stillwell Av
+F | [D19] | Jamaica-179 St
+F | [D19] | York St
+F | [D20] | [F11]
+F | [D20] | [F18]
+F | [D20] | Jamaica-179 St
+F | [D42] | [F01]
+F | [D42] | Coney Island-Stillwell Av
+F | [D43] | [B04]
+F | [D43] | [B06]
+F | [D43] | [D15]
+F | [D43] | [F01]
+F | [D43] | [F18]
+F | [D43] | [F27]
+F | [D43] | [F35]
+F | [D43] | [G14]
+F | [D43] | Church Av
+F | [D43] | Jackson Hts-Roosevelt Av
+F | [D43] | Jamaica-179 St
+F | [D43] | York St
+F | [F01] | [A41]
+F | [F01] | [D18]
+F | [F01] | [D43]
+F | [F01] | [F02]
+F | [F01] | [F03]
+F | [F01] | [F05]
+F | [F01] | [F06]
+F | [F01] | [F07]
+F | [F01] | [G08]
+F | [F01] | [G09]
+F | [F01] | [G12]
+F | [F01] | [G15]
+F | [F01] | [G19]
+F | [F01] | Coney Island-Stillwell Av
+F | [F02] | [F01]
+F | [F03] | [F07]
+F | [F04] | [F01]
+F | [F04] | [F03]
+F | [F04] | [F06]
+F | [F04] | [F07]
+F | [F05] | [F02]
+F | [F06] | [A41]
+F | [F06] | [F01]
+F | [F06] | [F05]
+F | [F06] | [F07]
+F | [F06] | [F35]
+F | [F09] | [F11]
+F | [F16] | [D18]
+F | [F16] | [F27]
+F | [F16] | Jackson Hts-Roosevelt Av
+F | [F18] | [B04]
+F | [F18] | [D42]
+F | [F18] | [F01]
+F | [F18] | [F07]
+F | [F25] | [B08]
+F | [F25] | Coney Island-Stillwell Av
+F | [F25] | Jamaica-179 St
+F | [F25] | York St
+F | [F27] | [A41]
+F | [F27] | [D43]
+F | [F38] | [F05]
+F | [F38] | [F35]
+F | [F38] | 21 St-Queensbridge
+F | [F38] | Jackson Hts-Roosevelt Av
+F | [G08] | [F01]
+F | [G08] | [F03]
+F | [G08] | [F05]
+F | [G14] | [F01]
+F | [G14] | [F07]
+F | [G20] | [F05]
+F | [G21] | [F02]
+F | 14 St | [F01]
+F | 14 St | Coney Island-Stillwell Av
+F | 14 St | Jamaica-179 St
+F | 2 Av | Delancey St-Essex St
+F | 21 St-Queensbridge | [B08]
+F | 21 St-Queensbridge | [G08]
+F | 21 St-Queensbridge | [G18]
+F | 21 St-Queensbridge | Jackson Hts-Roosevelt Av
+F | 21 St-Queensbridge | Jamaica-179 St
+F | 4 Av-9 St | York St
+F | 47-50 Sts-Rockefeller Ctr | Coney Island-Stillwell Av
+F | Briarwood | Jamaica-179 St
+F | Broadway-Lafayette St | Jay St-MetroTech
+F | Church Av | Coney Island-Stillwell Av
+F | Coney Island-Stillwell Av | [A41]
+F | Coney Island-Stillwell Av | [F05]
+F | Coney Island-Stillwell Av | [G14]
+F | Coney Island-Stillwell Av | 21 St-Queensbridge
+F | Coney Island-Stillwell Av | 42 St-Bryant Pk
+F | Coney Island-Stillwell Av | Briarwood
+F | Coney Island-Stillwell Av | Church Av
+F | Coney Island-Stillwell Av | Forest Hills-71 Av
+F | Coney Island-Stillwell Av | Jackson Hts-Roosevelt Av
+F | Coney Island-Stillwell Av | Jamaica-179 St
+F | Coney Island-Stillwell Av | York St
+F | Delancey St-Essex St | Coney Island-Stillwell Av
+F | East Broadway | Coney Island-Stillwell Av
+F | Forest Hills-71 Av | [B04]
+F | Forest Hills-71 Av | 57 St
+F | Forest Hills-71 Av | Jamaica-179 St
+F | Jackson Hts-Roosevelt Av | [F01]
+F | Jackson Hts-Roosevelt Av | 42 St-Bryant Pk
+F | Jackson Hts-Roosevelt Av | 5 Av/53 St
+F | Jackson Hts-Roosevelt Av | Coney Island-Stillwell Av
+F | Jackson Hts-Roosevelt Av | Forest Hills-71 Av
+F | Jackson Hts-Roosevelt Av | Jamaica-179 St
+F | Jamaica-179 St | [D43]
+F | Jamaica-179 St | [G14]
+F | Jamaica-179 St | 21 St-Queensbridge
+F | Jamaica-179 St | 5 Av/53 St
+F | Jamaica-179 St | 57 St
+F | Jamaica-179 St | Briarwood
+F | Jamaica-179 St | Broadway-Lafayette St
+F | Jamaica-179 St | Church Av
+F | Jamaica-179 St | Coney Island-Stillwell Av
+F | Jamaica-179 St | Forest Hills-71 Av
+F | Jamaica-179 St | Jackson Hts-Roosevelt Av
+F | Jamaica-179 St | Kew Gardens-Union Tpke
+F | Jamaica-179 St | Parsons Blvd
+F | Jamaica-179 St | Sutphin Blvd
+F | Jamaica-179 St | York St
+F | Jay St-MetroTech | 21 St-Queensbridge
+F | Jay St-MetroTech | Broadway-Lafayette St
+F | Jay St-MetroTech | Jamaica-179 St
+F | Kew Gardens-Union Tpke | 21 St-Queensbridge
+F | Kew Gardens-Union Tpke | Forest Hills-71 Av
+F | Kew Gardens-Union Tpke | Jamaica-179 St
+F | Parsons Blvd | Jamaica-179 St
+F | Sutphin Blvd | Jackson Hts-Roosevelt Av
+F | Sutphin Blvd | Jamaica-179 St
+F | W 4 St-Wash Sq | Coney Island-Stillwell Av
+F | W 8 St-NY Aquarium | 47-50 Sts-Rockefeller Ctr
+F | W 8 St-NY Aquarium | Jamaica-179 St
+F | York St | Jamaica-179 St
+FS | [D26] | [S01]
+FS | [D26] | [S04]
+FS | [S01] | [D26]
+FS | [S01] | [S03]
+FS | [S01] | [S04]
+FS | [S01] | Prospect Park
+FS | [S04] | [D26]
+FS | [S04] | [S01]
+FS | [S04] | [S03]
+FS | [S04] | Prospect Park
+FS | Botanic Garden | Franklin Av
+FS | Botanic Garden | Prospect Park
+FS | Franklin Av | Botanic Garden
+FS | Franklin Av | Prospect Park
+FS | Prospect Park | [S04]
+FS | Prospect Park | Botanic Garden
+FS | Prospect Park | Franklin Av
+FX | [D15] | [F09]
+FX | [D42] | [F18]
+FX | [D43] | [F35]
+FX | [F01] | [F07]
+FX | [F02] | [F03]
+FX | [F30] | [D19]
+FX | [F34] | [F30]
+FX | [G21] | [F11]
+G | [A42] | [G22]
+G | [A42] | [G28]
+G | [A42] | [G29]
+G | [F20] | [F25]
+G | [F20] | Metropolitan Av
+G | [F27] | [G22]
+G | [F27] | [G32]
+G | [F27] | Metropolitan Av
+G | [G22] | [A42]
+G | [G22] | [F25]
+G | [G22] | [F27]
+G | [G22] | [G32]
+G | [G22] | [G33]
+G | [G22] | [G34]
+G | [G22] | [G36]
+G | [G22] | Church Av
+G | [G22] | Hoyt-Schermerhorn Sts
+G | [G24] | [A42]
+G | [G26] | [A42]
+G | [G33] | [G30]
+G | [G36] | [G22]
+G | Broadway | [F27]
+G | Broadway | [G33]
+G | Broadway | Church Av
+G | Broadway | Court Sq
+G | Church Av | [A42]
+G | Church Av | Court Sq
+G | Church Av | Hoyt-Schermerhorn Sts
+G | Church Av | Metropolitan Av
+G | Classon Av | Court Sq
+G | Classon Av | Metropolitan Av
+G | Court Sq | [F23]
+G | Court Sq | Church Av
+G | Court Sq | Clinton-Washington Avs
+G | Court Sq | Flushing Av
+G | Court Sq | Fulton St
+G | Court Sq | Hoyt-Schermerhorn
+G | Court Sq | Hoyt-Schermerhorn Sts
+G | Court Sq | Metropolitan Av
+G | Court Sq | Nassau Av
+G | Flushing Av | Court Sq
+G | Fulton St | Court Sq
+G | Fulton St | Metropolitan Av
+G | Hoyt-Schermerhorn Sts | Court Sq
+G | Hoyt-Schermerhorn Sts | Fulton St
+G | Hoyt-Schermerhorn Sts | Metropolitan Av
+G | Metropolitan Av | Church Av
+G | Metropolitan Av | Court Sq
+G | Metropolitan Av | Fulton St
+G | Metropolitan Av | Hoyt-Schermerhorn Sts
+GS | [901] | [902]
+GS | [902] | [901]
+GS | Grand Central-42 St | Times Sq-42 St
+GS | Times Sq-42 St | Grand Central-42 St
+H | [H04] | [H12]
+H | [H04] | [H15]
+H | [H04] | Beach 90 St
+H | [H13] | [H04]
+H | [H13] | [H12]
+H | [H13] | [H15]
+H | [H14] | [H15]
+H | [H15] | [H04]
+H | [H15] | [H12]
+H | [H15] | [H13]
+H | [H15] | [H14]
+H | [H15] | Broad Channel
+H | Broad Channel | Rockaway Park-Beach 116 St
+H | Rockaway Park-Beach 116 St | [H12]
+H | Rockaway Park-Beach 116 St | Beach 90 St
+H | Rockaway Park-Beach 116 St | Broad Channel
+J | [G05] | [G06]
+J | [G05] | [M11]
+J | [G05] | [M16]
+J | [G05] | [M18]
+J | [G05] | [M21]
+J | [G05] | [M22]
+J | [G05] | [M23]
+J | [G05] | 111 St
+J | [G06] | [J28]
+J | [G06] | [M19]
+J | [G06] | [M20]
+J | [G06] | [M21]
+J | [G06] | 111 St
+J | [G06] | Myrtle Av
+J | [J12] | [M11]
+J | [J12] | [M23]
+J | [J13] | [J24]
+J | [J13] | [M11]
+J | [J13] | [M16]
+J | [J13] | [M21]
+J | [J13] | [M22]
+J | [J14] | [G05]
+J | [J14] | [J12]
+J | [J15] | [M23]
+J | [J20] | [M21]
+J | [J21] | [J17]
+J | [J21] | [M14]
+J | [J27] | [G06]
+J | [J27] | [J24]
+J | [J27] | [M13]
+J | [J27] | [M23]
+J | [J28] | [J12]
+J | [J28] | [M23]
+J | [J29] | [J12]
+J | [J30] | [M23]
+J | [J31] | [G05]
+J | [J31] | [J13]
+J | [J31] | [J17]
+J | [J31] | [J23]
+J | [M11] | [G05]
+J | [M11] | [J13]
+J | [M11] | [J14]
+J | [M11] | [J17]
+J | [M11] | [J21]
+J | [M11] | [M19]
+J | [M11] | [M22]
+J | [M11] | [M23]
+J | [M11] | Broadway Junction
+J | [M11] | Jamaica Center-York College
+J | [M12] | [M21]
+J | [M13] | [G05]
+J | [M13] | [M16]
+J | [M14] | [G05]
+J | [M16] | [M11]
+J | [M16] | [M13]
+J | [M18] | [G05]
+J | [M18] | [G06]
+J | [M18] | [J13]
+J | [M18] | [J15]
+J | [M18] | [M20]
+J | [M20] | [J15]
+J | [M22] | [M23]
+J | [M23] | [G05]
+J | [M23] | [G06]
+J | [M23] | [J13]
+J | [M23] | [J22]
+J | [M23] | [J29]
+J | [M23] | [J30]
+J | [M23] | [M11]
+J | [M23] | [M12]
+J | [M23] | [M13]
+J | [M23] | [M14]
+J | [M23] | [M18]
+J | [M23] | [M19]
+J | [M23] | 111 St
+J | [M23] | Jamaica Center-York College
+J | [M23] | Myrtle Av
+J | 104 St | [J13]
+J | 104 St | Jamaica Center-York College
+J | 104 St | Myrtle Av
+J | 111 St | Broad St
+J | 111 St | Jamaica Center-York College
+J | 111 St | Myrtle Av
+J | 121 St | Jamaica Center-York College
+J | 121 St | Myrtle Av
+J | Broad St | [G05]
+J | Broad St | [M11]
+J | Broad St | 111 St
+J | Broad St | 121 St
+J | Broad St | Bowery
+J | Broad St | Broadway Junction
+J | Broad St | Chambers St
+J | Broad St | Jamaica Center-York College
+J | Broad St | Marcy Av
+J | Broad St | Myrtle Av
+J | Broadway Junction | [M12]
+J | Broadway Junction | [M23]
+J | Broadway Junction | 111 St
+J | Broadway Junction | 121 St
+J | Broadway Junction | Broad St
+J | Broadway Junction | Jamaica Center-York College
+J | Broadway Junction | Myrtle Av
+J | Canal St | Myrtle Av
+J | Chambers St | Myrtle Av
+J | Jamaica Center-York College | [M13]
+J | Jamaica Center-York College | 104 St
+J | Jamaica Center-York College | 111 St
+J | Jamaica Center-York College | Broad St
+J | Jamaica Center-York College | Broadway Junction
+J | Jamaica Center-York College | Chambers St
+J | Jamaica Center-York College | Myrtle Av
+J | Myrtle Av | [J13]
+J | Myrtle Av | [J15]
+J | Myrtle Av | [M13]
+J | Myrtle Av | [M19]
+J | Myrtle Av | 104 St
+J | Myrtle Av | 111 St
+J | Myrtle Av | 121 St
+J | Myrtle Av | Broad St
+J | Myrtle Av | Broadway Junction
+J | Myrtle Av | Jamaica Center-York College
+J | Sutphin Blvd-Archer Av-JFK Airport | [M23]
+J | Sutphin Blvd-Archer Av-JFK Airport | 104 St
+J | Sutphin Blvd-Archer Av-JFK Airport | 121 St
+J | Sutphin Blvd-Archer Av-JFK Airport | Broad St
+J | Sutphin Blvd-Archer Av-JFK Airport | Broadway Junction
+J | Sutphin Blvd-Archer Av-JFK Airport | Myrtle Av
+L | [L01] | [L14]
+L | [L01] | [L16]
+L | [L01] | [L17]
+L | [L01] | [L21]
+L | [L01] | [L22]
+L | [L01] | [L26]
+L | [L01] | [L27]
+L | [L01] | [L29]
+L | [L01] | Myrtle-Wyckoff Avs
+L | [L02] | [L25]
+L | [L02] | [L29]
+L | [L03] | [L20]
+L | [L03] | [L25]
+L | [L03] | [L29]
+L | [L03] | Lorimer St
+L | [L05] | [L17]
+L | [L14] | [L01]
+L | [L15] | [L01]
+L | [L15] | [L24]
+L | [L15] | [L29]
+L | [L15] | 8 Av
+L | [L16] | [L29]
+L | [L17] | [L01]
+L | [L17] | [L15]
+L | [L17] | [L22]
+L | [L17] | [L29]
+L | [L19] | [L27]
+L | [L21] | [L01]
+L | [L21] | [L29]
+L | [L22] | [L01]
+L | [L22] | [L17]
+L | [L22] | [L29]
+L | [L22] | 8 Av
+L | [L24] | [L14]
+L | [L24] | [L29]
+L | [L25] | [L28]
+L | [L26] | [L28]
+L | [L26] | [L29]
+L | [L27] | [L01]
+L | [L27] | [L26]
+L | [L27] | [L28]
+L | [L27] | [L29]
+L | [L27] | Canarsie-Rockaway Pkwy
+L | [L28] | [L01]
+L | [L28] | [L02]
+L | [L28] | [L21]
+L | [L28] | [L25]
+L | [L28] | [L26]
+L | [L28] | [L29]
+L | [L29] | [L01]
+L | [L29] | [L05]
+L | [L29] | [L06]
+L | [L29] | [L15]
+L | [L29] | [L17]
+L | [L29] | [L19]
+L | [L29] | [L21]
+L | [L29] | [L22]
+L | [L29] | [L24]
+L | [L29] | [L25]
+L | [L29] | [L26]
+L | [L29] | [L28]
+L | [L29] | Lorimer St
+L | 14 St-Union Sq | [L01]
+L | 14 St-Union Sq | 8 Av
+L | 14 St-Union Sq | Myrtle-Wyckoff Avs
+L | 8 Av | Broadway Junction
+L | 8 Av | Canarsie-Rockaway Pkwy
+L | 8 Av | Livonia Av
+L | 8 Av | Lorimer St
+L | 8 Av | Myrtle-Wyckoff Avs
+L | Broadway Junction | [L29]
+L | Broadway Junction | 8 Av
+L | Broadway Junction | Canarsie-Rockaway Pkwy
+L | Broadway Junction | Myrtle-Wyckoff Avs
+L | Canarsie-Rockaway Pkwy | [L17]
+L | Canarsie-Rockaway Pkwy | [L22]
+L | Canarsie-Rockaway Pkwy | 8 Av
+L | Canarsie-Rockaway Pkwy | Broadway Junction
+L | Canarsie-Rockaway Pkwy | Livonia Av
+L | Canarsie-Rockaway Pkwy | Lorimer St
+L | Canarsie-Rockaway Pkwy | Myrtle-Wyckoff Avs
+L | Canarsie-Rockaway Pkwy | New Lots Av
+L | Halsey St | Canarsie-Rockaway Pkwy
+L | Livonia Av | 8 Av
+L | Livonia Av | Canarsie-Rockaway Pkwy
+L | Lorimer St | [L29]
+L | Lorimer St | 8 Av
+L | Lorimer St | Myrtle-Wyckoff Avs
+L | Myrtle-Wyckoff Avs | 8 Av
+L | Myrtle-Wyckoff Avs | Broadway Junction
+L | Myrtle-Wyckoff Avs | Canarsie-Rockaway Pkwy
+M | [B08] | [D15]
+M | [B08] | Forest Hills-71 Av
+M | [B08] | Middle Village-Metropolitan Av
+M | [D15] | [B04]
+M | [D15] | [M01]
+M | [D15] | [M13]
+M | [D15] | 57 St
+M | [D15] | Middle Village-Metropolitan Av
+M | [D15] | Myrtle Av
+M | [D16] | [D17]
+M | [D18] | [D20]
+M | [D18] | [D21]
+M | [D18] | [M01]
+M | [D18] | [M13]
+M | [D18] | Middle Village-Metropolitan Av
+M | [D19] | Forest Hills-71 Av
+M | [D19] | Middle Village-Metropolitan Av
+M | [G08] | [B08]
+M | [G08] | [B10]
+M | [G08] | [G18]
+M | [G08] | [M01]
+M | [G11] | [G13]
+M | [M01] | [D21]
+M | [M01] | [G08]
+M | [M01] | [G16]
+M | [M01] | [M08]
+M | [M01] | [M09]
+M | [M01] | [M10]
+M | [M01] | [M11]
+M | [M01] | [M12]
+M | [M01] | [M14]
+M | [M01] | [M18]
+M | [M01] | Forest Hills-71 Av
+M | [M01] | Myrtle Av
+M | [M04] | [M05]
+M | [M04] | [M11]
+M | [M05] | [M01]
+M | [M05] | [M09]
+M | [M05] | [M11]
+M | [M06] | [M01]
+M | [M06] | [M13]
+M | [M08] | [D15]
+M | [M08] | [M01]
+M | [M08] | [M05]
+M | [M09] | [M01]
+M | [M09] | [M11]
+M | [M10] | [M01]
+M | [M10] | [M06]
+M | [M11] | [D21]
+M | [M11] | [M01]
+M | [M11] | [M05]
+M | [M11] | [M06]
+M | [M11] | [M08]
+M | [M11] | [M09]
+M | [M12] | [M04]
+M | [M12] | [M06]
+M | [M13] | [D17]
+M | [M13] | [M01]
+M | [M13] | [M08]
+M | [M13] | [M09]
+M | [M13] | [M11]
+M | [M13] | Middle Village-Metropolitan Av
+M | [M14] | [D21]
+M | [M14] | [M01]
+M | [M16] | [M14]
+M | 14 St | Jackson Hts-Roosevelt Av
+M | 47-50 Sts-Rockefeller Ctr | Forest Hills-71 Av
+M | Court Sq-23 St | 57 St
+M | Court Sq-23 St | Forest Hills-71 Av
+M | Delancey St-Essex St | Middle Village-Metropolitan Av
+M | Flushing Av | Middle Village-Metropolitan Av
+M | Forest Hills-71 Av | [M08]
+M | Forest Hills-71 Av | 21 St-Queensbridge
+M | Forest Hills-71 Av | 34 St-Herald Sq
+M | Forest Hills-71 Av | 57 St
+M | Forest Hills-71 Av | Jackson Hts-Roosevelt Av
+M | Forest Hills-71 Av | Middle Village-Metropolitan Av
+M | Forest Hills-71 Av | Myrtle Av
+M | Marcy Av | Middle Village-Metropolitan Av
+M | Middle Village-Metropolitan Av | [D21]
+M | Middle Village-Metropolitan Av | [M13]
+M | Middle Village-Metropolitan Av | 57 St
+M | Middle Village-Metropolitan Av | Delancey St-Essex St
+M | Middle Village-Metropolitan Av | Forest Hills-71 Av
+M | Middle Village-Metropolitan Av | Jackson Hts-Roosevelt Av
+M | Middle Village-Metropolitan Av | Myrtle Av
+M | Middle Village-Metropolitan Av | Myrtle-Wyckoff Avs
+M | Middle Village-Metropolitan Av | Queens Plaza
+M | Myrtle Av | Middle Village-Metropolitan Av
+M | Myrtle-Wyckoff Avs | Middle Village-Metropolitan Av
+N | [D43] | [N02]
+N | [D43] | [N03]
+N | [D43] | [R01]
+N | [D43] | [R16]
+N | [D43] | [R30]
+N | [D43] | [R32]
+N | [D43] | [R34]
+N | [D43] | [R41]
+N | [N02] | [D43]
+N | [N02] | [N10]
+N | [N02] | Astoria-Ditmars Blvd
+N | [N02] | Coney Island-Stillwell Av
+N | [N04] | [N03]
+N | [N08] | [D43]
+N | [N09] | [D43]
+N | [N09] | [N10]
+N | [Q01] | [D43]
+N | [R01] | [D43]
+N | [R01] | [R08]
+N | [R01] | [R09]
+N | [R01] | [R23]
+N | [R01] | [R41]
+N | [R01] | 59 St
+N | [R01] | City Hall
+N | [R01] | Times Sq-42 St
+N | [R03] | [R01]
+N | [R03] | Astoria-Ditmars Blvd
+N | [R04] | [R06]
+N | [R04] | [R41]
+N | [R04] | Coney Island-Stillwell Av
+N | [R06] | [R04]
+N | [R06] | [R05]
+N | [R08] | [R06]
+N | [R09] | [R01]
+N | [R09] | [R08]
+N | [R09] | Coney Island-Stillwell Av
+N | [R16] | [R41]
+N | [R16] | Astoria-Ditmars Blvd
+N | [R18] | [D43]
+N | [R18] | [R24]
+N | [R20] | [Q01]
+N | [R20] | Coney Island-Stillwell Av
+N | [R23] | [R01]
+N | [R31] | [D43]
+N | [R31] | [N08]
+N | [R31] | [N09]
+N | [R31] | [R41]
+N | [R31] | Coney Island-Stillwell Av
+N | [R33] | [R28]
+N | [R36] | [D43]
+N | [R36] | [N10]
+N | [R41] | [D43]
+N | [R41] | [N03]
+N | [R41] | [R01]
+N | [R41] | [R24]
+N | 36 St | Coney Island-Stillwell Av
+N | 57 St-7 Av | Astoria-Ditmars Blvd
+N | 59 St | Coney Island-Stillwell Av
+N | 8 Av | Coney Island-Stillwell Av
+N | Astoria-Ditmars Blvd | [N03]
+N | Astoria-Ditmars Blvd | [R24]
+N | Astoria-Ditmars Blvd | [R41]
+N | Astoria-Ditmars Blvd | 59 St
+N | Astoria-Ditmars Blvd | 8 Av
+N | Astoria-Ditmars Blvd | Coney Island-Stillwell Av
+N | Astoria-Ditmars Blvd | Jay St-MetroTech
+N | Astoria-Ditmars Blvd | Queensboro Plaza
+N | Astoria-Ditmars Blvd | Times Sq-42 St
+N | Atlantic Av-Barclays Ctr | [R01]
+N | Atlantic Av-Barclays Ctr | 59 St
+N | Atlantic Av-Barclays Ctr | Coney Island-Stillwell Av
+N | Coney Island-Stillwell Av | [R28]
+N | Coney Island-Stillwell Av | 14 St-Union Sq
+N | Coney Island-Stillwell Av | 57 St-7 Av
+N | Coney Island-Stillwell Av | 59 St
+N | Coney Island-Stillwell Av | 8 Av
+N | Coney Island-Stillwell Av | Astoria-Ditmars Blvd
+N | Coney Island-Stillwell Av | Atlantic Av-Barclays Ctr
+N | Coney Island-Stillwell Av | City Hall
+N | Coney Island-Stillwell Av | Lexington Av/59 St
+N | DeKalb Av | Coney Island-Stillwell Av
+N | Fort Hamilton Pkwy | Coney Island-Stillwell Av
+N | Jay St-MetroTech | [R09]
+N | Jay St-MetroTech | Coney Island-Stillwell Av
+N | Lexington Av/59 St | Astoria-Ditmars Blvd
+N | Queensboro Plaza | 59 St
+N | Queensboro Plaza | Astoria-Ditmars Blvd
+N | Queensboro Plaza | City Hall
+N | Times Sq-42 St | 59 St
+N | Times Sq-42 St | Astoria-Ditmars Blvd
+N | Times Sq-42 St | Coney Island-Stillwell Av
+N | Whitehall St-South Ferry | Astoria-Ditmars Blvd
+N | Whitehall St-South Ferry | Coney Island-Stillwell Av
+Q | [B08] | [Q05]
+Q | [B10] | [Q05]
+Q | [D24] | [D43]
+Q | [D25] | [D24]
+Q | [D25] | [D42]
+Q | [D25] | [Q05]
+Q | [D25] | W 8 St-NY Aquarium
+Q | [D26] | [D27]
+Q | [D26] | [D31]
+Q | [D26] | [D43]
+Q | [D26] | [Q05]
+Q | [D26] | Times Sq-42 St
+Q | [D28] | [Q05]
+Q | [D30] | [D43]
+Q | [D30] | [R17]
+Q | [D31] | [D24]
+Q | [D31] | [D26]
+Q | [D31] | [D27]
+Q | [D31] | [D30]
+Q | [D31] | [D42]
+Q | [D31] | [D43]
+Q | [D31] | [Q04]
+Q | [D31] | [Q05]
+Q | [D31] | [R16]
+Q | [D31] | Coney Island-Stillwell Av
+Q | [D31] | W 8 St-NY Aquarium
+Q | [D32] | [D40]
+Q | [D32] | [Q05]
+Q | [D34] | [D38]
+Q | [D35] | [D27]
+Q | [D35] | [D42]
+Q | [D35] | [R17]
+Q | [D39] | [D32]
+Q | [D42] | [D24]
+Q | [D42] | [Q05]
+Q | [D42] | [R17]
+Q | [D42] | Coney Island-Stillwell Av
+Q | [D43] | [D24]
+Q | [D43] | [D26]
+Q | [D43] | [D27]
+Q | [D43] | [D30]
+Q | [D43] | [D31]
+Q | [D43] | [D32]
+Q | [D43] | [D34]
+Q | [D43] | [D35]
+Q | [D43] | [Q05]
+Q | [D43] | Times Sq-42 St
+Q | [Q03] | [D43]
+Q | [Q05] | [D26]
+Q | [Q05] | [D30]
+Q | [Q05] | [D31]
+Q | [Q05] | [D43]
+Q | [Q05] | [Q03]
+Q | [Q05] | Newkirk Plaza
+Q | [Q05] | Times Sq-42 St
+Q | [Q05] | W 8 St-NY Aquarium
+Q | [R14] | [D43]
+Q | [R14] | Coney Island-Stillwell Av
+Q | [R16] | [Q05]
+Q | [R16] | [R18]
+Q | [R18] | [R17]
+Q | [R20] | [B08]
+Q | [R22] | [D31]
+Q | [R22] | [Q01]
+Q | [R22] | [R18]
+Q | [R30] | [D30]
+Q | [R30] | [D43]
+Q | [R30] | [Q05]
+Q | 14 St-Union Sq | 96 St
+Q | 57 St | 96 St
+Q | 57 St-7 Av | [D43]
+Q | 57 St-7 Av | 96 St
+Q | 57 St-7 Av | Coney Island-Stillwell Av
+Q | 72 St | 96 St
+Q | 96 St | [D30]
+Q | 96 St | [R17]
+Q | 96 St | 14 St-Union Sq
+Q | 96 St | Canal St
+Q | 96 St | Coney Island-Stillwell Av
+Q | 96 St | Cortelyou Rd
+Q | 96 St | Newkirk Plaza
+Q | 96 St | Prospect Park
+Q | 96 St | Times Sq-42 St
+Q | 96 St | W 8 St-NY Aquarium
+Q | Atlantic Av-Barclays Ctr | Newkirk Plaza
+Q | Atlantic Av-Barclays Ctr | Prospect Park
+Q | Avenue H | [D24]
+Q | Avenue H | [D31]
+Q | Avenue H | 96 St
+Q | Avenue H | Coney Island-Stillwell Av
+Q | Avenue H | Prospect Park
+Q | Avenue H | W 8 St-NY Aquarium
+Q | Brighton Beach | Prospect Park
+Q | Canal St | 96 St
+Q | Canal St | Newkirk Plaza
+Q | Coney Island-Stillwell Av | [D26]
+Q | Coney Island-Stillwell Av | [Q03]
+Q | Coney Island-Stillwell Av | 96 St
+Q | Coney Island-Stillwell Av | Atlantic Av-Barclays Ctr
+Q | Coney Island-Stillwell Av | Avenue H
+Q | Coney Island-Stillwell Av | Newkirk Plaza
+Q | Coney Island-Stillwell Av | Prospect Park
+Q | DeKalb Av | Prospect Park
+Q | Lexington Av/63 St | [Q03]
+Q | Lexington Av/63 St | 96 St
+Q | Newkirk Plaza | 96 St
+Q | Newkirk Plaza | Coney Island-Stillwell Av
+Q | Newkirk Plaza | Prospect Park
+Q | Prospect Park | [D30]
+Q | Prospect Park | [D43]
+Q | Prospect Park | 96 St
+Q | Prospect Park | Canal St
+Q | Prospect Park | Coney Island-Stillwell Av
+Q | Prospect Park | Newkirk Plaza
+Q | Times Sq-42 St | 96 St
+R | [G08] | [G09]
+R | [G08] | [G13]
+R | [G08] | [G14]
+R | [G08] | [G21]
+R | [G08] | Jackson Hts-Roosevelt Av
+R | [G09] | [G19]
+R | [G10] | [G11]
+R | [G11] | [G12]
+R | [G11] | [G21]
+R | [G12] | [G08]
+R | [G12] | [G14]
+R | [G12] | [G15]
+R | [G13] | [G08]
+R | [G16] | [G18]
+R | [G21] | [G20]
+R | [R15] | [R16]
+R | [R15] | [R36]
+R | [R15] | Bay Ridge-95 St
+R | [R16] | [R45]
+R | [R18] | [R11]
+R | [R18] | [R24]
+R | [R18] | Bay Ridge-95 St
+R | [R19] | [R18]
+R | [R25] | [R16]
+R | [R25] | [R45]
+R | [R25] | Bay Ridge-95 St
+R | [R27] | [R16]
+R | [R27] | [R45]
+R | [R27] | Bay Ridge-95 St
+R | [R33] | Bay Ridge-95 St
+R | [R35] | [R45]
+R | [R36] | [R11]
+R | [R36] | [R45]
+R | [R36] | Bay Ridge-95 St
+R | [R40] | [R45]
+R | [R41] | [R45]
+R | [R41] | Bay Ridge-95 St
+R | [R44] | [R45]
+R | [R45] | [R11]
+R | [R45] | [R36]
+R | [R45] | [R41]
+R | [R45] | Forest Hills-71 Av
+R | 36 St | Bay Ridge-95 St
+R | 59 St | Bay Ridge-95 St
+R | Atlantic Av-Barclays Ctr | Bay Ridge-95 St
+R | Bay Ridge-95 St | [R36]
+R | Bay Ridge-95 St | 36 St
+R | Bay Ridge-95 St | 59 St
+R | Bay Ridge-95 St | Forest Hills-71 Av
+R | Bay Ridge-95 St | Lexington Av/59 St
+R | City Hall | Whitehall St-South Ferry
+R | Cortlandt St | [R11]
+R | Cortlandt St | Bay Ridge-95 St
+R | Court St | [R45]
+R | Court St | 59 St
+R | Court St | Bay Ridge-95 St
+R | Court St | Forest Hills-71 Av
+R | Court St | Whitehall St-South Ferry
+R | DeKalb Av | Bay Ridge-95 St
+R | Forest Hills-71 Av | [G20]
+R | Forest Hills-71 Av | Bay Ridge-95 St
+R | Forest Hills-71 Av | Jackson Hts-Roosevelt Av
+R | Forest Hills-71 Av | Queens Plaza
+R | Jackson Hts-Roosevelt Av | Forest Hills-71 Av
+R | Jay St-MetroTech | Bay Ridge-95 St
+R | Queens Plaza | [R16]
+R | Queens Plaza | [R24]
+R | Queens Plaza | Bay Ridge-95 St
+R | Queens Plaza | Forest Hills-71 Av
+R | Times Sq-42 St | Bay Ridge-95 St
+R | Whitehall St-South Ferry | Bay Ridge-95 St
+R | Whitehall St-South Ferry | Forest Hills-71 Av
+S | Franklin Av | Prospect Park
+S | Prospect Park | Franklin Av
+W | [N10] | [R06]
+W | [N10] | [R11]
+W | [R01] | [R06]
+W | [R01] | [R24]
+W | [R01] | [R27]
+W | [R01] | [R32]
+W | [R01] | [R35]
+W | [R01] | Queensboro Plaza
+W | [R09] | [R01]
+W | [R09] | [R06]
+W | [R09] | [R08]
+W | [R09] | [R24]
+W | [R11] | [R09]
+W | [R18] | [R36]
+W | [R20] | [R23]
+W | [R24] | [R01]
+W | [R26] | [R32]
+W | 86 St | 59 St
+W | 86 St | Astoria-Ditmars Blvd
+W | Astoria-Ditmars Blvd | [R06]
+W | Astoria-Ditmars Blvd | [R11]
+W | Astoria-Ditmars Blvd | [R27]
+W | Astoria-Ditmars Blvd | 86 St
+W | Astoria-Ditmars Blvd | Canal St
+W | Astoria-Ditmars Blvd | City Hall
+W | Astoria-Ditmars Blvd | Queensboro Plaza
+W | Astoria-Ditmars Blvd | Times Sq-42 St
+W | Astoria-Ditmars Blvd | Whitehall St-South Ferry
+W | Lexington Av/59 St | Astoria-Ditmars Blvd
+W | Queensboro Plaza | Astoria-Ditmars Blvd
+W | Queensboro Plaza | City Hall
+Z | [J14] | [J12]
+Z | [J15] | [J12]
+Z | [J23] | [J28]
+Z | [J28] | [J23]
+Z | [J30] | [J14]
+Z | [M11] | [J17]
+Z | [M11] | [J28]
+Z | [M16] | [M11]
+Z | [M23] | [J24]
+Z | [M23] | [M11]
+Z | [M23] | [M19]
+Z | [M23] | [M20]

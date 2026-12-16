@@ -1,0 +1,35 @@
+T0 03:35
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | Rockaway Blvd
+A | Ozone Park-Lefferts Blvd | [A51]
+J | [J27] | Jamaica Center-York College
+E | Jamaica Center-York College | Jamaica-Van Wyck
+F | Sutphin Blvd | Jamaica-179 St
+F | Jamaica-179 St | Forest Hills-71 Av
+R | Forest Hills-71 Av | Queens Plaza
+E | Queens Plaza | World Trade Center
+4 | Fulton St | Bowling Green
+J | Broad St | Delancey St-Essex St
+6 | Canal St | 125 St
+6 | 125 St | Pelham Bay Park
+6 | Pelham Bay Park | [619]
+4 | [416] | [415]
+5 | [222] | Eastchester-Dyre Av
+2 | Wakefield-241 St | [222]
+3 | [224] | Harlem-148 St
+3 | Harlem-148 St | 96 St
+1 | 96 St | 59 St-Columbus Circle
+D | [A24] | Jay St-MetroTech
+Q | DeKalb Av | Coney Island-Stillwell Av
+F | Coney Island-Stillwell Av | Bergen St
+C | Hoyt-Schermerhorn Sts | Broadway Junction
+L | Broadway Junction | Canarsie-Rockaway Pkwy
+3 | Junius St | New Lots Av
+3 | New Lots Av | Crown Hts-Utica Av
+2 | Crown Hts-Utica Av | Flatbush Av-Brooklyn College
+2 | Flatbush Av-Brooklyn College | Franklin Av-Medgar Evers College
+2 | Franklin Av-Medgar Evers College | Borough Hall
+G | Hoyt-Schermerhorn Sts | Court Sq
+7 | Court Sq | Flushing-Main St
+7 | Flushing-Main St | Grand Central-42 St

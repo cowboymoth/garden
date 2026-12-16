@@ -1,0 +1,12 @@
+start +1 08:26:30 5
+it 45 best dit +1 05:05:00 end +1 06:29:00 miss 9
+it 212 best dit +1 04:45:00 end +1 06:09:30 miss 10
+it 440 best dit +1 04:25:00 end +1 05:49:30 miss 11
+it 449 best dit +1 04:45:00 end +1 06:09:30 miss 8
+it 486 best dit +1 04:25:00 end +1 05:49:30 miss 6
+it 591 best dit +1 04:05:00 end +1 05:29:30 miss 2
+it 921 best dit +1 03:45:00 end +1 05:09:30 miss 2
+it 930 best dit +1 03:25:00 end +1 04:49:30 miss 2
+it 1672 best dit +1 03:05:00 end +1 04:29:30 miss 3
+it 1766 best dit +1 03:25:00 end +1 04:49:30 miss 1
+BEST +1 04:49:30 elapsed +1 00:49:00 miss ['Borough Hall']

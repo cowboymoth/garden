@@ -1,0 +1,25 @@
+walk overrides: 50
+loaded 472 stations, 13811 trips (2 days), 366226 connections in 3.765s
+pool [2026-09-08 2026-10-08 2026-11-19] | modes [resolve] | H=1500 lag=240 margin=300 tight=75 M=8 ms=1000 ride=300
+  RS 03:02:15 r-fail ADOPT: forecast 00:00:00 -> 00:-22:-34 (1305 iters), fins [106585 112172 112832]
+  RS 05:16:17 slip  ADOPT: forecast 00:00:00 -> -15:-41:-44 (824 iters), fins [256200 149277 152350]
+  RS 07:16:58 r-fail ADOPT: forecast 00:00:00 -> -4:-39:-27 (471 iters), fins [144976 140326 149640]
+  RS 07:57:33 r-slip ADOPT: forecast 00:00:00 -> -3:-30:-48 (425 iters), fins [142290 140326 136049]
+  RS 08:13:45 r-fail ADOPT: forecast 00:00:00 -> -27:-5:-36 (422 iters), fins [148090 147466 148440]
+  RS 08:41:35 r-tight ADOPT: forecast 00:00:00 -> -1:-17:-32 (404 iters), fins [145646 152286 150505]
+  RS 09:06:50 r-fail ADOPT: forecast 00:00:00 -> -5:-46:-23 (405 iters), fins [150665 140011 135585]
+  RS 10:27:20 r-tight ADOPT: forecast 00:00:00 -> -28:-5:-41 (429 iters), fins [142187 145411 139635]
+  RS 10:43:42 tight keep: forecast 00:00:00 -> 00:00:-51 (402 iters), fins [134632 145411 141756]
+  RS 11:59:00 fail  ADOPT: forecast 00:00:00 -> 00:-3:-20 (404 iters), fins [133594 142326 139635]
+  RS 12:33:57 r-tight ADOPT: forecast 00:00:00 -> 00:-43:-30 (392 iters), fins [133594 145960 138877]
+  RS 12:36:12 slip  ADOPT: forecast 00:00:00 -> -2:-37:-40 (394 iters), fins [135952 140326 139952]
+  RS 13:39:22 r-fail ADOPT: forecast 00:00:00 -> -1:-8:-55 (409 iters), fins [138559 144520 137701]
+  RS 13:51:57 r-slip keep: forecast 00:00:00 -> 00:00:00 (426 iters), fins [143178 142326 137701]
+  RS 14:43:18 r-slip ADOPT: forecast 00:00:00 -> 00:-9:-58 (407 iters), fins [142047 142326 138877]
+DAY 2026-11-25 rigid 22:27:05 | rigidX 23:30:13 | resolve 38:07:24 (checks 69 solves 15 adopt 13 alight 8, 153s, leak 0) leak=0
+  RS 03:02:30 r-fail ADOPT: forecast 00:00:00 -> 00:-3:-55 (1483 iters), fins [108533 111988 108802]
+  RS 03:32:27 fail  ADOPT: forecast 00:00:00 -> 00:-40:-15 (1147 iters), fins [106573 108262 102026]
+  RS 04:00:07 r-slip keep: forecast 00:00:00 -> 00:00:00 (948 iters), fins [109611 114850 111220]
+  RS 05:11:15 r-fail ADOPT: forecast 00:00:00 -> 00:-3:-17 (923 iters), fins [109611 111417 108732]
+  RS 05:56:02 r-slip keep: forecast 00:00:00 -> 00:00:00 (996 iters), fins [125722 122971 123653]
+  RS 08:05:01 tight ADOPT: forecast 00:00:00 -> -3:-21:-51 (764 iters), fins [109611 111417 108732]

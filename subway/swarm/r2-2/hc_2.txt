@@ -1,0 +1,52 @@
+T0 03:50
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | Inwood-207 St
+4 | [401] | [415]
+5 | [621] | [416]
+6 | [619] | [601]
+5 | [505] | [501]
+2 | [201] | [221]
+A | [H11] | [H03]
+3 | [301] | [257]
+L | Canarsie-Rockaway Pkwy | 8 Av
+J | Broad St | Myrtle Av
+M | Myrtle Av | Middle Village-Metropolitan Av
+A | Far Rockaway-Mott Av | Inwood-207 St
+J | [M11] | [J14]
+A | 104 St | Ozone Park-Lefferts Blvd
+J | [J15] | [M23]
+J | [M12] | [M21]
+L | Livonia Av | Canarsie-Rockaway Pkwy
+J | [J14] | [G05]
+E | [G05] | [F06]
+F | Jamaica-179 St | Forest Hills-71 Av
+R | [G08] | [G13]
+7 | [726] | [723]
+GS | [901] | [902]
+F | Forest Hills-71 Av | Jamaica-179 St
+7 | Times Sq-42 St | Court Sq
+J | [M23] | [J22]
+GS | [901] | [902]
+Q | [D43] | [D30]
+F | [G08] | [F01]
+F | [F01] | [G08]
+FS | [S04] | [S01]
+5 | [239] | [247]
+L | [L29] | [L25]
+Q | [D31] | [Q05]
+H | [H13] | [H04]
+L | [L29] | [L24]
+Q | Coney Island-Stillwell Av | 96 St
+6 | [622] | [638]
+3 | [257] | [239]
+6 | [627] | [622]
+4 | Brooklyn Bridge-City Hall | Borough Hall
+1 | South Ferry | Van Cortlandt Park-242 St
+D | Norwood-205 St | Coney Island-Stillwell Av
+F | Coney Island-Stillwell Av | Jackson Hts-Roosevelt Av
+7 | 74 St-Broadway | Flushing-Main St
+7 | Flushing-Main St | Queensboro Plaza
+N | Queensboro Plaza | Astoria-Ditmars Blvd
+N | Astoria-Ditmars Blvd | 59 St
+R | 59 St | Bay Ridge-95 St

@@ -1,0 +1,11 @@
+start 29 22 miss 2 ['S01', 'S03']
+[    0s it 3] best 27:01:00 miss 0
+[    0s it 220] best 26:41:00 miss 0
+[    0s it 292] best 26:37:00 miss 0
+[    1s it 2045] best 26:34:30 miss 0
+[    1s it 2085] best 26:14:30 miss 0
+[    1s it 2099] best 25:54:30 miss 0
+[    1s it 2101] best 25:43:30 miss 0
+[    3s it 4855] best 25:35:30 miss 0
+iterations 410638
+wrote b8o_2.txt

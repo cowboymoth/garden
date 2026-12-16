@@ -1,0 +1,27 @@
+walk overrides: 50
+loaded 472 stations, 16756 trips (2 days), 443816 connections in 10.605s
+pool [2026-09-08 2026-09-10 2026-09-25 2026-10-06 2026-10-08 2026-10-16 2026-11-02 2026-11-06 2026-11-19 2026-11-24 2026-12-07 2026-12-10] | modes [polish patched] | H=1500 lag=240 margin=300 tight=75 M=8 ms=1000 ride=300
+switch point leg 47 (lag weight 1945 min): 9 candidates, 0 kept
+switch point leg 48 (lag weight 254 min): 10 candidates, 0 kept
+switch point leg 3 (lag weight 201 min): 11 candidates, 0 kept
+switch point leg 2 (lag weight 173 min): 10 candidates, 1 kept [mean -400s]
+switch point leg 32 (lag weight 130 min): 12 candidates, 3 kept [mean -915s] [mean -483s] [mean -432s]
+switch point leg 46 (lag weight 104 min): 9 candidates, 0 kept
+switch point leg 21 (lag weight 80 min): 9 candidates, 1 kept [mean -480s]
+switch point leg 12 (lag weight 74 min): 15 candidates, 0 kept
+switch point leg 34 (lag weight 70 min): 10 candidates, 1 kept [mean -432s]
+switch point leg 1 (lag weight 67 min): 10 candidates, 1 kept [mean -400s]
+switch point leg 0 (lag weight 62 min): 9 candidates, 1 kept [mean -400s]
+switch point leg 8 (lag weight 60 min): 13 candidates, 2 kept [mean -458s] [mean -266s]
+switch point leg 49 (lag weight 59 min): 10 candidates, 0 kept
+switch point leg 43 (lag weight 59 min): 8 candidates, 0 kept
+switch point leg 25 (lag weight 54 min): 11 candidates, 3 kept [mean -737s] [mean -536s] [mean -48s]
+polish: block at leg 0 adopted, fit-day mean 29:38:51
+polish: block at leg 8 adopted, fit-day mean 29:31:14
+polish: block at leg 25 adopted, fit-day mean 29:24:00
+polish: fit-day mean 29:45:31 -> 29:24:00
+DAY 2026-09-21 rigid 27:45:15 | rigidX 27:46:44 | polish 27:45:15 | patched 27:46:44 (greedy 1 planned 52 alt 0 same 49, 1s, leak 0) leak=0
+DAY 2026-10-30 rigid 25:45:02 | rigidX 23:23:23 | polish 24:20:33 | patched 23:23:23 (greedy 0 planned 53 alt 0 same 48, 1s, leak 0) leak=0
+DAY 2026-12-09 rigid 23:18:15 | rigidX 23:18:15 | polish 28:33:27 | patched 23:18:15 (greedy 1 planned 52 alt 0 same 48, 0s, leak 0) leak=0
+DAY 2026-11-25 rigid 22:27:05 | rigidX 23:30:13 | polish 24:59:27 | patched 23:30:13 (greedy 0 planned 53 alt 0 same 50, 0s, leak 0) leak=0
+DAY 2026-10-14 rigid 29:43:45 | rigidX 28:49:13 | polish 29:43:45 | patched 28:49:13 (greedy 2 planned 51 alt 0 same 49, 0s, leak 0) leak=0

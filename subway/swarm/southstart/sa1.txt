@@ -1,0 +1,96 @@
+# sa from p7.txt score 105510 miss 0
+T0 01:15
+F | [F01] | [D43]   # Jamaica-179 St -> Coney Island-Stillwell Av
+N | [D43] | [R01]   # Coney Island-Stillwell Av -> Astoria-Ditmars Blvd
+M | [M01] | [M18]   # Middle Village-Metropolitan Av -> Delancey St-Essex St
+N | [R01] | [R09]   # Astoria-Ditmars Blvd -> Queensboro Plaza
+M | [M08] | [M01]   # Myrtle-Wyckoff Avs -> Middle Village-Metropolitan Av
+7 | [718] | [701]   # Queensboro Plaza -> Flushing-Main St
+7 | [701] | [726]   # Flushing-Main St -> 34 St-Hudson Yards
+1 | [127] | [121]   # Times Sq-42 St -> 86 St
+4 | [401] | [415]   # Woodlawn -> 149 St-Hostos
+F | [F16] | [D18]   # East Broadway -> 23 St
+2 | [222] | [201]   # 149 St-Hostos -> Wakefield-241 St
+5 | [501] | [505]   # Eastchester-Dyre Av -> Morris Park
+7X | [718] | [725]   # Queensboro Plaza -> Times Sq-42 St
+F | [D19] | [B08]   # 14 St -> Lexington Av/63 St
+6X | [601] | [608]   # Pelham Bay Park -> Parkchester
+D | [R35] | [R34]   # 25 St -> Prospect Av
+6 | [608] | [640]   # Parkchester -> Brooklyn Bridge-City Hall
+R | [R18] | [R24]   # 28 St -> City Hall
+2 | [232] | [247]   # Borough Hall -> Flatbush Av-Brooklyn College
+Q | [D26] | [D31]   # Prospect Park -> Newkirk Plaza
+R | [R15] | [R16]   # 49 St -> Times Sq-42 St
+C | [A45] | [A42]   # Franklin Av -> Hoyt-Schermerhorn Sts
+6 | [635] | [631]   # 14 St-Union Sq -> Grand Central-42 St
+G | [A42] | [G22]   # Hoyt-Schermerhorn Sts -> Court Sq
+2 | [136] | [134]   # Franklin St -> Houston St
+F | [F38] | [F35]   # Avenue X -> Kings Hwy
+J | [G05] | [M23]   # Jamaica Center-York College -> Broad St
+C | [A31] | [A27]   # 14 St -> 42 St-Port Authority Bus Terminal
+GS | [901] | [902]   # Grand Central-42 St -> Times Sq-42 St
+F | [F06] | [F05]   # Kew Gardens-Union Tpke -> Briarwood
+J | [M18] | [J15]   # Delancey St-Essex St -> Woodhaven Blvd
+M | [B08] | [D15]   # Lexington Av/63 St -> 47-50 Sts-Rockefeller Ctr
+FS | [D26] | [S01]   # Prospect Park -> Franklin Av
+N | [R04] | [R06]   # 30 Av -> 36 Av
+7X | [716] | [707]   # 33 St-Rawson St -> Junction Blvd
+E | [D14] | [G14]   # 7 Av -> Jackson Hts-Roosevelt Av
+Q | [Q05] | [D43]   # 96 St -> Coney Island-Stillwell Av
+D | [D43] | [R36]   # Coney Island-Stillwell Av -> 36 St
+R | [R45] | [R36]   # Bay Ridge-95 St -> 36 St
+Q | [R18] | [R17]   # 28 St -> 34 St-Herald Sq
+7X | [721] | [726]   # Vernon Blvd-Jackson Av -> 34 St-Hudson Yards
+F | [B08] | [G18]   # Lexington Av/63 St -> 46 St
+E | [G12] | [G09]   # Grand Av-Newtown -> 67 Av
+D | [R36] | [D01]   # 36 St -> Norwood-205 St
+G | [F20] | [F25]   # Bergen St -> 15 St-Prospect Park
+7X | [716] | [707]   # 33 St-Rawson St -> Junction Blvd
+6 | [623] | [624]   # 110 St -> 103 St
+7 | [721] | [718]   # Vernon Blvd-Jackson Av -> Queensboro Plaza
+2 | [217] | [219]   # Simpson St -> Prospect Av
+2 | [124] | [123]   # 66 St-Lincoln Center -> 72 St
+3 | [301] | [257]   # Harlem-148 St -> New Lots Av
+R | [R19] | [R18]   # 23 St -> 28 St
+3 | [224] | [120]   # 135 St -> 96 St
+J | [M23] | [M19]   # Broad St -> Bowery
+7X | [718] | [725]   # Queensboro Plaza -> Times Sq-42 St
+2 | [243] | [241]   # Winthrop St -> President St-Medgar Evers College
+L | [L29] | [L01]   # Canarsie-Rockaway Pkwy -> 8 Av
+D | [D13] | [A15]   # 145 St -> 125 St
+1 | [128] | [142]   # 34 St-Penn Station -> South Ferry
+M | [M13] | [M01]   # Lorimer St -> Middle Village-Metropolitan Av
+Q | [R16] | [R18]   # Times Sq-42 St -> 28 St
+D | [R32] | [R30]   # Union St -> DeKalb Av
+2 | [250] | [236]   # Crown Hts-Utica Av -> Bergen St
+A | [A02] | [A09]   # Inwood-207 St -> 168 St
+N | [R33] | [R28]   # 4 Av-9 St -> Court St
+5 | [209] | [211]   # Burke Av -> Pelham Pkwy
+A | [A55] | [A65]   # Euclid Av -> Ozone Park-Lefferts Blvd
+H | [H04] | [H15]   # Broad Channel -> Rockaway Park-Beach 116 St
+A | [A61] | [H04]   # Rockaway Blvd -> Broad Channel
+4 | [627] | [633]   # 77 St -> 28 St
+N | [R18] | [R24]   # 28 St -> City Hall
+E | [A33] | [A28]   # Spring St -> 34 St-Penn Station
+D | [D21] | [B16]   # Broadway-Lafayette St -> 62 St
+5 | [420] | [419]   # Bowling Green -> Wall St
+Q | [R22] | [R18]   # Prince St -> 28 St
+2 | [244] | [237]   # Church Av -> Grand Army Plaza
+6X | [625] | [630]   # 96 St -> 51 St
+6X | [636] | [630]   # Astor Pl -> 51 St
+1 | [120] | [123]   # 96 St -> 72 St
+M | [M14] | [D21]   # Hewes St -> Broadway-Lafayette St
+C | [A09] | [A12]   # 168 St -> 145 St
+W | [R09] | [R06]   # Queensboro Plaza -> 36 Av
+2 | [222] | [218]   # 149 St-Hostos -> Intervale Av
+A | [H11] | [H01]   # Far Rockaway-Mott Av -> Aqueduct Racetrack
+D | [D10] | [D14]   # 167 St -> 7 Av
+Q | [D35] | [D42]   # Kings Hwy -> W 8 St-NY Aquarium
+3 | [229] | [231]   # Fulton St -> Clark St
+E | [E01] | [G05]   # World Trade Center -> Jamaica Center-York College
+Z | [M23] | [M19]   # Broad St -> Bowery
+Z | [M16] | [M11]   # Marcy Av -> Myrtle Av
+D | [B16] | [R31]   # 62 St -> Atlantic Av-Barclays Ctr
+N | [R20] | [Q01]   # 14 St-Union Sq -> Canal St
+E | [G06] | [G10]   # Sutphin Blvd-Archer Av-JFK Airport -> 63 Dr-Rego Park
+3 | [128] | [132]   # 34 St-Penn Station -> 14 St

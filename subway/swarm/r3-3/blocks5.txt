@@ -1,0 +1,103 @@
+T0 03:35
+OPEN: H | Rockaway Park-Beach 116 St | Broad Channel; A | Broad Channel | Far Rockaway-Mott Av; A | Far Rockaway-Mott Av | Rockaway Blvd; A | Ozone Park-Lefferts Blvd | [A24]
+END:
+B dn
+D | [A24] | Norwood-205 St
+B jer
+4 | Woodlawn | [415] ; 5 | [222] | 125 St
+4 | Woodlawn | 138 St-Grand Concourse
+B six
+6 | 125 St | Pelham Bay Park
+6 | Pelham Bay Park | 125 St
+B dyre
+5 | Morris Park | Eastchester-Dyre Av
+5 | Eastchester-Dyre Av | Morris Park
+B wpr
+2 | Wakefield-241 St | [222]
+2 | [222] | Wakefield-241 St
+B three
+3 | Harlem-148 St | New Lots Av
+3 | New Lots Av | Harlem-148 St
+B ell
+L | Livonia Av | Canarsie-Rockaway Pkwy ; L | Canarsie-Rockaway Pkwy | 8 Av
+L | 8 Av | Canarsie-Rockaway Pkwy ; L | Canarsie-Rockaway Pkwy | Livonia Av
+B wtc
+E | [A31] | World Trade Center
+E | World Trade Center | [A31]
+B jm
+J | Broad St | Myrtle Av ; M | Myrtle Av | Middle Village-Metropolitan Av ; M | Middle Village-Metropolitan Av | Myrtle Av ; J | Myrtle Av | Jamaica Center-York College
+J | Jamaica Center-York College | Myrtle Av ; M | Myrtle Av | Middle Village-Metropolitan Av ; M | Middle Village-Metropolitan Av | Myrtle Av ; J | Myrtle Av | Broad St
+B jam
+E | Jamaica Center-York College | Jamaica-Van Wyck ; F | Sutphin Blvd | Jamaica-179 St ; F | Jamaica-179 St | Forest Hills-71 Av ; R | Forest Hills-71 Av | Jackson Hts-Roosevelt Av ; F | Jackson Hts-Roosevelt Av | 42 St-Bryant Pk
+E | Jamaica Center-York College | Jamaica-Van Wyck ; F | Sutphin Blvd | Jamaica-179 St ; F | Jamaica-179 St | Forest Hills-71 Av ; R | Forest Hills-71 Av | Jackson Hts-Roosevelt Av ; F | Jackson Hts-Roosevelt Av | 5 Av/53 St
+B sev1
+7 | 5 Av | 34 St-Hudson Yards ; 7 | 34 St-Hudson Yards | Grand Central-42 St ; GS | Grand Central-42 St | Times Sq-42 St ; 7 | Times Sq-42 St | Court Sq
+GS | Grand Central-42 St | Times Sq-42 St ; 7 | Times Sq-42 St | 34 St-Hudson Yards ; 7 | 34 St-Hudson Yards | Court Sq
+B gee
+G | Court Sq | Fulton St
+G | Fulton St | Court Sq
+G | Court Sq | Hoyt-Schermerhorn Sts
+B bh
+4 | Borough Hall | Nevins St
+4 | Nevins St | Borough Hall
+B datl
+D | Atlantic Av-Barclays Ctr | 36 St
+D | 36 St | Atlantic Av-Barclays Ctr
+B bayr
+R | [R36] | Bay Ridge-95 St
+R | Bay Ridge-95 St | [R36]
+R | 59 St | Bay Ridge-95 St
+R | Bay Ridge-95 St | 59 St
+R | Atlantic Av-Barclays Ctr | Bay Ridge-95 St
+B sb
+N | 59 St | Coney Island-Stillwell Av
+N | Coney Island-Stillwell Av | 59 St
+N | 8 Av | Coney Island-Stillwell Av
+N | Coney Island-Stillwell Av | 8 Av
+B bs
+Q | Coney Island-Stillwell Av | Prospect Park
+Q | Prospect Park | Coney Island-Stillwell Av
+Q | Coney Island-Stillwell Av | Newkirk Plaza
+Q | Newkirk Plaza | Coney Island-Stillwell Av
+B fs
+FS | Prospect Park | Franklin Av ; FS | Franklin Av | Botanic Garden
+FS | Botanic Garden | Franklin Av ; FS | Franklin Av | Prospect Park
+FS | Prospect Park | Franklin Av
+FS | Franklin Av | Prospect Park
+B nost
+5 | Franklin Av-Medgar Evers College | Flatbush Av-Brooklyn College
+5 | Flatbush Av-Brooklyn College | Franklin Av-Medgar Evers College
+2 | Franklin Av-Medgar Evers College | Flatbush Av-Brooklyn College
+B bn
+Q | Newkirk Plaza | 96 St
+Q | 96 St | Newkirk Plaza
+Q | Prospect Park | 96 St
+Q | 96 St | Prospect Park
+Q | Newkirk Plaza | Prospect Park
+B lex
+6 | 96 St | 116 St ; 6 | 116 St | Brooklyn Bridge-City Hall
+6 | 116 St | 96 St ; 6 | 96 St | Brooklyn Bridge-City Hall
+6 | Brooklyn Bridge-City Hall | 116 St
+B low
+4 | Brooklyn Bridge-City Hall | Bowling Green
+4 | Bowling Green | Brooklyn Bridge-City Hall
+B one
+1 | South Ferry | Van Cortlandt Park-242 St ; 1 | Van Cortlandt Park-242 St | 207 St
+1 | 215 St | Van Cortlandt Park-242 St ; 1 | Van Cortlandt Park-242 St | South Ferry
+B aup
+A | Inwood-207 St | [A24]
+A | [A24] | Inwood-207 St
+B dnight
+D | [A24] | Coney Island-Stillwell Av
+D | Coney Island-Stillwell Av | [A24]
+D | 7 Av | Coney Island-Stillwell Av
+B fnight
+F | Coney Island-Stillwell Av | Jackson Hts-Roosevelt Av
+F | Jackson Hts-Roosevelt Av | Coney Island-Stillwell Av
+B sev2
+7 | 74 St-Broadway | Flushing-Main St ; 7 | Flushing-Main St | Queensboro Plaza
+7 | Queensboro Plaza | Flushing-Main St ; 7 | Flushing-Main St | 74 St-Broadway
+B nast
+N | Queensboro Plaza | Astoria-Ditmars Blvd ; N | Astoria-Ditmars Blvd | Jay St-MetroTech
+N | Jay St-MetroTech | Astoria-Ditmars Blvd ; N | Astoria-Ditmars Blvd | Queensboro Plaza
+N | Queensboro Plaza | Astoria-Ditmars Blvd ; N | Astoria-Ditmars Blvd | Whitehall St-South Ferry

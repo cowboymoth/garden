@@ -1,0 +1,62 @@
+# SOURCE: Percepta stack page, SUBWAY_DATA.best (their model route, day 2026-05-26, total 77515 s = 21:31:55)
+# Every leg below is KNOWN (Percepta's published ride list); times in comments are THEIR model clock.
+T0 02:20
+A | [H11] | [H06]   # 02:33:07 Far Rockaway-Mott Av -> 02:46:07 Broad Channel
+#H | [H04] | [H15]   # 02:54:12 Broad Channel -> 03:03:35 Rockaway Park-Beach 116 St
+H | [H15] | [H04]   # 03:20:25 Rockaway Park-Beach 116 St -> 03:29:22 Broad Channel
+A | [H04] | [A61]   # 03:34:17 Broad Channel -> 03:46:55 Rockaway Blvd
+#   run/walk Rockaway Blvd -> Ozone Park-Lefferts Blvd (03:46:55-03:57:11)
+A | [A65] | [A55]   # 03:59:00 Ozone Park-Lefferts Blvd -> 04:08:35 Euclid Av
+A | [A55] | [A36]   # 04:15:55 Euclid Av -> 04:48:17 Chambers St
+#   run/walk Chambers St -> Park Place (04:48:17-04:49:42)
+3 | [228] | [239]   # 04:50:43 Park Place -> 05:07:40 Franklin Av-Medgar Evers College
+2 | [239] | [247]   # 05:13:06 Franklin Av-Medgar Evers College -> 05:26:06 Flatbush Av-Brooklyn College
+2 | [247] | [239]   # 05:35:00 Flatbush Av-Brooklyn College -> 05:45:01 Franklin Av-Medgar Evers College
+#   run/walk Franklin Av-Medgar Evers College -> Franklin Av (05:45:01-05:54:34)
+FS | [S01] | [S04]   # 05:59:12 Franklin Av -> 06:02:42 Botanic Garden
+#   run/walk Botanic Garden -> Franklin Av-Medgar Evers College (06:02:42-06:03:51)
+3 | [239] | [250]   # MODIFIED route 4->3 (our 4 skips Nostrand/Kingston at this hour); T0 moved to 02:00; 06:09:55 Franklin Av-Medgar Evers College -> 06:16:10 Crown Hts-Utica Av
+3 | [250] | [257]   # 06:21:44 Crown Hts-Utica Av -> 06:33:20 New Lots Av
+#   run/walk New Lots Av -> Canarsie-Rockaway Pkwy (06:33:20-06:52:18)
+L | [L29] | [L01]   # 06:53:00 Canarsie-Rockaway Pkwy -> 07:30:35 8 Av
+L | [L01] | [L02]   # 07:32:00 8 Av -> 07:33:15 6 Av
+#   run/walk 6 Av -> 14 St (07:33:15-07:34:14)
+M | [D20] | [G08]   # MODIFIED: board at W 4 St lower level [D20] (split complex in our 475) instead of 14 St; 07:38:55 14 St -> 08:15:15 Forest Hills-71 Av
+F | [G08] | [F01]   # 08:20:19 Forest Hills-71 Av -> 08:35:27 Jamaica-179 St
+F | [F01] | [F03]   # 08:36:30 Jamaica-179 St -> 08:39:30 Parsons Blvd
+#   run/walk Parsons Blvd -> Jamaica Center-Parsons/Archer (08:39:30-08:45:04)
+J | [G05] | [G06]   # 08:45:25 Jamaica Center-Parsons/Archer -> 08:46:55 Sutphin Blvd-Archer Av-JFK Airport
+E | [G06] | [G07]   # 08:54:37 Sutphin Blvd-Archer Av-JFK Airport -> 08:55:17 Jamaica-Van Wyck
+#   run/walk Jamaica-Van Wyck -> 121 St (08:55:17-09:02:47)
+J | [J12] | [M11]   # 09:09:18 121 St -> 09:38:30 Myrtle Av
+M | [M11] | [M01]   # 09:40:05 Myrtle Av -> 09:53:50 Middle Village-Metropolitan Av
+M | [M01] | [M18]   # 09:59:17 Middle Village-Metropolitan Av -> 10:24:30 Delancey St-Essex St
+J | [M18] | [M23]   # 10:27:07 Delancey St-Essex St -> 10:35:55 Broad St
+#   run/walk Broad St -> South Ferry (10:35:55-10:40:30)
+1 | [142] | [101]   # 10:43:00 South Ferry -> 11:39:56 Van Cortlandt Park-242 St
+1 | [101] | [107]   # 11:43:00 Van Cortlandt Park-242 St -> 11:49:42 215 St
+#   run/walk 215 St -> Inwood-207 St (11:49:42-11:53:29)
+A | [A02] | [A09]   # 11:59:03 Inwood-207 St -> 12:07:17 168 St
+C | [A09] | [A36]
+E | [E01] | [G14]
+7 | [710] | [701]
+7 | [701] | [726]
+GS | [902] | [901]
+7 | [723] | [719]
+G | [G22] | [G36]
+5 | [234] | [640]
+6 | [640] | [601]
+5 | [505] | [501]
+2 | [201] | [222]
+4 | [416] | [401]
+D | [D01] | [D13]
+3 | [301] | [227]
+Q | [Q05] | [D43]
+Q | [D43] | [D42]
+F | [D42] | [D21]
+B | [D21] | [D22]
+D | [D22] | [B23]
+N | [N10] | [R41]
+R | [R41] | [R45]
+R | [R45] | [R11]
+N | [R11] | [R01]

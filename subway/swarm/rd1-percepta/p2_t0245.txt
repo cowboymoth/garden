@@ -1,0 +1,83 @@
+# SOURCE: Percepta stack page, SUBWAY_DATA.best (their model route, day 2026-05-26, total 77515 s = 21:31:55)
+# Every leg below is KNOWN (Percepta's published ride list); times in comments are THEIR model clock.
+T0 02:45
+A | [H11] | [H04]   # 02:33:07 Far Rockaway-Mott Av -> 02:46:07 Broad Channel
+H | [H04] | [H15]   # 02:54:12 Broad Channel -> 03:03:35 Rockaway Park-Beach 116 St
+H | [H15] | [H04]   # 03:20:25 Rockaway Park-Beach 116 St -> 03:29:22 Broad Channel
+A | [H04] | [A61]   # 03:34:17 Broad Channel -> 03:46:55 Rockaway Blvd
+#   run/walk Rockaway Blvd -> Ozone Park-Lefferts Blvd (03:46:55-03:57:11)
+A | [A65] | [A55]   # 03:59:00 Ozone Park-Lefferts Blvd -> 04:08:35 Euclid Av
+A | [A55] | [A36]   # 04:15:55 Euclid Av -> 04:48:17 Chambers St
+#   run/walk Chambers St -> Park Place (04:48:17-04:49:42)
+3 | [228] | [239]   # 04:50:43 Park Place -> 05:07:40 Franklin Av-Medgar Evers College
+2 | [239] | [247]   # 05:13:06 Franklin Av-Medgar Evers College -> 05:26:06 Flatbush Av-Brooklyn College
+2 | [247] | [239]   # 05:35:00 Flatbush Av-Brooklyn College -> 05:45:01 Franklin Av-Medgar Evers College
+#   run/walk Franklin Av-Medgar Evers College -> Franklin Av (05:45:01-05:54:34)
+FS | [S01] | [S04]   # 05:59:12 Franklin Av -> 06:02:42 Botanic Garden
+#   run/walk Botanic Garden -> Franklin Av-Medgar Evers College (06:02:42-06:03:51)
+3 | [239] | [250]   # MODIFIED route 4->3 (our 4 skips Nostrand/Kingston at this hour); T0 moved to 02:00; 06:09:55 Franklin Av-Medgar Evers College -> 06:16:10 Crown Hts-Utica Av
+3 | [250] | [257]   # 06:21:44 Crown Hts-Utica Av -> 06:33:20 New Lots Av
+#   run/walk New Lots Av -> Canarsie-Rockaway Pkwy (06:33:20-06:52:18)
+L | [L29] | [L01]   # 06:53:00 Canarsie-Rockaway Pkwy -> 07:30:35 8 Av
+L | [L01] | [L02]   # 07:32:00 8 Av -> 07:33:15 6 Av
+#   run/walk 6 Av -> 14 St (07:33:15-07:34:14)
+M | [D20] | [G08]   # MODIFIED: board at W 4 St lower level [D20] (split complex in our 475) instead of 14 St; 07:38:55 14 St -> 08:15:15 Forest Hills-71 Av
+F | [G08] | [F01]   # 08:20:19 Forest Hills-71 Av -> 08:35:27 Jamaica-179 St
+F | [F01] | [F03]   # 08:36:30 Jamaica-179 St -> 08:39:30 Parsons Blvd
+#   run/walk Parsons Blvd -> Jamaica Center-Parsons/Archer (08:39:30-08:45:04)
+J | [G05] | [G06]   # 08:45:25 Jamaica Center-Parsons/Archer -> 08:46:55 Sutphin Blvd-Archer Av-JFK Airport
+E | [G06] | [G07]   # 08:54:37 Sutphin Blvd-Archer Av-JFK Airport -> 08:55:17 Jamaica-Van Wyck
+#   run/walk Jamaica-Van Wyck -> 121 St (08:55:17-09:02:47)
+J | [J12] | [M11]   # 09:09:18 121 St -> 09:38:30 Myrtle Av
+M | [M11] | [M01]   # 09:40:05 Myrtle Av -> 09:53:50 Middle Village-Metropolitan Av
+M | [M01] | [M18]   # 09:59:17 Middle Village-Metropolitan Av -> 10:24:30 Delancey St-Essex St
+J | [M18] | [M23]   # 10:27:07 Delancey St-Essex St -> 10:35:55 Broad St
+#   run/walk Broad St -> South Ferry (10:35:55-10:40:30)
+1 | [142] | [103]
+# dup removed # 10:43:00 South Ferry -> 11:39:56 Van Cortlandt Park-242 St
+1 | [101] | [107]   # 11:43:00 Van Cortlandt Park-242 St -> 11:49:42 215 St
+#   run/walk 215 St -> Inwood-207 St (11:49:42-11:53:29)
+A | [A02] | [A09]   # 11:59:03 Inwood-207 St -> 12:07:17 168 St
+C | [A09] | [A27]   # 12:12:12 168 St -> 12:36:19 42 St-Port Authority Bus Terminal
+#   run/walk 42 St-Port Authority Bus Terminal -> Times Sq-42 St (12:36:19-12:38:03)
+GS | [902] | [901]   # 12:40:30 Times Sq-42 St -> 12:40:54 Grand Central-42 St
+#   run/walk Grand Central-42 St -> 5 Av (12:40:54-12:44:01)
+7 | [724] | [726]   # 12:45:48 5 Av -> 12:50:59 34 St-Hudson Yards
+7 | [726] | [719]   # 12:51:07 34 St-Hudson Yards -> 13:02:25 Court Sq
+#   run/walk Court Sq -> Court Sq (13:02:25-13:03:29)
+G | [G22] | [G36]   # 13:04:07 Court Sq -> 13:22:42 Fulton St
+#   run/walk Fulton St -> Nevins St (13:22:42-13:26:30)
+5 | [234] | [640]   # 13:29:21 Nevins St -> 13:40:32 Brooklyn Bridge-City Hall
+#   run/walk Brooklyn Bridge-City Hall -> Canal St (13:40:32-13:45:51)
+Q | [Q01] | [D43]   # 13:46:17 Canal St -> 14:30:31 Coney Island-Stillwell Av
+Q | [D43] | [D42]   # 14:32:30 Coney Island-Stillwell Av -> 14:34:07 W 8 St-NY Aquarium
+F | [D42] | [D21]   # 14:43:42 W 8 St-NY Aquarium -> 15:28:55 Broadway-Lafayette St
+B | [D21] | [D22]   # 15:33:02 Broadway-Lafayette St -> 15:35:42 Grand St
+D | [D22] | [B23]   # 15:38:30 Grand St -> 16:10:30 Bay 50 St
+#   run/walk Bay 50 St -> 86 St (16:10:30-16:16:26)
+N | [N10] | [R41]   # 16:16:30 86 St -> 16:32:07 59 St
+R | [R41] | [R45]   # 16:40:56 59 St -> 16:49:32 Bay Ridge-95 St
+R | [R45] | [R11]   # 16:49:55 Bay Ridge-95 St -> 17:51:17 Lexington Av/59 St
+#   run/walk Lexington Av/59 St -> Lexington Av/63 St (17:51:17-17:54:44)
+Q | [B08] | [Q05]   # 17:55:35 Lexington Av/63 St -> 18:00:43 96 St
+#   run/walk 96 St -> 110 St-Malcolm X Plaza (18:00:43-18:14:23)
+2 | [227] | [224]   # 18:15:40 110 St-Malcolm X Plaza -> 18:20:36 135 St
+3 | [224] | [301]   # 18:22:53 135 St -> 18:26:24 Harlem-148 St
+#   run/walk Harlem-148 St -> 155 St (18:26:24-18:32:31)
+B | [D13] | [D03]   # MODIFIED: board at 145 St [D13] (split complex) instead of 155 St; 18:33:42 155 St -> 18:51:27 Bedford Park Blvd
+D | [D03] | [D01]   # 19:01:17 Bedford Park Blvd -> 19:03:33 Norwood-205 St
+#   run/walk Norwood-205 St -> Woodlawn (19:03:33-19:14:01)
+4 | [401] | [416]   # 19:15:00 Woodlawn -> 19:37:48 138 St-Grand Concourse
+4 | [416] | [415]   # 19:39:07 138 St-Grand Concourse -> 19:40:45 149 St-Grand Concourse
+#   run/walk 149 St-Grand Concourse -> 149 St-Grand Concourse (19:40:45-19:41:44)
+2 | [222] | [201]   # 19:46:34 149 St-Grand Concourse -> 20:23:57 Wakefield-241 St
+#   run/walk Wakefield-241 St -> Eastchester-Dyre Av (20:23:57-20:41:15)
+5 | [501] | [505]   # 20:45:00 Eastchester-Dyre Av -> 20:52:56 Morris Park
+#   run/walk Morris Park -> Pelham Bay Park (20:52:56-21:10:52)
+6 | [601] | [639]   # 21:15:30 Pelham Bay Park -> 22:16:26 Brooklyn Bridge-City Hall
+#   run/walk Brooklyn Bridge-City Hall -> World Trade Center (22:16:26-22:20:39)
+E | [E01] | [G14]   # 22:27:12 World Trade Center -> 23:03:30 Jackson Hts-Roosevelt Av
+#   run/walk Jackson Hts-Roosevelt Av -> 74 St-Broadway (23:03:30-23:04:34)
+7 | [710] | [701]   # 23:11:36 74 St-Broadway -> 23:21:38 Flushing-Main St
+7 | [701] | [718]   # 23:29:00 Flushing-Main St -> 23:51:26 Queensboro Plaza
+N | [R09] | [R01]   # 23:55:32 Queensboro Plaza -> 00:05:02 Astoria-Ditmars Blvd

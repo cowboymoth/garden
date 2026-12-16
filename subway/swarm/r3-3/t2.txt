@@ -1,0 +1,5 @@
+T0 20:30
+W | Astoria-Ditmars Blvd | 86 St
+F | Coney Island-Stillwell Av | Briarwood
+E | Briarwood | Jamaica Center-York College
+J | Jamaica Center-York College | Broad St

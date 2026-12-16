@@ -1,0 +1,12 @@
+T0 17:28
+G | Court Sq | Fulton St
+N | Atlantic Av-Barclays Ctr | Coney Island-Stillwell Av
+Q | Coney Island-Stillwell Av | Prospect Park
+FS | Prospect Park | Franklin Av
+FS | Franklin Av | Botanic Garden
+5 | Franklin Av-Medgar Evers College | Flatbush Av-Brooklyn College
+Q | Newkirk Plaza | 96 St
+6 | 96 St | 116 St
+6 | 116 St | Brooklyn Bridge-City Hall
+4 | Brooklyn Bridge-City Hall | Borough Hall
+1 | South Ferry | Van Cortlandt Park-242 St

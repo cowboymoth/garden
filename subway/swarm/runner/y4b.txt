@@ -1,0 +1,19 @@
+T0 04:50
+N | Coney Island-Stillwell Av | Astoria-Ditmars Blvd
+7 | [718] | Flushing-Main St
+7X | Flushing-Main St | 34 St-Hudson Yards
+E | World Trade Center | Jamaica Center-York College
+F | Jamaica-179 St | Forest Hills-71 Av
+M | Forest Hills-71 Av | Middle Village-Metropolitan Av
+M | Middle Village-Metropolitan Av | Myrtle-Wyckoff Avs
+L | Myrtle-Wyckoff Avs | Canarsie-Rockaway Pkwy
+3 | New Lots Av | Wall St
+6 | Brooklyn Bridge-City Hall | Parkchester
+6X | Parkchester | Pelham Bay Park
+5 | Morris Park | Eastchester-Dyre Av
+2 | Wakefield-241 St | [222]
+4 | [415] | Woodlawn
+D | Norwood-205 St | [D13]
+3 | Harlem-148 St | 96 St
+1 | 96 St | Van Cortlandt Park-242 St
+A | Inwood-207 St | Far Rockaway-Mott Av

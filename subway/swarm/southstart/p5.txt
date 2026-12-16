@@ -1,0 +1,24 @@
+T0 01:10
+F | Jamaica-179 St | Coney Island-Stillwell Av
+D | Coney Island-Stillwell Av | Norwood-205 St
+4 | Woodlawn | [415]
+2 | [222] | Wakefield-241 St
+5 | Eastchester-Dyre Av | Morris Park
+6X | Pelham Bay Park | Parkchester
+6 | Parkchester | Brooklyn Bridge-City Hall
+5 | Brooklyn Bridge-City Hall | Flatbush Av-Brooklyn College
+Q | Newkirk Plaza | Prospect Park
+FS | Prospect Park | Franklin Av
+C | Franklin Av | Hoyt-Schermerhorn Sts
+G | Hoyt-Schermerhorn Sts | Court Sq
+7 | Court Sq | Flushing-Main St
+7 | Flushing-Main St | 34 St-Hudson Yards
+7 | 34 St-Hudson Yards | Times Sq-42 St
+GS | Times Sq-42 St | Grand Central-42 St
+6 | Grand Central-42 St | 96 St
+Q | 96 St | Coney Island-Stillwell Av
+N | Coney Island-Stillwell Av | 59 St
+R | 59 St | Bay Ridge-95 St
+R | Bay Ridge-95 St | Lexington Av/59 St
+N | Lexington Av/59 St | Astoria-Ditmars Blvd
+N | Astoria-Ditmars Blvd | Queensboro Plaza

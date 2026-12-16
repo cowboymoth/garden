@@ -1,0 +1,10 @@
+T0 03:50
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | Inwood-207 St
+1 | 207 St | Van Cortlandt Park-242 St
+4 | Woodlawn | 125 St
+6 | 125 St | Pelham Bay Park
+6X | Pelham Bay Park | Brooklyn Bridge-City Hall
+5 | Brooklyn Bridge-City Hall | Eastchester-Dyre Av
+2 | Wakefield-241 St | Flatbush Av-Brooklyn College

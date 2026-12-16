@@ -1,0 +1,36 @@
+T0 01:10
+# night: F local Jamaica -> Coney (63 St, 6 Av local, Culver), D local Coney -> Norwood
+F | Jamaica-179 St | Coney Island-Stillwell Av
+D | Coney Island-Stillwell Av | Norwood-205 St
+# dawn Bronx
+4 | Woodlawn | [415]
+2 | [222] | Wakefield-241 St
+5 | Eastchester-Dyre Av | Morris Park
+6X | Pelham Bay Park | Parkchester
+6 | Parkchester | Brooklyn Bridge-City Hall
+# Brooklyn IRT east + L
+4 | Brooklyn Bridge-City Hall | Crown Hts-Utica Av
+3 | Crown Hts-Utica Av | New Lots Av
+L | Livonia Av | Canarsie-Rockaway Pkwy
+L | Canarsie-Rockaway Pkwy | Lorimer St
+G | Metropolitan Av | Court Sq
+7 | Court Sq | Flushing-Main St
+7X | Flushing-Main St | Queensboro Plaza
+N | Queensboro Plaza | Astoria-Ditmars Blvd
+N | Astoria-Ditmars Blvd | Queensboro Plaza
+E | Queens Plaza | Jamaica Center-York College
+J | Jamaica Center-York College | Myrtle Av
+M | Myrtle Av | Middle Village-Metropolitan Av
+M | Middle Village-Metropolitan Av | Myrtle Av
+J | Myrtle Av | Broad St
+R | Whitehall St-South Ferry | Bay Ridge-95 St
+N | 8 Av | Coney Island-Stillwell Av
+Q | Coney Island-Stillwell Av | Newkirk Plaza
+5 | Flatbush Av-Brooklyn College | Franklin Av-Medgar Evers College
+2 | Franklin Av-Medgar Evers College | Times Sq-42 St
+GS | Times Sq-42 St | Grand Central-42 St
+7 | Grand Central-42 St | 34 St-Hudson Yards
+1 | Times Sq-42 St | Van Cortlandt Park-242 St
+1 | Van Cortlandt Park-242 St | 215 St
+A | Inwood-207 St | Ozone Park-Lefferts Blvd
+A | Rockaway Blvd | Far Rockaway-Mott Av

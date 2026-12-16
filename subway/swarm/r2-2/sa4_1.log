@@ -1,0 +1,14 @@
+start +1 09:09:00 18
+it 1 best dit +1 04:46:00 end +1 07:36:30 miss 13
+it 23 best dit +1 05:26:00 end +1 08:01:00 miss 8
+it 72 best dit +1 04:46:00 end +1 07:36:30 miss 5
+it 73 best dit +1 04:26:00 end +1 07:14:30 miss 5
+it 697 best dit +1 02:26:00 end +1 05:29:30 miss 10
+it 4866 best dit +1 01:39:30 end +1 04:29:30 miss 11
+it 5290 best dit +1 02:19:30 end +1 05:29:30 miss 8
+it 7854 best dit +1 00:25:00 end +1 04:09:30 miss 11
+it 8405 best dit 23:40:00 end +1 03:29:30 miss 13
+it 8544 best dit 23:04:00 end +1 03:49:30 miss 12
+it 9143 best dit +1 01:04:30 end +1 04:09:30 miss 9
+it 10214 best dit +1 00:57:30 end +1 03:49:30 miss 9
+BEST +1 03:49:30 elapsed 23:49:00 miss ['Harlem-148 St', '145 St', 'Woodlawn', '104 St', '111 St', 'Ozone Park-Lefferts Blvd', 'Franklin Av', 'Park Pl', 'Botanic Garden']

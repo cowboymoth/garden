@@ -1,0 +1,78 @@
+T0 03:40
+A | [H11] | [H07]
+A | [H15] | [H13]
+A | Ozone Park-Lefferts Blvd | [A24]
+D | [D13] | Norwood-205 St
+4 | [401] | [621]
+6 | [608] | [601]
+5 | Morris Park | Eastchester-Dyre Av
+2 | [201] | [222]
+4 | [415] | 138 St-Grand Concourse
+3 | [301] | [257]
+L | [L29] | [L19]
+E | [A34] | World Trade Center
+M | Myrtle Av | Middle Village-Metropolitan Av
+A | Far Rockaway-Mott Av | [A24]
+J | Myrtle Av | 121 St
+L | [L01] | [L17]
+E | Jamaica Center-York College | Jamaica-Van Wyck
+F | Sutphin Blvd | Jamaica-179 St
+F | Jamaica-179 St | Forest Hills-71 Av
+R | Forest Hills-71 Av | Jackson Hts-Roosevelt Av
+7 | [718] | Times Sq-42 St
+7 | [724] | [726]
+GS | Grand Central-42 St | Times Sq-42 St
+G | [G22] | [G34]
+2 | [250] | [236]
+R | [R36] | Bay Ridge-95 St
+N | 59 St | Coney Island-Stillwell Av
+R | Bay Ridge-95 St | [R36]
+FS | [S01] | [S04]
+2 | [243] | Flatbush Av-Brooklyn College
+Q | 14 St-Union Sq | 96 St
+J | Myrtle Av | [J15]
+A | Aqueduct Racetrack | [A55]
+3 | [228] | [231]
+J | [J13] | [M21]
+2 | [232] | [224]
+N | Coney Island-Stillwell Av | 59 St
+2 | [204] | [224]
+L | Canarsie-Rockaway Pkwy | [L22]
+6 | 116 St | Brooklyn Bridge-City Hall
+B | Bedford Park Blvd | [D13]
+J | [G05] | [M22]
+R | [G12] | [G14]
+1 | [142] | [139]
+M | Middle Village-Metropolitan Av | Myrtle Av
+A | [A65] | [A57]
+1 | Chambers St | Van Cortlandt Park-242 St
+L | 8 Av | Broadway Junction
+6 | [608] | 116 St
+7 | [724] | [726]
+Q | 96 St | Canal St
+E | [A34] | [A33]
+A | [H02] | [A51]
+4 | [621] | [401]
+A | Inwood-207 St | [A24]
+R | Forest Hills-71 Av | Jackson Hts-Roosevelt Av
+N | [N09] | [D43]
+J | Jamaica Center-York College | Broadway Junction
+N | [N04] | [N03]
+Z | [M23] | [M11]
+6 | 3 Av-138 St | [621]
+D | [B12] | [D43]
+3 | [226] | [302]
+N | [R41] | [D43]
+R | [G10] | [G11]
+A | [A63] | [A65]
+1 | [108] | South Ferry
+4 | Atlantic Av-Barclays Ctr | Nevins St
+E | World Trade Center | 34 St-Penn Station
+N | Atlantic Av-Barclays Ctr | Coney Island-Stillwell Av
+F | [D43] | [B06]
+F | Coney Island-Stillwell Av | Jackson Hts-Roosevelt Av
+7 | 74 St-Broadway | Flushing-Main St
+7 | Flushing-Main St | Queensboro Plaza
+N | Queensboro Plaza | Astoria-Ditmars Blvd
+N | Astoria-Ditmars Blvd | Jay St-MetroTech
+4 | Borough Hall | Nevins St

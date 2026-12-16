@@ -1,0 +1,27 @@
+T0 01:30
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | Rockaway Blvd
+A | Rockaway Blvd | Ozone Park-Lefferts Blvd
+A | Rockaway Blvd | Inwood-207 St
+1 | 215 St | Van Cortlandt Park-242 St
+4 | Woodlawn | [415]
+2 | [222] | Wakefield-241 St
+5 | Eastchester-Dyre Av | Morris Park
+6X | Pelham Bay Park | Parkchester
+6 | Parkchester | Brooklyn Bridge-City Hall
+2 | Park Place | Flatbush Av-Brooklyn College
+5 | Flatbush Av-Brooklyn College | Franklin Av-Medgar Evers College
+3 | Franklin Av-Medgar Evers College | New Lots Av
+L | Livonia Av | Canarsie-Rockaway Pkwy
+L | Canarsie-Rockaway Pkwy | 8 Av
+J | Broad St | Jamaica Center-York College
+E | Jamaica Center-York College | Kew Gardens-Union Tpke
+F | Kew Gardens-Union Tpke | Jamaica-179 St
+F | Jamaica-179 St | Forest Hills-71 Av
+R | Forest Hills-71 Av | Bay Ridge-95 St
+N | 8 Av | Coney Island-Stillwell Av
+D | Coney Island-Stillwell Av | 145 St
+B | 145 St | Bedford Park Blvd
+D | Bedford Park Blvd | Norwood-205 St
+1 | Van Cortlandt Park-242 St | South Ferry

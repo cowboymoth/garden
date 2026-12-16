@@ -1,0 +1,35 @@
+T0 03:50
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | Inwood-207 St
+#BODY
+1 | 207 St | Van Cortlandt Park-242 St
+4 | Woodlawn | 125 St
+6 | 125 St | Pelham Bay Park
+6X | Pelham Bay Park | Brooklyn Bridge-City Hall
+5 | Brooklyn Bridge-City Hall | Eastchester-Dyre Av
+2 | Wakefield-241 St | Flatbush Av-Brooklyn College
+2 | Flatbush Av-Brooklyn College | Franklin Av-Medgar Evers College
+3 | Franklin Av-Medgar Evers College | New Lots Av
+L | Livonia Av | Canarsie-Rockaway Pkwy
+L | Canarsie-Rockaway Pkwy | 8 Av
+7 | 34 St-Hudson Yards | Times Sq-42 St
+GS | Times Sq-42 St | Grand Central-42 St
+7 | Grand Central-42 St | Court Sq
+G | Court Sq | Church Av
+F | Church Av | Coney Island-Stillwell Av
+D | Coney Island-Stillwell Av | Norwood-205 St
+1 | Van Cortlandt Park-242 St | South Ferry
+Q | 57 St-7 Av | Coney Island-Stillwell Av
+N | Coney Island-Stillwell Av | 59 St
+J | Broad St | Jamaica Center-York College
+E | Jamaica Center-York College | Kew Gardens-Union Tpke
+F | Kew Gardens-Union Tpke | Jamaica-179 St
+F | Jamaica-179 St | Forest Hills-71 Av
+R | Forest Hills-71 Av | Jackson Hts-Roosevelt Av
+7 | 74 St-Broadway | Flushing-Main St
+7 | Flushing-Main St | Queensboro Plaza
+N | Queensboro Plaza | Astoria-Ditmars Blvd
+#END
+N | Astoria-Ditmars Blvd | 59 St
+R | 59 St | Bay Ridge-95 St

@@ -1,0 +1,94 @@
+loaded 475 stations, 16724 trips (2 days), 437668 connections in 1.466s
+02:23:04-02:32:09 ride A   Far Rockaway-Mott Av           -> Beach 67 St                    +6    6
+02:32:09-03:01:50 walk     Beach 67 St                    -> Rockaway Park-Beach 116 St     +0    6
+03:20:25-03:27:32 ride H   Rockaway Park-Beach 116 St     -> Broad Channel                  +5   11
+03:35:42-03:49:29 ride A   Broad Channel                  -> Rockaway Blvd                  +4   15
+03:49:29-04:04:39 walk     Rockaway Blvd                  -> Ozone Park-Lefferts Blvd       +0   15
+05:04:30-05:16:33 ride A   Ozone Park-Lefferts Blvd       -> Euclid Av                      +7   22
+05:22:48-05:53:33 ride A   Euclid Av                      -> Chambers St                    +17  39
+05:53:33-05:56:33 walk     Chambers St                    -> Park Place                     +0   39
+05:59:56-06:20:05 ride 3   Park Place                     -> Franklin Av-Medgar Evers Colle +12  51
+06:29:46-06:41:21 ride 2   Franklin Av-Medgar Evers Colle -> Flatbush Av-Brooklyn College   +7   58
+06:44:30-06:55:08 ride 5   Flatbush Av-Brooklyn College   -> President St-Medgar Evers Coll +0   58
+06:55:08-07:08:59 walk     President St-Medgar Evers Coll -> Franklin Av                    +0   58
+07:11:30-07:15:00 ride FS  Franklin Av                    -> Botanic Garden                 +3   61
+07:15:00-07:18:00 walk     Botanic Garden                 -> Franklin Av-Medgar Evers Colle +0   61
+07:29:39-07:35:32 ride 3   Franklin Av-Medgar Evers Colle -> Crown Hts-Utica Av             +3   64
+07:36:02-07:46:50 ride 3   Crown Hts-Utica Av             -> New Lots Av                    +7   71
+07:46:50-08:01:04 walk     New Lots Av                    -> New Lots Av                    +0   71
+08:01:07-08:04:04 ride L   New Lots Av                    -> Canarsie-Rockaway Pkwy         +3   74
+08:12:00-08:52:19 ride L   Canarsie-Rockaway Pkwy         -> 8 Av                           +20  94
+08:52:19-08:53:49 walk     8 Av                           -> 14 St                          +0   94
+08:54:55-08:56:58 ride A   14 St                          -> W 4 St-Wash Sq                 +2   96
+08:56:58-08:59:58 walk     W 4 St-Wash Sq                 -> W 4 St-Wash Sq                 +0   96
+09:09:48-09:47:08 ride M   W 4 St-Wash Sq                 -> Forest Hills-71 Av             +22 118
+09:51:48-10:06:23 ride F   Forest Hills-71 Av             -> Jamaica-179 St                 +7  125
+10:06:23-10:23:22 walk     Jamaica-179 St                 -> Jamaica Center-York College    +0  125
+10:25:47-10:27:37 ride J   Jamaica Center-York College    -> Sutphin Blvd-Archer Av-JFK Air +2  127
+10:39:06-10:40:56 ride E   Sutphin Blvd-Archer Av-JFK Air -> Jamaica-Van Wyck               +1  128
+10:40:56-10:50:53 walk     Jamaica-Van Wyck               -> 121 St                         +0  128
+10:54:16-11:25:58 ride J   121 St                         -> Myrtle Av                      +18 146
+11:36:33-11:46:40 ride M   Myrtle Av                      -> Middle Village-Metropolitan Av +7  153
+11:51:26-12:18:47 ride M   Middle Village-Metropolitan Av -> Delancey St-Essex St           +5  158
+12:21:00-12:27:06 ride J   Delancey St-Essex St           -> Broad St                       +5  163
+12:27:06-12:33:24 walk     Broad St                       -> South Ferry                    +0  163
+12:41:00-13:34:05 ride 1   South Ferry                    -> 238 St                         +37 200
+13:34:05-13:40:27 walk     238 St                         -> Van Cortlandt Park-242 St      +0  200
+13:42:30-13:48:28 ride 1   Van Cortlandt Park-242 St      -> 215 St                         +1  201
+13:48:28-13:53:48 walk     215 St                         -> Inwood-207 St                  +0  201
+14:00:08-14:08:50 ride A   Inwood-207 St                  -> 168 St                         +6  207
+14:13:45-14:38:34 ride C   168 St                         -> 42 St-Port Authority Bus Termi +15 222
+14:38:34-14:43:34 walk     42 St-Port Authority Bus Termi -> Times Sq-42 St                 +0  222
+14:45:30-14:46:20 ride GS  Times Sq-42 St                 -> Grand Central-42 St            +2  224
+14:46:20-14:50:25 walk     Grand Central-42 St            -> 5 Av                           +0  224
+14:51:29-14:55:19 ride 7   5 Av                           -> 34 St-Hudson Yards             +3  227
+15:09:00-15:20:53 ride 7   34 St-Hudson Yards             -> Court Sq                       +3  230
+15:20:53-15:23:53 walk     Court Sq                       -> Court Sq                       +0  230
+15:29:00-15:48:58 ride G   Court Sq                       -> Fulton St                      +12 242
+15:48:58-15:54:34 walk     Fulton St                      -> Nevins St                      +0  242
+15:56:04-16:07:29 ride 4   Nevins St                      -> Brooklyn Bridge-City Hall      +5  247
+16:10:00-16:11:07 ride 6   Brooklyn Bridge-City Hall      -> Canal St                       +1  248
+16:11:07-16:14:07 walk     Canal St                       -> Canal St                       +0  248
+16:17:42-17:10:41 ride Q   Canal St                       -> Coney Island-Stillwell Av      +21 269
+17:10:41-17:16:27 walk     Coney Island-Stillwell Av      -> W 8 St-NY Aquarium             +0  269
+17:22:41-18:08:20 ride F   W 8 St-NY Aquarium             -> Broadway-Lafayette St          +23 292
+18:11:25-18:13:36 ride B   Broadway-Lafayette St          -> Grand St                       +1  293
+18:17:21-18:58:07 ride D   Grand St                       -> Bay 50 St                      +14 307
+18:58:07-19:05:13 walk     Bay 50 St                      -> 86 St                          +0  307
+19:05:45-19:24:25 ride N   86 St                          -> 59 St                          +10 317
+19:28:48-19:34:49 ride R   59 St                          -> Bay Ridge-95 St                +4  321
+19:39:20-20:42:39 ride R   Bay Ridge-95 St                -> Lexington Av/59 St             +24 345
+20:42:39-20:47:39 walk     Lexington Av/59 St             -> Lexington Av/63 St             +0  345
+20:48:44-20:54:45 ride Q   Lexington Av/63 St             -> 96 St                          +3  348
+20:54:45-21:10:17 walk     96 St                          -> 110 St-Malcolm X Plaza         +0  348
+21:13:13-21:17:53 ride 3   110 St-Malcolm X Plaza         -> 135 St                         +4  352
+21:25:36-21:29:58 ride 3   135 St                         -> Harlem-148 St                  +2  354
+21:29:58-21:37:15 walk     Harlem-148 St                  -> 145 St                         +0  354
+21:38:51-21:56:46 ride D   145 St                         -> Bedford Park Blvd              +11 365
+21:56:46-21:57:46 ride D   Bedford Park Blvd              -> Norwood-205 St                 +1  366
+21:57:46-22:09:47 walk     Norwood-205 St                 -> Woodlawn                       +0  366
+22:17:00-22:36:19 ride 4   Woodlawn                       -> 138 St-Grand Concourse         +14 380
+22:36:19-22:43:24 walk     138 St-Grand Concourse         -> 149 St-Hostos                  +0  380
+22:46:30-23:22:55 ride 2   149 St-Hostos                  -> Wakefield-241 St               +20 400
+23:22:55-23:43:42 walk     Wakefield-241 St               -> Eastchester-Dyre Av            +0  400
++1 00:02:00-+1 00:10:41 ride 5   Eastchester-Dyre Av            -> Morris Park                    +5  405
++1 00:10:41-+1 00:34:35 walk     Morris Park                    -> Pelham Bay Park                +0  405
++1 00:59:30-+1 02:04:34 ride 6   Pelham Bay Park                -> Brooklyn Bridge-City Hall      +36 441
++1 02:04:34-+1 02:10:24 walk     Brooklyn Bridge-City Hall      -> World Trade Center             +0  441
++1 02:12:08-+1 02:53:50 ride E   World Trade Center             -> Jackson Hts-Roosevelt Av       +10 451
++1 02:53:50-+1 02:56:50 walk     Jackson Hts-Roosevelt Av       -> 74 St-Broadway                 +0  451
++1 03:01:27-+1 03:10:48 ride 7   74 St-Broadway                 -> Flushing-Main St               +7  458
++1 03:20:00-+1 03:42:55 ride 7   Flushing-Main St               -> Queensboro Plaza               +8  466
++1 03:42:55-+1 03:42:55 walk     Queensboro Plaza               -> Queensboro Plaza               +0  466
++1 03:57:50-+1 04:05:51 ride N   Queensboro Plaza               -> Astoria-Ditmars Blvd           +7  473
++1 04:11:30-+1 04:21:12 ride N   Astoria-Ditmars Blvd           -> Queensboro Plaza               +0  473
++1 04:21:12-+1 04:27:33 walk     Queensboro Plaza               -> Court Sq                       +0  473
++1 04:34:00-+1 04:39:37 ride G   Court Sq                       -> Nassau Av                      +0  473
++1 04:39:37-+1 04:49:10 walk     Nassau Av                      -> Bedford Av                     +0  473
++1 04:50:46-+1 04:56:25 ride L   Bedford Av                     -> Jefferson St                   +1  474
++1 04:56:55-+1 04:58:31 ride L   Jefferson St                   -> DeKalb Av                      +0  474
++1 05:00:40-+1 05:07:40 ride L   DeKalb Av                      -> Graham Av                      +0  474
++1 05:07:40-+1 05:38:38 walk     Graham Av                      -> Court Sq                       +0  474
++1 05:40:10-+1 05:43:27 ride 7   Court Sq                       -> Vernon Blvd-Jackson Av         +1  475
+covered 475/475, first train 02:23:04, now +1 05:43:27, elapsed 27:20:23
+MISSING:

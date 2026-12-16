@@ -1,0 +1,33 @@
+loaded 475 stations, 16953 trips (2 days), 461618 connections in 423ms
+hand seed: 29:15:30 (first train 01:42:00), 40 legs kept
+greedy: 8 complete routes, best 29:15:30, median 29:15:30 (1s)
+  [   0s] worker 0 new best 28:33:30 (40 legs)
+  [   0s] worker 0 new best 28:27:30 (38 legs)
+  [   0s] worker 0 new best 28:16:00 (34 legs)
+  [   0s] worker 0 new best 28:04:00 (33 legs)
+  [   4s] worker 0 new best 28:03:30 (33 legs)
+  [   9s] worker 1 new best 27:58:30 (29 legs)
+  [   9s] worker 0 new best 27:50:00 (33 legs)
+  [  10s] worker 0 new best 27:26:30 (30 legs)
+  [  13s] worker 0 new best 27:25:30 (30 legs)
+  [  13s] worker 0 new best 27:17:00 (30 legs)
+  [  13s] worker 0 new best 27:13:00 (30 legs)
+  [  16s] worker 0 new best 27:08:00 (28 legs)
+  [  19s] worker 1 new best 27:06:30 (30 legs)
+  [  19s] worker 1 new best 26:53:00 (30 legs)
+  [  19s] worker 1 new best 26:49:30 (30 legs)
+  [  23s] worker 0 new best 26:44:30 (29 legs)
+  [  23s] worker 0 new best 26:24:30 (29 legs)
+  [  23s] worker 0 new best 26:23:00 (29 legs)
+  [  35s] worker 0 new best 26:22:00 (29 legs)
+  [  41s] worker 0 new best 26:07:00 (29 legs)
+  [  56s] worker 1 new best 25:51:30 (30 legs)
+annealing evals: 67619
+station-order seed decodes to 27:43:30
+  [   9s] perm worker 1 new best 27:35:30
+  [  22s] perm worker 1 new best 27:23:00
+  [ 146s] perm worker 0 new best 27:19:00
+perm annealing evals: ~148000
+
+BEST ROUTE: 27:19:00  (first train 03:02:00, last new station +1 06:21:00), 475/475 stations, ~35.5 km on foot
+wrote swarm/ahn/polished1.json

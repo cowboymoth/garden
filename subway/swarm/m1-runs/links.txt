@@ -1,0 +1,400 @@
+Ozone Park-Lefferts Blvd  [A65] 111 St                    [J13]  1555m run  14.5 train   97.0 gain  82.5
+111 St                    [A64] 111 St                    [J13]  1497m run  14.0 train   95.5 gain  81.5
+Ozone Park-Lefferts Blvd  [A65] 121 St                    [J12]  1631m run  15.1 train   95.5 gain  80.4
+111 St                    [A64] 104 St                    [J14]  1583m run  14.7 train   95.0 gain  80.3
+Ozone Park-Lefferts Blvd  [A65] 104 St                    [J14]  1869m run  17.0 train   96.5 gain  79.5
+104 St                    [A63] 104 St                    [J14]  1599m run  14.8 train   93.5 gain  78.7
+Court Sq                  [G22] Queensboro Plaza          [R09]   542m run   6.4 train   84.5 gain  78.1
+104 St                    [A63] 111 St                    [J13]  1750m run  16.0 train   94.0 gain  78.0
+111 St                    [A64] 121 St                    [J12]  1826m run  16.7 train   94.0 gain  77.3
+Rockaway Blvd             [A61] 104 St                    [J14]  1641m run  15.2 train   92.0 gain  76.8
+111 St                    [A64] Woodhaven Blvd            [J15]  1951m run  17.7 train   93.5 gain  75.8
+104 St                    [A63] Woodhaven Blvd            [J15]  1790m run  16.4 train   92.0 gain  75.6
+Court Sq                  [G22] 39 Av-Dutch Kills         [R08]  1169m run  11.4 train   87.0 gain  75.6
+Rockaway Blvd             [A61] Woodhaven Blvd            [J15]  1631m run  15.1 train   90.5 gain  75.4
+Rockaway Blvd             [A61] 111 St                    [J13]  1992m run  18.0 train   92.5 gain  74.5
+88 St                     [A60] Woodhaven Blvd            [J15]  1561m run  14.5 train   89.0 gain  74.5
+Ozone Park-Lefferts Blvd  [A65] Woodhaven Blvd            [J15]  2345m run  20.8 train   95.0 gain  74.2
+88 St                     [A60] 104 St                    [J14]  1808m run  16.5 train   90.5 gain  74.0
+Court Sq                  [G22] 36 Av                     [R06]  1656m run  15.3 train   88.5 gain  73.2
+21 St                     [G24] Queensboro Plaza          [R09]  1081m run  10.7 train   83.5 gain  72.8
+104 St                    [A63] 121 St                    [J12]  2233m run  19.9 train   92.5 gain  72.6
+88 St                     [A60] 85 St-Forest Pkwy         [J16]  1574m run  14.6 train   87.0 gain  72.4
+Shepherd Av               [A54] Norwood Av                [J21]   812m run   8.5 train   80.5 gain  72.0
+80 St                     [A59] 85 St-Forest Pkwy         [J16]  1455m run  13.7 train   85.5 gain  71.8
+Shepherd Av               [A54] Cleveland St              [J22]   725m run   7.8 train   79.5 gain  71.7
+80 St                     [A59] Woodhaven Blvd            [J15]  1730m run  15.9 train   87.5 gain  71.6
+Rockaway Blvd             [A61] 85 St-Forest Pkwy         [J16]  1907m run  17.3 train   88.5 gain  71.2
+Shepherd Av               [A54] Crescent St               [J20]  1167m run  11.4 train   82.5 gain  71.1
+Van Cortlandt Park-242 St [101] Woodlawn                  [401]  1705m run  15.7 train   86.5 gain  70.8
+88 St                     [A60] 111 St                    [J13]  2334m run  20.7 train   91.0 gain  70.3
+104 St                    [A63] 85 St-Forest Pkwy         [J16]  2228m run  19.9 train   90.0 gain  70.1
+21 St                     [G24] 39 Av-Dutch Kills         [R08]  1733m run  15.9 train   86.0 gain  70.1
+80 St                     [A59] 75 St-Elderts Ln          [J17]  1496m run  14.0 train   84.0 gain  70.0
+Van Cortlandt Park-242 St [101] Mosholu Pkwy              [402]  1577m run  14.7 train   84.5 gain  69.8
+80 St                     [A59] 104 St                    [J14]  2149m run  19.2 train   89.0 gain  69.8
+Court Sq                  [G22] Broadway                  [R05]  2294m run  20.4 train   90.0 gain  69.6
+Grant Av                  [A57] Crescent St               [J20]  1005m run  10.1 train   79.5 gain  69.4
+111 St                    [A64] 85 St-Forest Pkwy         [J16]  2515m run  22.2 train   91.5 gain  69.3
+238 St                    [103] Mosholu Pkwy              [402]  1469m run  13.8 train   83.0 gain  69.2
+Van Siclen Av             [A53] Van Siclen Av             [J23]   601m run   6.8 train   76.0 gain  69.2
+88 St                     [A60] 75 St-Elderts Ln          [J17]  1837m run  16.7 train   85.5 gain  68.8
+Euclid Av                 [A55] Crescent St               [J20]   881m run   9.1 train   77.5 gain  68.4
+80 St                     [A59] Crescent St               [J20]  1318m run  12.6 train   81.0 gain  68.4
+Liberty Av                [A52] Alabama Av                [J24]   325m run   4.6 train   73.0 gain  68.4
+Rockaway Blvd             [A61] 121 St                    [J12]  2588m run  22.8 train   91.0 gain  68.2
+238 St                    [103] Woodlawn                  [401]  1866m run  17.0 train   85.0 gain  68.0
+Liberty Av                [A52] Van Siclen Av             [J23]   564m run   6.5 train   74.5 gain  68.0
+Van Siclen Av             [A53] Cleveland St              [J22]   938m run   9.5 train   77.5 gain  68.0
+Grant Av                  [A57] 85 St-Forest Pkwy         [J16]  1763m run  16.2 train   84.0 gain  67.8
+80 St                     [A59] Cypress Hills             [J19]  1640m run  15.2 train   83.0 gain  67.8
+Shepherd Av               [A54] Van Siclen Av             [J23]  1019m run  10.2 train   78.0 gain  67.8
+21 St                     [G24] 36 Av                     [R06]  2211m run  19.7 train   87.5 gain  67.8
+Grant Av                  [A57] 75 St-Elderts Ln          [J17]  1598m run  14.8 train   82.5 gain  67.7
+Shepherd Av               [A54] Cypress Hills             [J19]  1889m run  17.2 train   84.5 gain  67.3
+Ozone Park-Lefferts Blvd  [A65] Sutphin Blvd-Archer Av-JFK[G06]  2207m run  19.7 train   87.0 gain  67.3
+Grant Av                  [A57] Cypress Hills             [J19]  1567m run  14.6 train   81.5 gain  66.9
+238 St                    [103] Bedford Park Blvd-Lehman C[405]  1546m run  14.4 train   81.0 gain  66.6
+Rockaway Blvd             [A61] 75 St-Elderts Ln          [J17]  2307m run  20.5 train   87.0 gain  66.5
+Grant Av                  [A57] Woodhaven Blvd            [J15]  2190m run  19.6 train   86.0 gain  66.4
+231 St                    [104] Bedford Park Blvd-Lehman C[405]  1382m run  13.1 train   79.5 gain  66.4
+Van Siclen Av             [A53] Norwood Av                [J21]  1301m run  12.4 train   78.5 gain  66.1
+Ozone Park-Lefferts Blvd  [A65] Jamaica-Van Wyck          [G07]  1995m run  18.0 train   84.0 gain  66.0
+Euclid Av                 [A55] Norwood Av                [J21]   947m run   9.6 train   75.5 gain  65.9
+231 St                    [104] Mosholu Pkwy              [402]  1699m run  15.6 train   81.5 gain  65.9
+Ozone Park-Lefferts Blvd  [A65] Sutphin Blvd              [F04]  2515m run  22.2 train   88.0 gain  65.8
+Van Siclen Av             [A53] Alabama Av                [J24]   846m run   8.8 train   74.5 gain  65.7
+88 St                     [A60] Cypress Hills             [J19]  2102m run  18.9 train   84.5 gain  65.6
+Shepherd Av               [A54] 75 St-Elderts Ln          [J17]  2230m run  19.9 train   85.5 gain  65.6
+Van Cortlandt Park-242 St [101] Bedford Park Blvd-Lehman C[405]  1901m run  17.3 train   82.5 gain  65.2
+88 St                     [A60] Crescent St               [J20]  1918m run  17.4 train   82.5 gain  65.1
+Grant Av                  [A57] Norwood Av                [J21]  1354m run  12.9 train   77.5 gain  64.6
+Liberty Av                [A52] Cleveland St              [J22]  1170m run  11.4 train   76.0 gain  64.6
+Euclid Av                 [A55] Cypress Hills             [J19]  1620m run  15.0 train   79.5 gain  64.5
+231 St                    [104] Kingsbridge Rd            [406]  1392m run  13.2 train   77.5 gain  64.3
+Van Siclen Av             [A53] Crescent St               [J20]  1820m run  16.6 train   80.5 gain  63.9
+Euclid Av                 [A55] 75 St-Elderts Ln          [J17]  1822m run  16.6 train   80.5 gain  63.9
+Marble Hill-225 St        [106] Kingsbridge Rd            [406]  1306m run  12.5 train   76.0 gain  63.5
+Euclid Av                 [A55] Cleveland St              [J22]  1173m run  11.4 train   74.5 gain  63.1
+231 St                    [104] Woodlawn                  [401]  2334m run  20.7 train   83.5 gain  62.8
+Euclid Av                 [A55] 85 St-Forest Pkwy         [J16]  2154m run  19.3 train   82.0 gain  62.7
+80 St                     [A59] Norwood Av                [J21]  1789m run  16.4 train   79.0 gain  62.6
+Marble Hill-225 St        [106] Bedford Park Blvd-Lehman C[405]  1667m run  15.4 train   78.0 gain  62.6
+Liberty Av                [A52] Norwood Av                [J21]  1588m run  14.7 train   77.0 gain  62.3
+Shepherd Av               [A54] Alabama Av                [J24]  1543m run  14.4 train   76.5 gain  62.1
+238 St                    [103] Kingsbridge Rd            [406]  1905m run  17.3 train   79.0 gain  61.7
+Rockaway Blvd             [A61] Crescent St               [J20]  2543m run  22.4 train   84.0 gain  61.6
+Liberty Av                [A52] Broadway Junction         [J27]   869m run   9.0 train   70.5 gain  61.5
+Broadway Junction         [A51] Broadway Junction         [J27]   146m run   3.2 train   64.5 gain  61.3
+111 St                    [A64] Jamaica-Van Wyck          [G07]  2403m run  21.3 train   82.5 gain  61.2
+Grant Av                  [A57] Cleveland St              [J22]  1683m run  15.5 train   76.5 gain  61.0
+Van Siclen Av             [A53] Cypress Hills             [J19]  2434m run  21.5 train   82.5 gain  61.0
+Marble Hill-225 St        [106] Fordham Rd                [407]  1502m run  14.1 train   74.5 gain  60.4
+Marble Hill-225 St        [106] Mosholu Pkwy              [402]  2194m run  19.6 train   80.0 gain  60.4
+Broadway Junction         [A51] Alabama Av                [J24]   581m run   6.7 train   67.0 gain  60.3
+215 St                    [107] Kingsbridge Rd            [406]  1534m run  14.3 train   74.5 gain  60.2
+21 St-Queensbridge        [B04] Court Sq                  [G22]   855m run   8.9 train   69.0 gain  60.1
+Rockaway Av               [A50] Broadway Junction         [J27]   640m run   7.1 train   67.0 gain  59.9
+Liberty Av                [A52] Crescent St               [J20]  2147m run  19.2 train   79.0 gain  59.8
+215 St                    [107] Fordham Rd                [407]  1407m run  13.3 train   73.0 gain  59.7
+231 St                    [104] Fordham Rd                [407]  1813m run  16.6 train   76.0 gain  59.4
+Van Cortlandt Park-242 St [101] Kingsbridge Rd            [406]  2392m run  21.2 train   80.5 gain  59.3
+88 St                     [A60] Norwood Av                [J21]  2415m run  21.4 train   80.5 gain  59.1
+Rockaway Av               [A50] Chauncey St               [J28]   522m run   6.2 train   65.0 gain  58.8
+Van Siclen Av             [A53] Broadway Junction         [J27]  1412m run  13.3 train   72.0 gain  58.7
+80 St                     [A59] Cleveland St              [J22]  2164m run  19.4 train   78.0 gain  58.6
+Franklin Av               [A45] Franklin Av               [S01]   123m run   3.0 train   61.5 gain  58.5
+Rockaway Av               [A50] Alabama Av                [J24]  1131m run  11.1 train   69.5 gain  58.4
+Greenpoint Av             [G26] Queensboro Plaza          [R09]  2452m run  21.7 train   80.0 gain  58.3
+Court Sq-23 St            [F09] Court Sq                  [G22]   232m run   3.9 train   62.0 gain  58.1
+World Trade Center        [E01] Cortlandt St              [R25]   237m run   3.9 train   62.0 gain  58.1
+207 St                    [108] Fordham Rd                [407]  1509m run  14.1 train   72.0 gain  57.9
+36 St                     [G20] Court Sq                  [G22]  1407m run  13.3 train   71.0 gain  57.7
+Euclid Av                 [A55] Van Siclen Av             [J23]  1677m run  15.5 train   73.0 gain  57.5
+World Trade Center        [E01] City Hall                 [R24]   249m run   4.0 train   61.5 gain  57.5
+Broadway Junction         [A51] Van Siclen Av             [J23]  1150m run  11.2 train   68.5 gain  57.3
+215 St                    [107] Bedford Park Blvd-Lehman C[405]  2166m run  19.4 train   76.5 gain  57.1
+215 St                    [107] 183 St                    [408]  1557m run  14.5 train   71.5 gain  57.0
+207 St                    [108] 183 St                    [408]  1434m run  13.5 train   70.5 gain  57.0
+207 St                    [108] Kingsbridge Rd            [406]  1854m run  16.9 train   73.5 gain  56.6
+Queens Plaza              [G21] Court Sq                  [G22]   617m run   6.9 train   63.5 gain  56.6
+Marble Hill-225 St        [106] 183 St                    [408]  1865m run  17.0 train   73.0 gain  56.0
+238 St                    [103] Fordham Rd                [407]  2431m run  21.5 train   77.5 gain  56.0
+219 St                    [207] Woodlawn                  [401]  1376m run  13.0 train   69.0 gain  56.0
+21 St-Queensbridge        [B04] 21 St                     [G24]  1268m run  12.2 train   68.0 gain  55.8
+225 St                    [206] Woodlawn                  [401]  1563m run  14.5 train   70.0 gain  55.5
+Nostrand Av               [A46] Franklin Av               [S01]   456m run   5.7 train   61.0 gain  55.3
+Rockaway Av               [A50] Van Siclen Av             [J23]  1709m run  15.7 train   71.0 gain  55.3
+Shepherd Av               [A54] Broadway Junction         [J27]  2091m run  18.8 train   74.0 gain  55.2
+Chambers St               [A36] City Hall                 [R24]   164m run   3.3 train   58.5 gain  55.2
+Broadway Junction         [A51] Chauncey St               [J28]   667m run   7.4 train   62.5 gain  55.1
+Grant Av                  [A57] Van Siclen Av             [J23]  2249m run  20.0 train   75.0 gain  55.0
+Bedford-Nostrand Avs      [G33] Franklin Av               [S01]  1023m run  10.2 train   65.0 gain  54.8
+Court Sq-23 St            [F09] 21 St                     [G24]   525m run   6.2 train   61.0 gain  54.8
+207 St                    [108] Burnside Av               [409]  1555m run  14.5 train   69.0 gain  54.5
+Liberty Av                [A52] Chauncey St               [J28]  1496m run  14.0 train   68.5 gain  54.5
+Gun Hill Rd               [208] Woodlawn                  [401]  1390m run  13.2 train   67.5 gain  54.3
+231 St                    [104] 183 St                    [408]  2275m run  20.3 train   74.5 gain  54.2
+Classon Av                [G34] Franklin Av               [S01]   987m run   9.9 train   64.0 gain  54.1
+Broadway Junction         [A51] Cleveland St              [J22]  1753m run  16.1 train   70.0 gain  53.9
+233 St                    [205] Woodlawn                  [401]  1958m run  17.7 train   71.5 gain  53.8
+Rockaway Av               [A50] Halsey St                 [J29]   974m run   9.8 train   63.5 gain  53.7
+World Trade Center        [E01] Rector St                 [R26]   668m run   7.4 train   61.0 gain  53.6
+Ralph Av                  [A49] Chauncey St               [J28]   982m run   9.9 train   63.5 gain  53.6
+Canal St                  [A34] Canal St                  [R23]   325m run   4.6 train   57.5 gain  52.9
+Steinway St               [G19] Court Sq                  [G22]  2259m run  20.1 train   73.0 gain  52.9
+215 St                    [107] Burnside Av               [409]  1889m run  17.2 train   70.0 gain  52.8
+Ralph Av                  [A49] Halsey St                 [J29]   912m run   9.3 train   62.0 gain  52.7
+Ralph Av                  [A49] Broadway Junction         [J27]  1374m run  13.0 train   65.5 gain  52.5
+Chambers St               [A36] Canal St                  [R23]   832m run   8.7 train   61.0 gain  52.3
+Dyckman St                [109] 183 St                    [408]  1837m run  16.7 train   69.0 gain  52.3
+Fulton St                 [A38] City Hall                 [R24]   348m run   4.8 train   57.0 gain  52.2
+36 St                     [G20] 21 St                     [G24]  1975m run  17.8 train   70.0 gain  52.2
+Roosevelt Island          [B06] Court Sq                  [G22]  1610m run  14.9 train   67.0 gain  52.1
+Rockaway Av               [A50] Cleveland St              [J22]  2310m run  20.5 train   72.5 gain  52.0
+Dyckman St                [109] Burnside Av               [409]  1695m run  15.6 train   67.5 gain  51.9
+Kingston-Throop Avs       [A47] Franklin Av               [S01]  1265m run  12.1 train   64.0 gain  51.9
+Dyckman St                [109] Fordham Rd                [407]  2076m run  18.7 train   70.5 gain  51.8
+Broadway Junction         [A51] Norwood Av                [J21]  2159m run  19.3 train   71.0 gain  51.7
+Van Siclen Av             [A53] Chauncey St               [J28]  2038m run  18.4 train   70.0 gain  51.6
+21 St                     [G24] Lexington Av/59 St        [R11]  2541m run  22.4 train   74.0 gain  51.6
+Franklin Av               [A45] Park Pl                   [S03]   738m run   7.9 train   59.5 gain  51.6
+Euclid Av                 [A55] Alabama Av                [J24]  2246m run  20.0 train   71.5 gain  51.5
+Myrtle-Willoughby Avs     [G32] Franklin Av               [S01]  1655m run  15.3 train   66.5 gain  51.2
+Nereid Av                 [204] Woodlawn                  [401]  2466m run  21.8 train   73.0 gain  51.2
+Chambers St               [A36] Cortlandt St              [R25]   435m run   5.5 train   56.5 gain  51.0
+Queens Plaza              [G21] 21 St                     [G24]  1185m run  11.5 train   62.5 gain  51.0
+Gun Hill Rd               [208] Mosholu Pkwy              [402]  1561m run  14.5 train   65.5 gain  51.0
+Ralph Av                  [A49] Alabama Av                [J24]  1877m run  17.1 train   68.0 gain  50.9
+Fulton St                 [A38] Cortlandt St              [R25]   286m run   4.3 train   55.0 gain  50.7
+Canal St                  [A34] City Hall                 [R24]   851m run   8.8 train   59.5 gain  50.7
+Marble Hill-225 St        [106] Burnside Av               [409]  2354m run  20.9 train   71.5 gain  50.6
+Clinton-Washington Avs    [G35] Franklin Av               [S01]  1248m run  12.0 train   62.5 gain  50.5
+Roosevelt Island          [B06] 21 St                     [G24]  1703m run  15.7 train   66.0 gain  50.3
+Clinton-Washington Avs    [A44] Franklin Av               [S01]   895m run   9.2 train   59.5 gain  50.3
+28 St                     [129] 33 St                     [632]   959m run   9.7 train   60.0 gain  50.3
+World Trade Center        [E01] Fulton St                 [M22]   308m run   4.5 train   54.5 gain  50.0
+Nostrand Av               [A46] Park Pl                   [S03]   875m run   9.0 train   59.0 gain  50.0
+207 St                    [108] 176 St                    [410]  1890m run  17.2 train   67.0 gain  49.8
+28 St                     [129] 28 St                     [633]   895m run   9.2 train   59.0 gain  49.8
+Dyckman St                [109] Kingsbridge Rd            [406]  2517m run  22.2 train   72.0 gain  49.8
+219 St                    [207] Mosholu Pkwy              [402]  1908m run  17.3 train   67.0 gain  49.7
+Dyckman St                [109] 176 St                    [410]  1770m run  16.2 train   65.5 gain  49.3
+World Trade Center        [E01] Canal St                  [R23]  1026m run  10.2 train   59.5 gain  49.3
+191 St                    [110] Burnside Av               [409]  1838m run  16.7 train   66.0 gain  49.3
+Ralph Av                  [A49] Gates Av                  [J30]  1208m run  11.7 train   60.5 gain  48.8
+Burke Av                  [209] Woodlawn                  [401]  1901m run  17.3 train   66.0 gain  48.7
+191 St                    [110] 176 St                    [410]  1661m run  15.3 train   64.0 gain  48.7
+Broadway Junction         [A51] Halsey St                 [J29]  1303m run  12.5 train   61.0 gain  48.5
+World Trade Center        [E01] Broad St                  [M23]   687m run   7.5 train   56.0 gain  48.5
+Fulton St                 [A38] Canal St                  [R23]  1151m run  11.2 train   59.5 gain  48.3
+World Trade Center        [E01] Whitehall St-South Ferry  [R27]  1090m run  10.7 train   59.0 gain  48.3
+23 St                     [130] 28 St                     [633]   966m run   9.8 train   58.0 gain  48.2
+Canal St                  [A34] Canal St                  [Q01]   485m run   5.9 train   54.0 gain  48.1
+Spring St                 [A33] Prince St                 [R22]   551m run   6.4 train   54.5 gain  48.1
+191 St                    [110] 183 St                    [408]  2176m run  19.5 train   67.5 gain  48.0
+Canal St                  [A34] Prince St                 [R22]   744m run   8.0 train   56.0 gain  48.0
+Burke Av                  [209] Mosholu Pkwy              [402]  1742m run  16.0 train   64.0 gain  48.0
+225 St                    [206] Mosholu Pkwy              [402]  2241m run  20.0 train   68.0 gain  48.0
+28 St                     [129] 23 St-Baruch College      [634]   997m run  10.0 train   58.0 gain  48.0
+Flushing Av               [G31] Franklin Av               [S01]  2250m run  20.1 train   68.0 gain  47.9
+Spring St                 [A33] Canal St                  [R23]   763m run   8.1 train   56.0 gain  47.9
+Fulton St                 [M22] City Hall                 [R24]   327m run   4.6 train   52.5 gain  47.9
+Liberty Av                [A52] Halsey St                 [J29]  2139m run  19.2 train   67.0 gain  47.8
+Broad St                  [M23] Rector St                 [R26]   210m run   3.7 train   51.5 gain  47.8
+23 St                     [130] 23 St-Baruch College      [634]   896m run   9.2 train   57.0 gain  47.8
+Ralph Av                  [A49] Van Siclen Av             [J23]  2455m run  21.7 train   69.5 gain  47.8
+Kingston-Throop Avs       [A47] Park Pl                   [S03]  1525m run  14.2 train   62.0 gain  47.8
+Rockaway Av               [A50] Gates Av                  [J30]  1528m run  14.3 train   62.0 gain  47.7
+Canal St                  [M20] Canal St                  [R23]   225m run   3.8 train   51.5 gain  47.7
+23 St                     [130] 33 St                     [632]  1166m run  11.4 train   59.0 gain  47.6
+Bedford-Nostrand Avs      [G33] Park Pl                   [S03]  1688m run  15.5 train   63.0 gain  47.5
+Fulton St                 [A38] Rector St                 [R26]   580m run   6.7 train   54.0 gain  47.3
+Classon Av                [G34] Park Pl                   [S03]  1581m run  14.7 train   62.0 gain  47.3
+Broadway                  [G30] Lorimer St                [M13]   348m run   4.8 train   52.0 gain  47.2
+215 St                    [107] 176 St                    [410]  2349m run  20.9 train   68.0 gain  47.1
+World Trade Center        [E01] Chambers St               [M21]   543m run   6.4 train   53.5 gain  47.1
+Chambers St               [A36] Prince St                 [R22]  1460m run  13.7 train   60.5 gain  46.8
+Broad St                  [M23] Cortlandt St              [R25]   466m run   5.7 train   52.5 gain  46.8
+191 St                    [110] Fordham Rd                [407]  2531m run  22.3 train   69.0 gain  46.7
+191 St                    [110] Mt Eden Av                [411]  1725m run  15.8 train   62.5 gain  46.7
+Canal St                  [A34] Cortlandt St              [R25]  1231m run  11.9 train   58.5 gain  46.6
+Chambers St               [M21] City Hall                 [R24]   302m run   4.4 train   51.0 gain  46.6
+Chambers St               [A36] Rector St                 [R26]   865m run   8.9 train   55.5 gain  46.6
+Broadway                  [G30] Hewes St                  [M14]   277m run   4.2 train   50.5 gain  46.3
+Fulton St                 [M22] Cortlandt St              [R25]   292m run   4.3 train   50.5 gain  46.2
+Clinton-Washington Avs    [A44] Park Pl                   [S03]  1171m run  11.4 train   57.5 gain  46.1
+Dyckman St                [109] Mt Eden Av                [411]  2009m run  18.1 train   64.0 gain  45.9
+World Trade Center        [E01] Canal St                  [Q01]  1016m run  10.2 train   56.0 gain  45.8
+Broad St                  [M23] City Hall                 [R24]   831m run   8.7 train   54.5 gain  45.8
+18 St                     [131] 23 St-Baruch College      [634]   959m run   9.7 train   55.5 gain  45.8
+Chambers St               [M21] Canal St                  [R23]   712m run   7.7 train   53.5 gain  45.8
+181 St                    [111] 176 St                    [410]  1837m run  16.7 train   62.5 gain  45.8
+Franklin Av               [A45] Botanic Garden            [S04]  1244m run  12.0 train   57.5 gain  45.5
+181 St                    [111] Mt Eden Av                [411]  1688m run  15.5 train   61.0 gain  45.5
+4 Av-9 St                 [F23] 4 Av-9 St                 [R33]   140m run   3.1 train   48.5 gain  45.4
+Flushing Av               [G31] Lorimer St                [M13]   456m run   5.7 train   51.0 gain  45.3
+34 St-Penn Station        [128] 33 St                     [632]   895m run   9.2 train   54.5 gain  45.3
+Chambers St               [A36] Canal St                  [Q01]   833m run   8.7 train   54.0 gain  45.3
+207 St                    [108] Mt Eden Av                [411]  2271m run  20.2 train   65.5 gain  45.3
+Canal St                  [M20] Prince St                 [R22]   718m run   7.8 train   53.0 gain  45.2
+18 St                     [131] 28 St                     [633]  1168m run  11.4 train   56.5 gain  45.1
+Clinton-Washington Avs    [G35] Park Pl                   [S03]  1672m run  15.4 train   60.5 gain  45.1
+Gun Hill Rd               [208] Bedford Park Blvd-Lehman C[405]  2062m run  18.5 train   63.5 gain  45.0
+Flushing Av               [G31] Flushing Av               [M12]   768m run   8.2 train   53.0 gain  44.8
+Fulton St                 [A38] Prince St                 [R22]  1783m run  16.3 train   61.0 gain  44.7
+181 St                    [111] Burnside Av               [409]  2223m run  19.8 train   64.5 gain  44.7
+Bowery                    [M19] Prince St                 [R22]   552m run   6.4 train   51.0 gain  44.6
+Fulton St                 [G36] Franklin Av               [S01]  1801m run  16.5 train   61.0 gain  44.5
+Metropolitan Av           [G29] Hewes St                  [M14]   680m run   7.5 train   52.0 gain  44.5
+Parkside Av               [D27] Fort Hamilton Pkwy        [F26]  1305m run  12.5 train   57.0 gain  44.5
+Utica Av                  [A48] Franklin Av               [S01]  2121m run  19.0 train   63.5 gain  44.5
+Christopher St-Stonewall  [133] Astor Pl                  [636]  1065m run  10.5 train   55.0 gain  44.5
+50 St                     [126] 51 St                     [630]  1128m run  11.1 train   55.5 gain  44.4
+Burke Av                  [209] Bedford Park Blvd-Lehman C[405]  1939m run  17.6 train   62.0 gain  44.4
+181 St                    [111] 170 St                    [412]  1693m run  15.6 train   60.0 gain  44.4
+Gun Hill Rd               [503] Pelham Bay Park           [601]  2441m run  21.6 train   66.0 gain  44.4
+Spring St                 [A33] City Hall                 [R24]  1465m run  13.8 train   58.0 gain  44.2
+Broad St                  [M23] Whitehall St-South Ferry  [R27]   411m run   5.3 train   49.5 gain  44.2
+Nostrand Av               [A46] Botanic Garden            [S04]  1347m run  12.8 train   57.0 gain  44.2
+Utica Av                  [A48] Halsey St                 [J29]  1426m run  13.4 train   57.5 gain  44.1
+Fulton St                 [M22] Canal St                  [R23]  1129m run  11.1 train   55.0 gain  43.9
+18 St                     [131] 33 St                     [632]  1444m run  13.6 train   57.5 gain  43.9
+Myrtle-Willoughby Avs     [G32] Park Pl                   [S03]  2317m run  20.6 train   64.5 gain  43.9
+Broadway                  [G30] Flushing Av               [M12]  1010m run  10.1 train   54.0 gain  43.9
+191 St                    [110] 170 St                    [412]  1948m run  17.6 train   61.5 gain  43.9
+34 St-Penn Station        [128] 28 St                     [633]   993m run  10.0 train   53.5 gain  43.5
+Church Av                 [D28] Fort Hamilton Pkwy        [F26]  1080m run  10.7 train   54.0 gain  43.3
+Allerton Av               [210] Mosholu Pkwy              [402]  2154m run  19.3 train   62.5 gain  43.2
+Utica Av                  [A48] Gates Av                  [J30]  1346m run  12.8 train   56.0 gain  43.2
+4 Av-9 St                 [F23] Prospect Av               [R34]   600m run   6.8 train   50.0 gain  43.2
+Metropolitan Av           [G29] Marcy Av                  [M16]   727m run   7.8 train   51.0 gain  43.2
+Spring St                 [A33] Canal St                  [Q01]   915m run   9.3 train   52.5 gain  43.2
+W 4 St-Wash Sq            [A32] Prince St                 [R22]   921m run   9.4 train   52.5 gain  43.1
+Metropolitan Av           [G29] Lorimer St                [M13]  1048m run  10.4 train   53.5 gain  43.1
+Ralph Av                  [A49] Kosciuszko St             [J31]  1751m run  16.0 train   59.0 gain  43.0
+Utica Av                  [A48] Chauncey St               [J28]  1754m run  16.1 train   59.0 gain  42.9
+Kingston-Throop Avs       [A47] Botanic Garden            [S04]  1881m run  17.1 train   60.0 gain  42.9
+Lafayette Av              [A43] Franklin Av               [S01]  1646m run  15.2 train   58.0 gain  42.8
+Christopher St-Stonewall  [133] Bleecker St               [637]  1086m run  10.7 train   53.5 gain  42.8
+Fulton St                 [A38] Whitehall St-South Ferry  [R27]   908m run   9.3 train   52.0 gain  42.7
+World Trade Center        [E01] Prince St                 [R22]  1656m run  15.3 train   58.0 gain  42.7
+Fulton St                 [M22] Rector St                 [R26]   599m run   6.8 train   49.5 gain  42.7
+18 St                     [131] Astor Pl                  [636]  1349m run  12.8 train   55.5 gain  42.7
+Allerton Av               [210] Woodlawn                  [401]  2480m run  21.9 train   64.5 gain  42.6
+Times Sq-42 St            [127] 33 St                     [632]  1121m run  11.0 train   53.5 gain  42.5
+50 St                     [126] 33 St                     [632]  1746m run  16.0 train   58.5 gain  42.5
+Houston St                [134] Bleecker St               [637]   939m run   9.5 train   52.0 gain  42.5
+W 4 St-Wash Sq            [A32] 8 St-NYU                  [R21]   699m run   7.6 train   50.0 gain  42.4
+Chambers St               [M21] Prince St                 [R22]  1323m run  12.6 train   55.0 gain  42.4
+9 Av                      [B12] Church Av                 [F27]  1261m run  12.1 train   54.5 gain  42.4
+Beverley Rd               [D29] Fort Hamilton Pkwy        [F26]  1212m run  11.7 train   54.0 gain  42.3
+219 St                    [207] Bedford Park Blvd-Lehman C[405]  2584m run  22.7 train   65.0 gain  42.3
+Flushing Av               [G31] Myrtle Av                 [M11]  1278m run  12.3 train   54.5 gain  42.2
+Broadway Junction         [A51] Gates Av                  [J30]  1903m run  17.3 train   59.5 gain  42.2
+Canal St                  [A34] Rector St                 [R26]  1660m run  15.3 train   57.5 gain  42.2
+Bowery                    [M19] Canal St                  [R23]   668m run   7.4 train   49.5 gain  42.1
+Myrtle-Willoughby Avs     [G32] Flushing Av               [M12]   920m run   9.4 train   51.5 gain  42.1
+23 St                     [130] Astor Pl                  [636]  1607m run  14.9 train   57.0 gain  42.1
+Broadway                  [G30] Marcy Av                  [M16]   677m run   7.4 train   49.5 gain  42.1
+Canal St                  [M20] Canal St                  [Q01]    58m run   2.5 train   44.5 gain  42.0
+Dyckman St                [109] 170 St                    [412]  2366m run  21.0 train   63.0 gain  42.0
+Fulton St                 [A38] Fulton St                 [M22]    22m run   2.2 train   44.0 gain  41.8
+Broad St                  [M23] Canal St                  [R23]  1649m run  15.2 train   57.0 gain  41.8
+Myrtle-Willoughby Avs     [G32] Kosciuszko St             [J31]  1711m run  15.7 train   57.5 gain  41.8
+Spring St                 [A33] Cortlandt St              [R25]  1836m run  16.7 train   58.5 gain  41.8
+7 Av                      [F24] 4 Av-9 St                 [R33]   845m run   8.8 train   50.5 gain  41.7
+Pelham Pkwy               [504] Pelham Bay Park           [601]  2403m run  21.3 train   63.0 gain  41.7
+Fulton St                 [A38] Canal St                  [Q01]  1095m run  10.8 train   52.5 gain  41.7
+Houston St                [134] Astor Pl                  [636]  1221m run  11.8 train   53.5 gain  41.7
+World Trade Center        [E01] Canal St                  [M20]  1034m run  10.3 train   52.0 gain  41.7
+Spring St                 [A33] 8 St-NYU                  [R21]  1041m run  10.4 train   52.0 gain  41.6
+Myrtle-Willoughby Avs     [G32] Myrtle Av                 [M11]  1166m run  11.4 train   53.0 gain  41.6
+Allerton Av               [210] Bedford Park Blvd-Lehman C[405]  2104m run  18.9 train   60.5 gain  41.6
+181 St                    [111] 167 St                    [413]  1861m run  16.9 train   58.5 gain  41.6
+7 Av                      [F24] Prospect Av               [R34]  1064m run  10.5 train   52.0 gain  41.5
+Classon Av                [G34] Botanic Garden            [S04]  2062m run  18.5 train   60.0 gain  41.5
+15 St-Prospect Park       [F25] Prospect Av               [R34]  1260m run  12.1 train   53.5 gain  41.4
+Times Sq-42 St            [127] 28 St                     [633]  1386m run  13.1 train   54.5 gain  41.4
+Bedford-Nostrand Avs      [G33] Botanic Garden            [S04]  2198m run  19.6 train   61.0 gain  41.4
+Chambers St               [M21] Cortlandt St              [R25]   704m run   7.6 train   49.0 gain  41.4
+9 Av                      [B12] Fort Hamilton Pkwy        [F26]  1643m run  15.2 train   56.5 gain  41.3
+Flushing Av               [G31] Hewes St                  [M14]   771m run   8.2 train   49.5 gain  41.3
+Houston St                [134] Spring St                 [638]   958m run   9.7 train   51.0 gain  41.3
+Canal St                  [135] Spring St                 [638]   772m run   8.2 train   49.5 gain  41.3
+Utica Av                  [A48] Broadway Junction         [J27]  2211m run  19.7 train   61.0 gain  41.3
+Chambers St               [A36] Whitehall St-South Ferry  [R27]  1281m run  12.3 train   53.5 gain  41.2
+Flushing Av               [G31] Kosciuszko St             [J31]  1968m run  17.8 train   59.0 gain  41.2
+Clinton-Washington Avs    [A44] Botanic Garden            [S04]  1540m run  14.4 train   55.5 gain  41.1
+Parkside Av               [D27] 15 St-Prospect Park       [F25]  1620m run  15.0 train   56.0 gain  41.0
+Bowery                    [M19] 8 St-NYU                  [R21]  1123m run  11.0 train   52.0 gain  41.0
+Rockaway Av               [A50] Kosciuszko St             [J31]  2192m run  19.6 train   60.5 gain  40.9
+50 St                     [126] 28 St                     [633]  2075m run  18.7 train   59.5 gain  40.8
+Utica Av                  [A48] Park Pl                   [S03]  2325m run  20.7 train   61.5 gain  40.8
+Broadway                  [G30] Myrtle Av                 [M11]  1582m run  14.7 train   55.5 gain  40.8
+Fulton St                 [G36] Park Pl                   [S03]  2031m run  18.3 train   59.0 gain  40.7
+Rockaway Av               [A50] Myrtle-Wyckoff Avs        [M08]  2345m run  20.8 train   61.5 gain  40.7
+34 St-Penn Station        [128] 23 St-Baruch College      [634]  1227m run  11.8 train   52.5 gain  40.7
+28 St                     [129] Astor Pl                  [636]  1918m run  17.4 train   58.0 gain  40.6
+168 St-Washington Hts     [112] 167 St                    [413]  1672m run  15.4 train   56.0 gain  40.6
+Canal St                  [M20] City Hall                 [R24]   802m run   8.4 train   49.0 gain  40.6
+Christopher St-Stonewall  [133] 23 St-Baruch College      [634]  1549m run  14.4 train   55.0 gain  40.6
+W 4 St-Wash Sq            [A32] Canal St                  [R23]  1429m run  13.5 train   54.0 gain  40.5
+Bronx Park East           [212] St Lawrence Av            [609]  1927m run  17.5 train   58.0 gain  40.5
+Canal St                  [135] Canal St                  [639]   682m run   7.5 train   48.0 gain  40.5
+Franklin St               [136] Canal St                  [639]   567m run   6.5 train   47.0 gain  40.5
+168 St-Washington Hts     [112] 170 St                    [412]  1880m run  17.1 train   57.5 gain  40.4
+15 St-Prospect Park       [F25] 25 St                     [R35]  1569m run  14.6 train   55.0 gain  40.4
+Fulton St                 [M22] Prince St                 [R22]  1761m run  16.1 train   56.5 gain  40.4
+Metropolitan Av           [G29] Flushing Av               [M12]  1641m run  15.2 train   55.5 gain  40.3
+Fort Hamilton Pkwy        [B13] Church Av                 [F27]  1282m run  12.3 train   52.5 gain  40.2
+Canal St                  [135] Bleecker St               [637]  1037m run  10.3 train   50.5 gain  40.2
+28 St                     [129] Grand Central-42 St       [631]  1481m run  13.9 train   54.0 gain  40.1
+Chambers St               [A36] Fulton St                 [M22]   424m run   5.4 train   45.5 gain  40.1
+Canal St                  [M20] 8 St-NYU                  [R21]  1492m run  14.0 train   54.0 gain  40.0
+Utica Av                  [A48] Kosciuszko St             [J31]  1563m run  14.5 train   54.5 gain  40.0
+Clinton-Washington Avs    [G35] Botanic Garden            [S04]  2075m run  18.6 train   58.5 gain  39.9
+Christopher St-Stonewall  [133] Spring St                 [638]  1329m run  12.7 train   52.5 gain  39.8
+Beverley Rd               [D29] Church Av                 [F27]  1281m run  12.3 train   52.0 gain  39.7
+Court Sq-23 St            [F09] Greenpoint Av             [G26]  1967m run  17.8 train   57.5 gain  39.7
+Pelham Pkwy               [504] Buhre Av                  [602]  2347m run  20.8 train   60.5 gain  39.7
+191 St                    [110] 167 St                    [413]  2291m run  20.4 train   60.0 gain  39.6
+Broadway                  [G30] Kosciuszko St             [J31]  2301m run  20.5 train   60.0 gain  39.5
+Chambers St               [M21] Canal St                  [Q01]   623m run   7.0 train   46.5 gain  39.5
+Canal St                  [A34] 8 St-NYU                  [R21]  1498m run  14.0 train   53.5 gain  39.5
+59 St-Columbus Circle     [125] 51 St                     [630]  1498m run  14.0 train   53.5 gain  39.5
+Fulton St                 [A38] Broad St                  [M23]   502m run   6.0 train   45.5 gain  39.5
+50 St                     [126] Grand Central-42 St       [631]  1254m run  12.1 train   51.5 gain  39.4
+Franklin St               [136] Spring St                 [638]   886m run   9.1 train   48.5 gain  39.4
+Smith-9 Sts               [F22] 4 Av-9 St                 [R33]   714m run   7.7 train   47.0 gain  39.3
+23 St                     [130] 14 St-Union Sq            [635]  1151m run  11.2 train   50.5 gain  39.3
+Kingston-Throop Avs       [A47] Gates Av                  [J30]  1903m run  17.3 train   56.5 gain  39.2
+18 St                     [131] 14 St-Union Sq            [635]   973m run   9.8 train   49.0 gain  39.2
+Myrtle-Willoughby Avs     [G32] Lorimer St                [M13]  1043m run  10.4 train   49.5 gain  39.1
+Rockaway Av               [A50] Knickerbocker Av          [M09]  2353m run  20.9 train   60.0 gain  39.1
+Cortelyou Rd              [D30] Fort Hamilton Pkwy        [F26]  1485m run  13.9 train   53.0 gain  39.1
+4 Av-9 St                 [F23] 25 St                     [R35]  1303m run  12.5 train   51.5 gain  39.0
+28 St                     [129] 51 St                     [630]  2115m run  19.0 train   58.0 gain  39.0
+Lafayette Av              [A43] Park Pl                   [S03]  1867m run  17.0 train   56.0 gain  39.0
+168 St-Washington Hts     [112] Mt Eden Av                [411]  2184m run  19.5 train   58.5 gain  39.0
+Smith-9 Sts               [F22] Prospect Av               [R34]   945m run   9.6 train   48.5 gain  38.9
+Atlantic Av-Barclays Ctr  [D24] Fulton St                 [G36]   322m run   4.6 train   43.5 gain  38.9
+Chambers St               [A36] Chambers St               [M21]   447m run   5.6 train   44.5 gain  38.9
+15 St-Prospect Park       [F25] 4 Av-9 St                 [R33]  1382m run  13.1 train   52.0 gain  38.9
+50 St                     [126] 23 St-Baruch College      [634]  2442m run  21.6 train   60.5 gain  38.9
+Flushing Av               [G31] Central Av                [M10]  1945m run  17.6 train   56.5 gain  38.9
+Ralph Av                  [A49] Knickerbocker Av          [M09]  2208m run  19.7 train   58.5 gain  38.8
+Ralph Av                  [A49] Myrtle-Wyckoff Avs        [M08]  2398m run  21.2 train   60.0 gain  38.8
+Christopher St-Stonewall  [133] 28 St                     [633]  1902m run  17.3 train   56.0 gain  38.7
+Canal St                  [A34] Canal St                  [M20]   543m run   6.4 train   45.0 gain  38.6
+Kingston-Throop Avs       [A47] Halsey St                 [J29]  2171m run  19.4 train   58.0 gain  38.6
+Bronx Park East           [212] Westchester Sq-E Tremont A[604]  2364m run  21.0 train   59.5 gain  38.5
+Kingston-Throop Avs       [A47] Kosciuszko St             [J31]  1805m run  16.5 train   55.0 gain  38.5
+E 180 St                  [213] St Lawrence Av            [609]  1256m run  12.1 train   50.5 gain  38.4
+Houston St                [134] Canal St                  [639]  1137m run  11.1 train   49.5 gain  38.4
+7 Av                      [F24] 25 St                     [R35]  1636m run  15.1 train   53.5 gain  38.4
+Pelham Pkwy               [504] Middletown Rd             [603]  2322m run  20.6 train   59.0 gain  38.4
+Myrtle-Willoughby Avs     [G32] Gates Av                  [J30]  2323m run  20.6 train   59.0 gain  38.4
+Broadway                  [G30] Central Av                [M10]  2137m run  19.2 train   57.5 gain  38.3
+18 St                     [131] Bleecker St               [637]  1703m run  15.7 train   54.0 gain  38.3
+Bronx Park East           [212] Zerega Av                 [606]  2265m run  20.2 train   58.5 gain  38.3

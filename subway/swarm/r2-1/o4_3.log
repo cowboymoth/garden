@@ -1,0 +1,6 @@
+start +1 05:29:30 0
+it 34 best dit 22:00:00 end +1 04:49:30 miss 1
+it 10704 best dit 15:13:30 end +1 05:29:30 miss 6
+it 19511 best dit 15:13:30 end +1 06:29:00 miss 4
+it 20053 best dit 15:13:30 end +1 06:29:00 miss 1
+BEST +1 06:29:00 elapsed +1 02:28:30 miss ['138 St-Grand Concourse']

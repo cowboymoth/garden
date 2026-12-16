@@ -1,0 +1,19 @@
+start 41 6 miss 10 ['248', '249', '420', '423', 'D27', 'D28', 'D29', 'D30', 'M09', 'M10']
+[    0s it 1] best 37:09:00 miss 8
+[    0s it 10] best 34:39:00 miss 5
+[    0s it 14] best 33:49:00 miss 4
+[    0s it 20] best 32:17:30 miss 4
+[    0s it 23] best 32:15:30 miss 5
+[    0s it 33] best 31:44:30 miss 5
+[    0s it 34] best 30:37:30 miss 2
+[    0s it 40] best 29:14:30 miss 2
+[    0s it 148] best 28:54:30 miss 2
+[    0s it 245] best 28:45:00 miss 2
+[    3s it 2117] best 28:31:30 miss 2
+[    3s it 2459] best 27:31:30 miss 2
+[    8s it 6887] best 27:11:30 miss 2
+[   10s it 8873] best 26:51:30 miss 2
+[   11s it 9242] best 26:17:00 miss 0
+[   33s it 29866] best 25:57:00 miss 0
+iterations 225789
+wrote b4o_1.txt

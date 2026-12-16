@@ -1,0 +1,17 @@
+3 | [227] | [301]
+D | [D13] | [D01]
+#   run/walk Norwood-205 St -> Woodlawn (19:03:33-19:14:01)
+4 | [401] | [416]   # 19:15:00 Woodlawn -> 19:37:48 138 St-Grand Concourse
+4 | [416] | [415]   # 19:39:07 138 St-Grand Concourse -> 19:40:45 149 St-Grand Concourse
+#   run/walk 149 St-Grand Concourse -> 149 St-Grand Concourse (19:40:45-19:41:44)
+2 | [222] | [201]   # 19:46:34 149 St-Grand Concourse -> 20:23:57 Wakefield-241 St
+#   run/walk Wakefield-241 St -> Eastchester-Dyre Av (20:23:57-20:41:15)
+5 | [501] | [505]   # 20:45:00 Eastchester-Dyre Av -> 20:52:56 Morris Park
+#   run/walk Morris Park -> Pelham Bay Park (20:52:56-21:10:52)
+6 | [601] | [640]   # 21:15:30 Pelham Bay Park -> 22:16:26 Brooklyn Bridge-City Hall
+#   run/walk Brooklyn Bridge-City Hall -> World Trade Center (22:16:26-22:20:39)
+E | [E01] | [G14]   # 22:27:12 World Trade Center -> 23:03:30 Jackson Hts-Roosevelt Av
+#   run/walk Jackson Hts-Roosevelt Av -> 74 St-Broadway (23:03:30-23:04:34)
+7 | [710] | [701]   # 23:11:36 74 St-Broadway -> 23:21:38 Flushing-Main St
+7 | [701] | [718]   # 23:29:00 Flushing-Main St -> 23:51:26 Queensboro Plaza
+N | [R09] | [R01]   # 23:55:32 Queensboro Plaza -> 00:05:02 Astoria-Ditmars Blvd

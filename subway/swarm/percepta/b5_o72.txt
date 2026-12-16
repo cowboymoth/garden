@@ -1,0 +1,44 @@
+T0 03:50
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | Inwood-207 St
+#BODY
+4 | [401] | [415]   # Woodlawn -> 149 St-Hostos
+5 | [222] | [621]   # 149 St-Hostos -> 125 St
+6 | [621] | [601]   # 125 St -> Pelham Bay Park
+5 | [505] | [501]   # Morris Park -> Eastchester-Dyre Av
+2 | [201] | [224]   # Wakefield-241 St -> 135 St
+3 | [301] | [257]   # Harlem-148 St -> New Lots Av
+L | [L26] | [L29]   # Livonia Av -> Canarsie-Rockaway Pkwy
+L | [L29] | [L01]   # Canarsie-Rockaway Pkwy -> 8 Av
+J | [M23] | [M11]   # Broad St -> Myrtle Av
+M | [M11] | [M01]   # Myrtle Av -> Middle Village-Metropolitan Av
+M | [M01] | [M11]   # Middle Village-Metropolitan Av -> Myrtle Av
+J | [M11] | [J13]   # Myrtle Av -> 111 St
+A | [A65] | [A63]   # Ozone Park-Lefferts Blvd -> 104 St
+J | [J14] | [G05]   # 104 St -> Jamaica Center-York College
+E | [G05] | [F06]   # Jamaica Center-York College -> Kew Gardens-Union Tpke
+F | [F06] | [F01]   # Kew Gardens-Union Tpke -> Jamaica-179 St
+F | [F01] | [G08]   # Jamaica-179 St -> Forest Hills-71 Av
+R | [G08] | [G14]   # Forest Hills-71 Av -> Jackson Hts-Roosevelt Av
+7 | [726] | [723]   # 34 St-Hudson Yards -> Grand Central-42 St
+GS | [901] | [902]   # Grand Central-42 St -> Times Sq-42 St
+7 | [725] | [719]   # Times Sq-42 St -> Court Sq
+J | [G05] | [M23]   # Jamaica Center-York College -> Broad St
+Q | [D43] | [D26]   # Coney Island-Stillwell Av -> Prospect Park
+FS | [D26] | [S01]   # Prospect Park -> Franklin Av
+FS | [S01] | [S04]   # Franklin Av -> Botanic Garden
+5 | [239] | [247]   # Franklin Av-Medgar Evers College -> Flatbush Av-Brooklyn College
+Q | [D31] | [Q05]   # Newkirk Plaza -> 96 St
+6 | [625] | [622]   # 96 St -> 116 St
+6 | [622] | [640]   # 116 St -> Brooklyn Bridge-City Hall
+4 | [640] | [423]   # Brooklyn Bridge-City Hall -> Borough Hall
+1 | [142] | [101]   # South Ferry -> Van Cortlandt Park-242 St
+D | [D01] | [D43]   # Norwood-205 St -> Coney Island-Stillwell Av
+F | [D43] | [G14]   # Coney Island-Stillwell Av -> Jackson Hts-Roosevelt Av
+7 | [710] | [701]   # 74 St-Broadway -> Flushing-Main St
+7 | [701] | [718]   # Flushing-Main St -> Queensboro Plaza
+#END
+N | Queensboro Plaza | Astoria-Ditmars Blvd
+N | Astoria-Ditmars Blvd | 59 St
+R | 59 St | Bay Ridge-95 St

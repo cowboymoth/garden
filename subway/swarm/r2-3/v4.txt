@@ -1,0 +1,10 @@
+N | Atlantic Av-Barclays Ctr | Coney Island-Stillwell Av
+--
+R | Atlantic Av-Barclays Ctr | Bay Ridge-95 St
+N | 8 Av | Coney Island-Stillwell Av
+--
+R | DeKalb Av | Bay Ridge-95 St
+N | 8 Av | Coney Island-Stillwell Av
+--
+R | Atlantic Av-Barclays Ctr | Bay Ridge-95 St
+N | Fort Hamilton Pkwy | Coney Island-Stillwell Av

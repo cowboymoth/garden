@@ -1,0 +1,4 @@
+T0 18:50
+D | Norwood-205 St | Coney Island-Stillwell Av
+F | Coney Island-Stillwell Av | Forest Hills-71 Av
+R | Forest Hills-71 Av | Bay Ridge-95 St

@@ -1,0 +1,70 @@
+T0 03:35
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | Rockaway Blvd
+A | Ozone Park-Lefferts Blvd | Inwood-207 St
+A | Ozone Park-Lefferts Blvd | Broadway Junction
+1 | Van Cortlandt Park-242 St | South Ferry
+6 | Brooklyn Bridge-City Hall | Pelham Bay Park
+2 | Wakefield-241 St | [222]
+4 | 138 St-Grand Concourse | Woodlawn
+D | Norwood-205 St | Coney Island-Stillwell Av
+Q | Coney Island-Stillwell Av | Prospect Park
+1 | Van Cortlandt Park-242 St | 145 St
+E | Jamaica-Van Wyck | Jamaica Center-York College
+Q | Newkirk Plaza | Coney Island-Stillwell Av
+Q | Coney Island-Stillwell Av | Newkirk Plaza
+2 | Wakefield-241 St | [222]
+J | Broadway Junction | Myrtle Av
+6 | Parkchester | Brooklyn Bridge-City Hall
+4 | 138 St-Grand Concourse | Woodlawn
+5 | Bowling Green | [222]
+4 | Brooklyn Bridge-City Hall | Bowling Green
+3 | Harlem-148 St | New Lots Av
+D | Norwood-205 St | [D13]
+J | Broadway Junction | Broad St
+3 | New Lots Av | Franklin Av-Medgar Evers College
+1 | 215 St | 145 St
+D | 9 Av | Coney Island-Stillwell Av
+L | Canarsie-Rockaway Pkwy | Myrtle-Wyckoff Avs
+1 | 215 St | Van Cortlandt Park-242 St
+1 | Van Cortlandt Park-242 St | South Ferry
+M | Myrtle-Wyckoff Avs | Middle Village-Metropolitan Av
+2 | Wakefield-241 St | 96 St
+D | Coney Island-Stillwell Av | Norwood-205 St
+E | [A31] | Lexington Av/53 St
+4 | Woodlawn | [415]
+3 | Chambers St | New Lots Av
+1 | South Ferry | Van Cortlandt Park-242 St
+4 | Grand Central-42 St | [415]
+G | Hoyt-Schermerhorn Sts | Fulton St
+J | Jamaica Center-York College | Broad St
+G | Fulton St | Court Sq
+4 | Woodlawn | Bowling Green
+4 | Woodlawn | [415]
+3 | Harlem-148 St | New Lots Av
+3 | Chambers St | New Lots Av
+D | 9 Av | Norwood-205 St
+Q | Prospect Park | Newkirk Plaza
+1 | South Ferry | 96 St
+L | Lorimer St | 8 Av
+E | Jamaica Center-York College | Jamaica-Van Wyck
+D | 9 Av | 7 Av
+Q | Coney Island-Stillwell Av | Prospect Park
+D | [D13] | Coney Island-Stillwell Av
+2 | Wakefield-241 St | [222]
+7 | 34 St-Hudson Yards | Grand Central-42 St
+1 | Van Cortlandt Park-242 St | Chambers St
+6 | Pelham Bay Park | Brooklyn Bridge-City Hall
+J | Broad St | Jamaica Center-York College
+1 | South Ferry | Chambers St
+A | Ozone Park-Lefferts Blvd | [A24]
+L | 8 Av | Canarsie-Rockaway Pkwy
+6 | 125 St | Pelham Bay Park
+4 | Grand Central-42 St | Bowling Green
+7 | Grand Central-42 St | Court Sq
+1 | Chambers St | Van Cortlandt Park-242 St
+A | Ozone Park-Lefferts Blvd | Broadway Junction
+D | Norwood-205 St | Coney Island-Stillwell Av
+W | Astoria-Ditmars Blvd | 86 St
+F | Coney Island-Stillwell Av | Jamaica-179 St

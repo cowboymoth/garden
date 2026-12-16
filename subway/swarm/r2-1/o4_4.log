@@ -1,0 +1,7 @@
+start +1 05:29:30 0
+it 8465 best dit 22:06:00 end +1 05:09:30 miss 1
+it 8867 best dit 21:48:00 end +1 04:49:30 miss 1
+it 9388 best dit 21:42:30 end +1 04:49:30 miss 1
+it 12068 best dit 21:18:30 end +1 04:29:30 miss 2
+it 12379 best dit 21:05:00 end +1 04:09:30 miss 2
+BEST +1 04:09:30 elapsed +1 00:09:00 miss ['138 St-Grand Concourse', 'Borough Hall']

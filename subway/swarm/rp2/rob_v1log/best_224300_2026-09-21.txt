@@ -1,0 +1,6 @@
+walk overrides: 50
+loaded 472 stations, 16756 trips (2 days), 443816 connections in 1.568s
+pool [] | modes [resolve] | H=1500 lag=240 margin=300 tight=75 M=8 ms=1000 ride=300
+CAL 2026-09-21 05:38:42 forecast gain 4710s realized gain -3307s (old +1 08:22:51 new +1 09:17:58)
+CAL 2026-09-21 10:19:17 forecast gain 1200s realized gain -176729s (old +1 09:17:58 new +1 58:23:27)
+DAY 2026-09-21 rigid 27:45:15 | rigidX 27:46:44 [stuck: 456/472 stations at +1 19:03:07] | resolve INCOMPLETE (checks 132 solves 15 adopt 2 alight 1, 152s, leak 0) gains forecast 98m realized -3001m leak=0

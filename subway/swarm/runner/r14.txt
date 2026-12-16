@@ -1,0 +1,40 @@
+T0 03:55
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | Rockaway Blvd
+A | Rockaway Blvd | Inwood-207 St
+1 | 215 St | Van Cortlandt Park-242 St
+1 | Van Cortlandt Park-242 St | South Ferry
+3 | [230] | Harlem-148 St
+D | [D13] | Norwood-205 St
+4 | Woodlawn | [416]
+2 | [222] | Wakefield-241 St
+5 | Eastchester-Dyre Av | Morris Park
+6X | Pelham Bay Park | Parkchester
+6 | Parkchester | Brooklyn Bridge-City Hall
+5 | Brooklyn Bridge-City Hall | Flatbush Av-Brooklyn College
+Q | Avenue H | Coney Island-Stillwell Av
+F | Coney Island-Stillwell Av | Jamaica-179 St
+E | Jamaica Center-York College | Jamaica-Van Wyck
+J | Sutphin Blvd-Archer Av-JFK Airport | Broad St
+3 | Wall St | New Lots Av
+L | Livonia Av | Canarsie-Rockaway Pkwy
+L | Canarsie-Rockaway Pkwy | Broadway Junction
+A | Broadway Junction | Ozone Park-Lefferts Blvd
+A | Ozone Park-Lefferts Blvd | Broadway Junction
+L | Broadway Junction | Myrtle-Wyckoff Avs
+M | Myrtle-Wyckoff Avs | Middle Village-Metropolitan Av
+M | Middle Village-Metropolitan Av | Forest Hills-71 Av
+7 | [710] | Flushing-Main St
+7 | Flushing-Main St | [719]
+G | Court Sq | Hoyt-Schermerhorn
+FS | [S01] | Prospect Park
+7 | Flushing-Main St | 34 St-Hudson Yards
+GS | [902] | [901]
+7 | [723] | [719]
+G | Court Sq | Hoyt-Schermerhorn
+FS | [S01] | Prospect Park
+Q | Prospect Park | Newkirk Plaza
+Q | Newkirk Plaza | 96 St
+N | Astoria-Ditmars Blvd | Coney Island-Stillwell Av
+D | Coney Island-Stillwell Av | 9 Av

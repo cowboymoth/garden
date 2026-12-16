@@ -1,0 +1,33 @@
+start 38 36 miss 9 ['D27', 'D28', 'D29', 'D30', 'M09', 'M10', 'M12', 'M13', 'M14']
+[    0s it 3] best 36:17:00 miss 6
+[    0s it 9] best 35:40:30 miss 6
+[    0s it 26] best 33:40:00 miss 2
+[    0s it 63] best 33:29:30 miss 2
+[    0s it 70] best 33:25:30 miss 2
+[    0s it 162] best 33:03:00 miss 2
+[    0s it 189] best 32:55:30 miss 2
+[    0s it 226] best 32:51:30 miss 2
+[    0s it 229] best 32:35:30 miss 2
+[    0s it 232] best 32:15:30 miss 2
+[    0s it 252] best 31:55:30 miss 2
+[    0s it 319] best 31:38:30 miss 2
+[    0s it 409] best 31:35:00 miss 2
+[    1s it 493] best 31:20:30 miss 2
+[    1s it 1092] best 30:47:00 miss 0
+[    1s it 1094] best 30:24:30 miss 0
+[    1s it 1118] best 30:06:00 miss 0
+[    1s it 1204] best 29:56:00 miss 0
+[    1s it 1219] best 29:46:00 miss 0
+[    2s it 1972] best 29:26:00 miss 0
+[    2s it 2263] best 29:04:30 miss 0
+[    3s it 2759] best 28:55:30 miss 0
+[    6s it 5741] best 28:48:30 miss 0
+[    9s it 8173] best 28:35:30 miss 0
+[   16s it 15678] best 28:31:00 miss 0
+[   18s it 17717] best 28:08:30 miss 0
+[   18s it 18131] best 27:42:00 miss 0
+[   87s it 94290] best 27:41:00 miss 0
+[   92s it 100496] best 27:27:00 miss 0
+[   92s it 100646] best 27:25:30 miss 0
+iterations 233342
+wrote b6o_3.txt

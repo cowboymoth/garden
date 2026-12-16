@@ -1,0 +1,22 @@
+T0 21:15
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | Inwood-207 St
+1 | 215 St | Van Cortlandt Park-242 St
+D | Norwood-205 St | Coney Island-Stillwell Av
+F | Coney Island-Stillwell Av | Jamaica-179 St
+J | Jamaica Center-York College | Broad St
+1 | South Ferry | Van Cortlandt Park-242 St
+4 | Woodlawn | [415]
+2 | [222] | Wakefield-241 St
+5 | Eastchester-Dyre Av | Morris Park
+6X | Pelham Bay Park | Parkchester
+6 | Parkchester | Brooklyn Bridge-City Hall
+E | World Trade Center | Court Sq-23 St
+7 | Court Sq | Flushing-Main St
+7 | Flushing-Main St | Grand Central-42 St
+GS | Grand Central-42 St | Times Sq-42 St
+7 | Times Sq-42 St | 34 St-Hudson Yards
+L | 8 Av | Myrtle-Wyckoff Avs
+M | Myrtle-Wyckoff Avs | Middle Village-Metropolitan Av
+L | Halsey St | Canarsie-Rockaway Pkwy

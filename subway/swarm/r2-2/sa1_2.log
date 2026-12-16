@@ -1,0 +1,17 @@
+start +1 18:46:30 6
+it 1 best dit +1 14:07:30 end +1 17:00:30 miss 10
+it 2 best dit +1 14:07:30 end +1 17:00:30 miss 7
+it 3 best dit +1 10:50:00 end +1 13:49:30 miss 4
+it 13 best dit +1 09:37:00 end +1 12:30:00 miss 6
+it 22 best dit +1 10:21:00 end +1 13:18:30 miss 1
+it 24 best dit +1 09:16:00 end +1 12:06:00 miss 1
+it 288 best dit +1 03:20:00 end +1 06:41:30 miss 22
+it 382 best dit +1 02:19:00 end +1 06:41:30 miss 24
+it 390 best dit +1 02:40:00 end +1 06:41:30 miss 19
+it 439 best dit +1 01:01:30 end +1 06:41:30 miss 25
+it 620 best dit +1 01:01:30 end +1 06:41:30 miss 19
+it 5031 best dit 22:37:00 end +1 06:41:30 miss 28
+it 5170 best dit 23:26:30 end +1 06:41:30 miss 23
+it 9117 best dit +1 01:21:30 end +1 06:41:30 miss 15
+it 9235 best dit +1 01:21:30 end +1 06:41:30 miss 13
+BEST +1 06:41:30 elapsed +1 02:41:00 miss ['Harlem-148 St', '145 St', 'Woodlawn', '104 St', '111 St', 'Ozone Park-Lefferts Blvd', 'Jamaica-179 St', '169 St', 'Parsons Blvd', 'Sutphin Blvd', '72 St', '86 St', '96 St']

@@ -1,0 +1,22 @@
+loaded 475 stations, 16953 trips (2 days), 461618 connections in 414ms
+hand seed: 21:59:30 (first train 02:22:00), 47 legs kept
+greedy: 8 complete routes, best 21:59:30, median 21:59:30 (1s)
+  [   0s] worker 0 new best 21:47:00 (46 legs)
+  [  12s] worker 0 new best 21:46:30 (45 legs)
+annealing evals: 169527
+station-order seed decodes to 26:23:00
+  [   0s] perm worker 2 new best 26:22:30
+  [   1s] perm worker 2 new best 26:06:00
+  [   4s] perm worker 2 new best 26:05:00
+  [  12s] perm worker 2 new best 25:48:00
+  [  26s] perm worker 2 new best 25:36:30
+  [  41s] perm worker 2 new best 25:28:00
+  [ 116s] perm worker 1 new best 25:27:30
+  [ 118s] perm worker 1 new best 25:07:30
+  [ 129s] perm worker 1 new best 25:06:00
+  [ 134s] perm worker 0 new best 25:04:00
+  [ 141s] perm worker 2 new best 24:50:00
+perm annealing evals: ~784000
+
+BEST ROUTE: 24:50:00  (first train 03:02:00, last new station +1 03:52:00), 475/475 stations, ~36.8 km on foot
+wrote swarm/t7/polished.json

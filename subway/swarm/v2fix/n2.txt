@@ -1,0 +1,13 @@
+T0 22:26
+F | Jamaica-179 St | Coney Island-Stillwell Av
+Q | Coney Island-Stillwell Av | 96 St
+A | Inwood-207 St | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | Broad Channel
+H | Broad Channel | Rockaway Park-Beach 116 St
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Rockaway Blvd
+A | Rockaway Blvd | Ozone Park-Lefferts Blvd
+E | Jamaica-Van Wyck | Jamaica Center-York College
+J | Jamaica Center-York College | Myrtle Av
+M | Myrtle Av | Middle Village-Metropolitan Av
+M | Middle Village-Metropolitan Av | Queens Plaza

@@ -1,0 +1,37 @@
+start +1 18:46:30 6
+it 3 best dit +1 15:51:30 end +1 18:46:30 miss 3
+it 9 best dit +1 15:15:00 end +1 18:07:00 miss 5
+it 11 best dit +1 14:42:30 end +1 17:36:00 miss 5
+it 42 best dit +1 15:15:00 end +1 18:07:00 miss 2
+it 44 best dit +1 15:15:00 end +1 18:07:00 miss 1
+it 45 best dit +1 14:42:30 end +1 17:36:00 miss 0
+it 55 best dit +1 13:44:00 end +1 16:36:00 miss 0
+it 62 best dit +1 12:55:00 end +1 15:49:00 miss 3
+it 74 best dit +1 12:10:00 end +1 15:09:30 miss 3
+it 104 best dit +1 08:48:00 end +1 11:42:00 miss 14
+it 115 best dit +1 07:49:30 end +1 10:39:30 miss 14
+it 117 best dit +1 07:23:30 end +1 10:14:00 miss 14
+it 124 best dit +1 07:17:00 end +1 10:14:00 miss 14
+it 232 best dit +1 04:54:00 end +1 07:49:30 miss 21
+it 436 best dit +1 04:20:00 end +1 07:14:30 miss 21
+it 465 best dit +1 04:20:00 end +1 07:14:30 miss 20
+it 1545 best dit +1 02:19:00 end +1 06:41:30 miss 28
+it 2602 best dit +1 03:00:00 end +1 06:41:30 miss 23
+it 2606 best dit +1 01:21:30 end +1 06:41:30 miss 23
+it 2610 best dit +1 01:01:30 end +1 06:41:30 miss 23
+it 2689 best dit +1 01:01:30 end +1 06:41:30 miss 22
+it 3761 best dit +1 01:41:30 end +1 06:41:30 miss 19
+it 6400 best dit +1 02:19:00 end +1 06:41:30 miss 16
+it 6648 best dit +1 01:01:30 end +1 06:41:30 miss 21
+it 6675 best dit +1 01:41:30 end +1 06:41:30 miss 18
+it 6754 best dit +1 02:19:00 end +1 06:41:30 miss 15
+it 7115 best dit +1 01:21:30 end +1 06:41:30 miss 18
+it 7331 best dit +1 01:21:30 end +1 06:41:30 miss 16
+it 8915 best dit +1 02:19:00 end +1 06:41:30 miss 10
+it 9064 best dit +1 01:21:30 end +1 06:41:30 miss 11
+it 10107 best dit +1 02:19:00 end +1 06:41:30 miss 7
+it 11630 best dit +1 01:21:30 end +1 06:41:30 miss 10
+it 12631 best dit +1 01:41:30 end +1 06:41:30 miss 7
+it 14269 best dit +1 02:19:00 end +1 06:41:30 miss 4
+it 37048 best dit +1 02:19:00 end +1 06:41:30 miss 3
+BEST +1 06:41:30 elapsed +1 02:41:00 miss ['Harlem-148 St', '145 St', 'Woodlawn']

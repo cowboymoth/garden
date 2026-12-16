@@ -1,0 +1,47 @@
+T0 03:50
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | Inwood-207 St
+1 | [108] | [101]
+5 | [621] | [416]
+6 | [619] | [601]
+5 | [505] | [501]
+2 | [201] | [221]
+3 | [301] | [257]
+L | Canarsie-Rockaway Pkwy | 8 Av
+J | [M23] | [M18]
+5 | Eastchester-Dyre Av | Morris Park
+M | [M08] | [M01]
+J | [M11] | [J14]
+A | [A65] | [A60]
+J | [M23] | [M14]
+E | [G05] | [F06]
+L | 8 Av | Myrtle-Wyckoff Avs
+F | [F02] | [F01]
+A | [A06] | [H11]
+L | [L29] | [L28]
+R | [G13] | [G08]
+M | [M11] | [M06]
+4 | 125 St | 138 St-Grand Concourse
+GS | Times Sq-42 St | Grand Central-42 St
+7 | [726] | [723]
+7 | [723] | [720]
+3 | New Lots Av | Franklin Av-Medgar Evers College
+J | Broad St | Myrtle Av
+4 | Atlantic Av-Barclays Ctr | Borough Hall
+GS | [902] | [901]
+N | Atlantic Av-Barclays Ctr | Coney Island-Stillwell Av
+Q | [D43] | [D30]
+FS | [S01] | [S03]
+F | Kew Gardens-Union Tpke | Jamaica-179 St
+5 | [239] | [247]
+J | [G05] | [M23]
+Q | [D32] | [Q05]
+6 | [622] | [636]
+G | [G33] | [G30]
+L | [L21] | [L29]
+1 | South Ferry | 231 St
+D | Norwood-205 St | Coney Island-Stillwell Av
+7 | 74 St-Broadway | Flushing-Main St
+N | Queensboro Plaza | Astoria-Ditmars Blvd
+R | 59 St | Bay Ridge-95 St

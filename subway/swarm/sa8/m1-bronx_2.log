@@ -1,0 +1,11 @@
+loaded 475 stations, 16953 trips (2 days), 461618 connections in 1.131s
+hand seed: 21:59:30 (first train 02:22:00), 47 legs kept
+greedy: 8 complete routes, best 21:59:30, median 21:59:30 (3s)
+  [   0s] worker 0 new best 21:47:00 (47 legs)
+  [  37s] worker 0 new best 21:46:30 (44 legs)
+annealing evals: 77973
+station-order seed decodes to 26:23:00
+perm annealing evals: ~0
+
+BEST ROUTE: 26:23:00  (first train 03:02:00, last new station +1 05:25:00), 475/475 stations, ~34.8 km on foot
+wrote swarm/sa8/m1-bronx_2.json

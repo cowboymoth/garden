@@ -1,0 +1,18 @@
+loaded 475 stations, 16953 trips (2 days), 461618 connections in 522ms
+seed leg skipped (no such train): {A H01 H04}
+hand seed: 26:49:30 (first train 00:25:00), 45 legs kept
+greedy: 8 complete routes, best 26:49:30, median 26:49:30 (1s)
+  [   6s] worker 0 new best 26:29:30 (44 legs)
+  [   6s] worker 0 new best 26:09:30 (40 legs)
+  [  13s] worker 0 new best 26:01:30 (40 legs)
+  [  13s] worker 0 new best 25:56:00 (33 legs)
+  [  19s] worker 0 new best 25:54:00 (34 legs)
+  [  27s] worker 0 new best 25:50:00 (33 legs)
+  [  27s] worker 0 new best 25:30:00 (32 legs)
+annealing evals: 78777
+station-order seed decodes to 28:50:00
+  [   0s] perm worker 0 new best 28:27:30
+perm annealing evals: ~0
+
+BEST ROUTE: 28:27:30  (first train 00:25:00, last new station +1 04:52:30), 475/475 stations, ~33.6 km on foot
+wrote p_revS_0010.json

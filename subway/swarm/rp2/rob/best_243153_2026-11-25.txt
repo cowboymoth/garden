@@ -1,0 +1,15 @@
+walk overrides: 50
+loaded 472 stations, 13811 trips (2 days), 366226 connections in 1.477s
+pool [] | modes [resolve] | H=1500 lag=240 margin=300 tight=75 M=8 ms=1000 ride=300
+CAL 2026-11-25 05:33:35 forecast gain 1436s realized gain -25901s (old +1 04:56:00 new +1 12:07:41)
+CAL 2026-11-25 11:27:29 forecast gain 14042s realized gain -9323s (old +1 12:19:57 new +1 14:55:20)
+CAL 2026-11-25 12:08:06 forecast gain 25930s realized gain 22083s (old +1 14:55:20 new +1 08:47:17)
+CAL 2026-11-25 12:49:33 forecast gain 1362s realized gain -3970s (old +1 08:47:17 new +1 09:53:27)
+CAL 2026-11-25 12:52:56 forecast gain 320s realized gain -1737s (old +1 09:53:27 new +1 10:22:24)
+CAL 2026-11-25 13:26:20 forecast gain 3901s realized gain 4032s (old +1 10:22:24 new +1 09:15:12)
+CAL 2026-11-25 13:33:57 forecast gain 7511s realized gain -1146s (old +1 09:15:12 new +1 09:34:18)
+CAL 2026-11-25 14:07:21 forecast gain 890s realized gain 3690s (old +1 09:34:18 new +1 08:32:48)
+CAL 2026-11-25 14:18:01 forecast gain 1809s realized gain -1092s (old +1 08:32:48 new +1 08:51:00)
+CAL 2026-11-25 15:14:50 forecast gain 1438s realized gain -7001s (old +1 08:51:00 new +1 10:47:41)
+CAL 2026-11-25 15:17:57 forecast gain 8442s realized gain 15099s (old +1 10:47:41 new +1 06:36:02)
+DAY 2026-11-25 rigid 25:54:37 | rigidX 25:51:35 | resolve 27:31:37 (checks 115 solves 12 adopt 11 alight 4, 101s, leak 0) gains forecast 1118m realized -88m leak=0

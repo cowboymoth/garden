@@ -1,0 +1,62 @@
+loaded 475 stations, 16953 trips (2 days), 461618 connections in 438ms
+greedy: 119 complete routes, best 32:05:30, median 36:49:00 (1s)
+annealing evals: 0
+station-order seed decodes to 35:00:00
+  [   0s] perm worker 0 new best 34:31:30
+  [   0s] perm worker 1 new best 34:16:00
+  [   0s] perm worker 1 new best 34:10:30
+  [   0s] perm worker 1 new best 34:04:00
+  [   0s] perm worker 1 new best 33:34:00
+  [   0s] perm worker 1 new best 33:29:30
+  [   0s] perm worker 1 new best 32:50:00
+  [   0s] perm worker 1 new best 32:48:30
+  [   0s] perm worker 1 new best 32:35:00
+  [   3s] perm worker 1 new best 32:11:30
+  [   3s] perm worker 1 new best 31:55:30
+  [   4s] perm worker 1 new best 31:50:30
+  [   5s] perm worker 1 new best 31:47:00
+  [   5s] perm worker 1 new best 31:44:30
+  [   5s] perm worker 1 new best 31:41:00
+  [   7s] perm worker 2 new best 31:32:00
+  [   7s] perm worker 2 new best 30:59:00
+  [  10s] perm worker 1 new best 30:44:00
+  [  10s] perm worker 2 new best 30:38:30
+  [  10s] perm worker 1 new best 30:35:00
+  [  10s] perm worker 1 new best 30:19:00
+  [  11s] perm worker 1 new best 30:18:30
+  [  11s] perm worker 0 new best 30:12:00
+  [  11s] perm worker 0 new best 30:03:00
+  [  13s] perm worker 2 new best 29:54:30
+  [  16s] perm worker 0 new best 29:49:00
+  [  16s] perm worker 0 new best 29:48:30
+  [  26s] perm worker 0 new best 29:43:30
+  [  27s] perm worker 0 new best 29:40:00
+  [  28s] perm worker 0 new best 29:36:30
+  [  52s] perm worker 2 new best 29:24:00
+  [  52s] perm worker 2 new best 29:18:30
+  [  52s] perm worker 2 new best 29:15:00
+  [  53s] perm worker 0 new best 29:12:00
+  [  76s] perm worker 0 new best 29:11:00
+  [  76s] perm worker 0 new best 29:02:00
+  [ 133s] perm worker 1 new best 28:58:30
+  [ 134s] perm worker 1 new best 28:57:30
+  [ 164s] perm worker 2 new best 28:46:00
+  [ 165s] perm worker 2 new best 28:45:30
+  [ 165s] perm worker 2 new best 28:44:30
+  [ 200s] perm worker 1 new best 28:41:00
+  [ 200s] perm worker 1 new best 28:36:00
+  [ 205s] perm worker 1 new best 28:34:00
+  [ 205s] perm worker 1 new best 28:33:00
+  [ 205s] perm worker 1 new best 28:26:30
+  [ 238s] perm worker 0 new best 28:05:30
+  [ 409s] perm worker 2 new best 27:53:30
+  [ 410s] perm worker 2 new best 27:47:00
+  [ 671s] perm worker 1 new best 27:43:30
+  [ 672s] perm worker 1 new best 27:37:00
+  [ 675s] perm worker 1 new best 27:31:00
+  [ 860s] perm worker 0 new best 27:22:00
+perm annealing evals: ~1016000
+
+BEST ROUTE: 27:22:00  (first train 04:38:00, last new station +1 08:00:00), 475/475 stations, ~32.4 km on foot
+wrote tob/plan_t4.json
+DONE

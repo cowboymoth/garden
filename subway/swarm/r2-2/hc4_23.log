@@ -1,0 +1,7 @@
+start +1 04:29:30 0 121950.0
+it 169 end +1 04:29:30 miss 0 key 121852
+it 506 end +1 04:29:30 miss 0 key 121800
+it 4197 end +1 04:29:30 miss 0 key 121785
+it 4700 end +1 04:29:30 miss 0 key 121710
+it 9275 end +1 04:29:30 miss 0 key 121680
+done 121680.0 [15000, 0]

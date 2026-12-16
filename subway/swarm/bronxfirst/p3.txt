@@ -1,0 +1,14 @@
+T0 00:00
+2 | Wakefield-241 St | Flatbush Av-Brooklyn College
+Q | Newkirk Plaza | Coney Island-Stillwell Av
+N | Coney Island-Stillwell Av | Astoria-Ditmars Blvd
+E | Queens Plaza | Jamaica Center-York College
+J | Jamaica Center-York College | Broad St
+1 | South Ferry | Van Cortlandt Park-242 St
+D | Norwood-205 St | Bedford Park Blvd
+B | Bedford Park Blvd | [D13]
+3 | [302] | Harlem-148 St
+4 | 138 St-Grand Concourse | Woodlawn
+5 | Eastchester-Dyre Av | Morris Park
+6X | Pelham Bay Park | Parkchester
+6 | Parkchester | Brooklyn Bridge-City Hall

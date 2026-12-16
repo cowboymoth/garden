@@ -1,0 +1,1 @@
+{"T0": 83400, "Legs": [{"Route": "N", "From": "R01", "To": "R41"}, {"Route": "R", "From": "R41", "To": "R45"}, {"Route": "R", "From": "R45", "To": "R36"}, {"Route": "D", "From": "R36", "To": "B23"}, {"Route": "N", "From": "N10", "To": "N02"}]}

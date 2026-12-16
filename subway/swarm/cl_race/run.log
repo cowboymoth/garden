@@ -1,0 +1,13 @@
+RSA start: fit 24 days | under 0 | good 25:02:09 | p25 25:10:05 | median 25:31:27 | best 24:19:47
+           val 11 days | under 0 | good 24:45:35 | p25 24:15:20 | median 26:13:20 | best 23:36:19
+22:31:44 NEW BEST (fit good 24:38:48 p25 24:37:59 best 23:59:15) | VAL under 0 good 24:35:11 p25 23:57:00 median 26:49:52 best 23:36:17 | legs 47 start 2:49:00 -> swarm/cl_race/rsa_val235700.legs
+22:31:44 NEW BEST (fit good 24:38:48 p25 24:37:59 best 23:59:15) | VAL under 0 good 24:35:11 p25 23:57:00 median 27:01:45 best 23:36:17 | legs 47 start 2:49:00 -> swarm/cl_race/rsa_val235700.legs
+22:31:52 raced-out 80 kicks 0 tried 200 (22.8/s) accepted 93 | current good 24:42:22 | fit best good 24:38:08 p25 24:37:59 | val best good 24:35:11 p25 23:57:00
+22:32:02 raced-out 174 kicks 0 tried 400 (22.1/s) accepted 182 | current good 24:31:11 | fit best good 24:27:04 p25 24:30:05 | val best good 24:35:11 p25 23:57:00
+22:32:32 raced-out 465 kicks 0 tried 1000 (20.6/s) accepted 453 | current good 24:31:11 | fit best good 24:27:04 p25 24:30:05 | val best good 24:35:11 p25 23:57:00
+22:32:40 raced-out 558 kicks 0 tried 1200 (21.1/s) accepted 549 | current good 24:28:21 | fit best good 24:28:21 p25 24:16:32 | val best good 24:35:11 p25 23:57:00
+22:32:48 raced-out 655 kicks 0 tried 1400 (21.8/s) accepted 641 | current good 24:22:31 | fit best good 24:22:31 p25 24:16:32 | val best good 24:35:11 p25 23:57:00
+22:32:56 raced-out 742 kicks 0 tried 1600 (22.2/s) accepted 739 | current good 24:15:25 | fit best good 24:22:31 p25 24:16:32 | val best good 24:35:11 p25 23:57:00
+22:33:03 raced-out 836 kicks 0 tried 1800 (22.6/s) accepted 831 | current good 24:10:35 | fit best good 24:10:35 p25 24:10:28 | val best good 24:35:11 p25 23:57:00
+22:33:11 raced-out 919 kicks 0 tried 2000 (22.8/s) accepted 927 | current good 24:10:35 | fit best good 24:10:35 p25 24:10:28 | val best good 24:35:11 p25 23:57:00
+RSA done: tried 2319 | best under 0 | p25 24:10:28 | median 25:14:29 | best day 23:03:12

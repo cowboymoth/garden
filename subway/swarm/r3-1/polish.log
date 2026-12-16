@@ -1,0 +1,21 @@
+loaded 475 stations, 16953 trips (2 days), 461618 connections in 473ms
+hand seed: 23:46:30 (first train 03:40:30), 37 legs kept
+greedy: 8 complete routes, best 23:46:30, median 23:46:30 (1s)
+  [  10s] worker 1 new best 23:45:00 (31 legs)
+annealing evals: 63949
+unreachable Grand Central-42 St from 96 St 23:53:00 nvis 377
+station-order seed decodes to 298261:37:04
+  [   0s] perm worker 1 new best 31:57:00
+  [   0s] perm worker 1 new best 29:14:00
+  [   6s] perm worker 1 new best 29:13:00
+  [   8s] perm worker 0 new best 29:10:00
+  [   8s] perm worker 0 new best 29:05:00
+  [   9s] perm worker 0 new best 29:04:00
+  [  24s] perm worker 0 new best 28:59:00
+  [  30s] perm worker 0 new best 28:44:00
+  [  31s] perm worker 0 new best 28:42:30
+  [  32s] perm worker 0 new best 28:12:30
+perm annealing evals: ~84000
+
+BEST ROUTE: 28:12:30  (first train 03:49:30, last new station +1 08:02:00), 475/475 stations, ~21.6 km on foot
+wrote swarm/r3-1/polished.json

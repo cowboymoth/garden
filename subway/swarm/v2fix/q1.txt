@@ -1,0 +1,19 @@
+T0 00:50
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | Rockaway Blvd
+A | Rockaway Blvd | Ozone Park-Lefferts Blvd
+A | Rockaway Blvd | Inwood-207 St
+1 | 215 St | Van Cortlandt Park-242 St
+D | Norwood-205 St | Coney Island-Stillwell Av
+W | 86 St | Astoria-Ditmars Blvd
+N | Astoria-Ditmars Blvd | Queensboro Plaza
+7X | Queensboro Plaza | Flushing-Main St
+7 | Flushing-Main St | 34 St-Hudson Yards
+GS | Times Sq-42 St | Grand Central-42 St
+E | Lexington Av/53 St | Jamaica Center-York College
+J | Jamaica Center-York College | Myrtle Av
+M | Myrtle Av | Middle Village-Metropolitan Av
+M | Middle Village-Metropolitan Av | Forest Hills-71 Av
+F | Forest Hills-71 Av | Jamaica-179 St
+F | Jamaica-179 St | Coney Island-Stillwell Av

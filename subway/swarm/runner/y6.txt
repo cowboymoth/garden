@@ -1,0 +1,12 @@
+T0 04:50
+N | Coney Island-Stillwell Av | Astoria-Ditmars Blvd
+7 | [718] | Flushing-Main St
+7X | Flushing-Main St | [718]
+R | Queens Plaza | Forest Hills-71 Av
+F | Forest Hills-71 Av | Jamaica-179 St
+J | Jamaica Center-York College | Broad St
+3 | Wall St | New Lots Av
+L | Livonia Av | Canarsie-Rockaway Pkwy
+L | Canarsie-Rockaway Pkwy | 8 Av
+F | [D19] | Coney Island-Stillwell Av
+Q | Coney Island-Stillwell Av | 96 St

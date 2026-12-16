@@ -1,0 +1,21 @@
+start 7 29:05:00
+it 5 miss 5 end 28:45:00 score 29:05:00
+it 30 miss 7 end 28:05:00 score 28:33:00
+it 46 miss 6 end 28:05:00 score 28:29:00
+it 49 miss 9 end 27:45:00 score 28:21:00
+it 70 miss 6 end 27:45:00 score 28:09:00
+it 148 miss 1 end 27:25:00 score 27:29:00
+it 156 miss 2 end 27:05:00 score 27:13:00
+it 182 miss 2 end 26:45:00 score 26:53:00
+it 415 miss 1 end 26:25:00 score 26:29:00
+it 900 miss 0 end 26:25:00 score 26:25:00
+it 3644 miss 4 end 26:05:00 score 26:21:00
+it 4075 miss 3 end 26:05:00 score 26:17:00
+it 5270 miss 3 end 25:25:00 score 25:37:00
+it 5306 miss 3 end 25:05:00 score 25:17:00
+it 5649 miss 2 end 25:05:00 score 25:13:00
+it 132952 miss 3 end 24:49:00 score 25:01:00
+it 153726 miss 2 end 24:49:00 score 24:57:00
+it 223223 miss 8 end 24:21:30 score 24:53:30
+it 223304 miss 7 end 24:21:30 score 24:49:30
+DONE 509293 7 24:21:30

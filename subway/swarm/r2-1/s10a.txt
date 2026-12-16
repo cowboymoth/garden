@@ -1,0 +1,44 @@
+T0 03:50
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | Rockaway Blvd
+A | Rockaway Blvd | Ozone Park-Lefferts Blvd
+A | Ozone Park-Lefferts Blvd | Euclid Av
+C | Euclid Av | 168 St
+A | 168 St | Inwood-207 St
+1 | 207 St | Van Cortlandt Park-242 St
+1 | Van Cortlandt Park-242 St | South Ferry
+J | Broad St | 121 St
+E | Jamaica-Van Wyck | Jamaica Center-York College
+F | Jamaica-179 St | Forest Hills-71 Av
+M | Forest Hills-71 Av | Middle Village-Metropolitan Av
+M | Middle Village-Metropolitan Av | Myrtle-Wyckoff Avs
+L | Myrtle-Wyckoff Avs | Canarsie-Rockaway Pkwy
+3 | New Lots Av | Franklin Av-Medgar Evers College
+FS | Botanic Garden | Franklin Av
+FS | Franklin Av | Prospect Park
+Q | Prospect Park | Coney Island-Stillwell Av
+N | Coney Island-Stillwell Av | Atlantic Av-Barclays Ctr
+G | Fulton St | Court Sq
+7 | Court Sq | 34 St-Hudson Yards
+7 | 34 St-Hudson Yards | Times Sq-42 St
+GS | Times Sq-42 St | Grand Central-42 St
+6 | Grand Central-42 St | 125 St
+6 | 125 St | 96 St
+Q | 96 St | 14 St-Union Sq
+L | 14 St-Union Sq | 8 Av
+E | 14 St | World Trade Center
+5 | Fulton St | Flatbush Av-Brooklyn College
+2 | Flatbush Av-Brooklyn College | 135 St
+3 | 135 St | Harlem-148 St
+2 | [222] | Wakefield-241 St
+5 | Eastchester-Dyre Av | Morris Park
+6 | Pelham Bay Park | 125 St
+4 | 125 St | Woodlawn
+D | Norwood-205 St | Coney Island-Stillwell Av
+F | Coney Island-Stillwell Av | Jackson Hts-Roosevelt Av
+7 | 74 St-Broadway | Flushing-Main St
+7 | Flushing-Main St | Queensboro Plaza
+N | Queensboro Plaza | Astoria-Ditmars Blvd
+N | Astoria-Ditmars Blvd | 59 St
+R | 59 St | Bay Ridge-95 St

@@ -1,0 +1,24 @@
+walk overrides: 50
+loaded 472 stations, 16284 trips (2 days), 429372 connections in 16.499s
+pool [2026-09-04 2026-09-10 2026-09-25 2026-10-06 2026-10-13 2026-10-16 2026-11-02 2026-11-16 2026-11-19 2026-11-24 2026-12-07 2026-12-10] | modes [patched switch polish] | H=1500 lag=240 margin=300 tight=75 M=8 ms=1000 ride=300
+switch point leg 41 (lag weight 592 min): 10 candidates, 1 kept [mean -263s]
+switch point leg 2 (lag weight 98 min): 8 candidates, 2 kept [mean -263s] [mean -263s]
+switch point leg 37 (lag weight 87 min): 10 candidates, 2 kept [mean -263s] [mean -263s]
+switch point leg 40 (lag weight 83 min): 10 candidates, 1 kept [mean -263s]
+switch point leg 38 (lag weight 79 min): 10 candidates, 2 kept [mean -263s] [mean -263s]
+switch point leg 1 (lag weight 71 min): 9 candidates, 3 kept [mean -263s] [mean -263s] [mean -263s]
+switch point leg 15 (lag weight 66 min): 11 candidates, 3 kept [mean -263s] [mean -263s] [mean -263s]
+switch point leg 27 (lag weight 64 min): 15 candidates, 3 kept [mean -263s] [mean -263s] [mean -263s]
+polish: block at leg 1 adopted, fit-day mean 24:48:30
+polish: fit-day mean 24:52:53 -> 24:48:30
+DAY 2026-09-09 rigid 28:55:54 | rigidX 29:38:45 | patched 29:30:50 (greedy 0 planned 46 alt 0 same 42, 1s, leak 0) | switch 29:30:50 (greedy 0 planned 46 alt 0 same 41, 0s, leak 0) | polish 28:55:54 leak=0
+DAY 2026-09-21 rigid 27:25:10 | rigidX 28:46:23 | patched 28:53:30 (greedy 1 planned 45 alt 0 same 42, 0s, leak 0) | switch 28:53:30 (greedy 1 planned 44 alt 1 same 41, 0s, leak 0) | polish 27:25:10 leak=0
+DAY 2026-10-05 rigid 26:13:27 | rigidX 26:53:27 | patched 26:02:57 (greedy 1 planned 45 alt 0 same 43, 0s, leak 0) | switch 26:02:57 (greedy 1 planned 45 alt 0 same 43, 0s, leak 0) | polish 26:13:27 leak=0
+DAY 2026-10-09 rigid 23:42:29 | rigidX 24:00:19 | patched 24:00:19 (greedy 0 planned 46 alt 0 same 45, 0s, leak 0) | switch 24:00:19 (greedy 0 planned 46 alt 0 same 45, 0s, leak 0) | polish 23:42:29 leak=0
+DAY 2026-10-15 rigid 28:04:23 | rigidX 26:38:25 | patched 25:39:43 (greedy 0 planned 46 alt 0 same 44, 0s, leak 0) | switch 25:39:43 (greedy 0 planned 46 alt 0 same 43, 0s, leak 0) | polish 28:04:23 leak=0
+DAY 2026-10-30 rigid 23:17:31 | rigidX 23:57:00 | patched 23:17:31 (greedy 2 planned 44 alt 0 same 42, 0s, leak 0) | switch 23:17:31 (greedy 2 planned 44 alt 0 same 41, 0s, leak 0) | polish 23:17:31 leak=0
+DAY 2026-11-09 rigid 24:53:50 | rigidX 23:55:20 | patched 23:55:20 (greedy 1 planned 45 alt 0 same 44, 0s, leak 0) | switch 23:55:20 (greedy 1 planned 45 alt 0 same 44, 0s, leak 0) | polish 24:53:50 leak=0
+DAY 2026-11-18 rigid 24:11:56 | rigidX 24:36:01 | patched 24:11:56 (greedy 1 planned 45 alt 0 same 44, 0s, leak 0) | switch 24:11:56 (greedy 1 planned 45 alt 0 same 44, 0s, leak 0) | polish 24:11:56 leak=0
+DAY 2026-11-23 rigid 32:13:47 | rigidX 28:36:42 | patched 28:06:17 (greedy 0 planned 46 alt 0 same 44, 0s, leak 0) | switch 28:06:17 (greedy 0 planned 46 alt 0 same 44, 0s, leak 0) | polish 32:13:47 leak=0
+DAY 2026-11-30 rigid 30:47:14 | rigidX 29:42:20 | patched 27:01:05 (greedy 2 planned 44 alt 0 same 40, 0s, leak 0) | switch 27:01:05 (greedy 2 planned 44 alt 0 same 38, 0s, leak 0) | polish 30:47:14 leak=0
+DAY 2026-12-09 rigid 24:00:07 | rigidX 23:36:17 | patched 23:36:17 (greedy 0 planned 46 alt 0 same 45, 0s, leak 0) | switch 23:36:17 (greedy 0 planned 46 alt 0 same 44, 0s, leak 0) | polish 24:39:20 leak=0

@@ -1,0 +1,34 @@
+T0 01:10
+F | Jamaica-179 St | Coney Island-Stillwell Av
+D | Coney Island-Stillwell Av | Norwood-205 St
+4 | Woodlawn | [415]
+2 | [222] | Wakefield-241 St
+5 | Eastchester-Dyre Av | Morris Park
+6X | Pelham Bay Park | Parkchester
+6 | Parkchester | Brooklyn Bridge-City Hall
+# middle
+5 | Brooklyn Bridge-City Hall | Flatbush Av-Brooklyn College
+Q | Newkirk Plaza | Coney Island-Stillwell Av
+N | Coney Island-Stillwell Av | 8 Av
+R | Bay Ridge-95 St | Lexington Av/59 St
+N | Lexington Av/59 St | Astoria-Ditmars Blvd
+N | Astoria-Ditmars Blvd | Queensboro Plaza
+7 | Queensboro Plaza | Flushing-Main St
+7 | Flushing-Main St | Court Sq
+G | Court Sq | Metropolitan Av
+L | Lorimer St | Myrtle-Wyckoff Avs
+M | Myrtle-Wyckoff Avs | Middle Village-Metropolitan Av
+M | Middle Village-Metropolitan Av | Myrtle-Wyckoff Avs
+L | Myrtle-Wyckoff Avs | Broadway Junction
+J | Broadway Junction | Jamaica Center-York College
+E | Jamaica Center-York College | World Trade Center
+# tail
+1 | WTC Cortlandt | Van Cortlandt Park-242 St
+1 | Van Cortlandt Park-242 St | 215 St
+A | Inwood-207 St | 168 St
+C | 168 St | Euclid Av
+A | Euclid Av | Ozone Park-Lefferts Blvd
+A | Rockaway Blvd | Broad Channel
+H | Broad Channel | Rockaway Park-Beach 116 St
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Far Rockaway-Mott Av

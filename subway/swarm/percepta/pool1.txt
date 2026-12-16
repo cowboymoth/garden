@@ -1,0 +1,20 @@
+5 | Franklin Av-Medgar Evers College | Flatbush Av-Brooklyn College
+2 | Flatbush Av-Brooklyn College | Franklin Av-Medgar Evers College
+FS | Botanic Garden | Franklin Av
+FS | Franklin Av | Prospect Park
+FS | Prospect Park | Franklin Av
+6 | 125 St | 96 St
+6 | 96 St | 125 St
+A | Ozone Park-Lefferts Blvd | Rockaway Blvd
+A | Rockaway Blvd | Ozone Park-Lefferts Blvd
+F | Kew Gardens-Union Tpke | Jamaica-179 St
+F | Jamaica-179 St | Kew Gardens-Union Tpke
+F | Jamaica-179 St | Forest Hills-71 Av
+F | Jay St-MetroTech | Broadway-Lafayette St
+F | Broadway-Lafayette St | Jay St-MetroTech
+R | Forest Hills-71 Av | Jackson Hts-Roosevelt Av
+E | Jamaica Center-York College | Kew Gardens-Union Tpke
+4 | Bowling Green | [423]
+5 | [423] | Flatbush Av-Brooklyn College
+4 | [423] | Bowling Green
+J | Broad St | Jamaica Center-York College

@@ -1,0 +1,35 @@
+RSA start: fit 44 days | under 3 | good 22:55:25 | p25 22:58:47 | median 24:40:30 | best 20:53:42
+           val 30 days | under 1 | good 22:48:10 | p25 22:57:09 | median 24:34:05 | best 21:11:37
+01:43:56 NEW BEST (fit good 22:47:05 p25 22:56:17 best 20:53:42) | VAL under 1 good 22:46:29 p25 22:57:09 median 24:34:05 best 21:11:37 | legs 53 start 2:20:00 -> swarm/cv2_2/rsa_val225709.legs
+01:44:04 lns 0 raced-out 98 kicks 0 tried 200 (19.2/s) accepted 77 | current good 22:14:02 | fit best good 22:14:02 p25 22:01:26 | val best good 22:46:29 p25 22:57:09
+01:44:14 lns 0 raced-out 188 kicks 0 tried 400 (19.2/s) accepted 167 | current good 22:16:54 | fit best good 22:14:02 p25 22:01:26 | val best good 22:46:29 p25 22:57:09
+01:44:25 lns 0 raced-out 284 kicks 0 tried 600 (18.9/s) accepted 255 | current good 22:20:29 | fit best good 22:23:28 p25 22:01:35 | val best good 22:46:29 p25 22:57:09
+01:44:37 lns 0 raced-out 370 kicks 0 tried 800 (18.5/s) accepted 350 | current good 22:20:29 | fit best good 22:20:29 p25 22:01:35 | val best good 22:46:29 p25 22:57:09
+01:44:46 lns 0 raced-out 477 kicks 0 tried 1000 (18.9/s) accepted 420 | current good 22:20:45 | fit best good 22:20:29 p25 22:01:35 | val best good 22:46:29 p25 22:57:09
+01:44:58 lns 0 raced-out 565 kicks 0 tried 1200 (18.6/s) accepted 516 | current good 22:20:45 | fit best good 22:20:29 p25 22:01:35 | val best good 22:46:29 p25 22:57:09
+01:45:11 lns 0 raced-out 635 kicks 0 tried 1400 (18.0/s) accepted 628 | current good 22:20:29 | fit best good 22:20:29 p25 22:01:35 | val best good 22:46:29 p25 22:57:09
+01:45:24 lns 0 raced-out 712 kicks 0 tried 1600 (17.7/s) accepted 733 | current good 22:20:29 | fit best good 22:20:29 p25 22:01:35 | val best good 22:46:29 p25 22:57:09
+01:45:47 lns 0 raced-out 879 kicks 0 tried 2000 (17.6/s) accepted 926 | current good 22:20:29 | fit best good 22:20:29 p25 22:01:35 | val best good 22:46:29 p25 22:57:09
+01:46:23 lns 0 raced-out 1038 kicks 1 tried 2400 (16.0/s) accepted 1132 | current good 26:04:55 | fit best good 22:20:29 p25 22:01:35 | val best good 22:46:29 p25 22:57:09
+01:46:47 lns 0 raced-out 1101 kicks 1 tried 2600 (14.9/s) accepted 1242 | current good 26:03:36 | fit best good 22:20:29 p25 22:01:35 | val best good 22:46:29 p25 22:57:09
+01:47:12 lns 0 raced-out 1172 kicks 1 tried 2800 (14.1/s) accepted 1350 | current good 25:58:10 | fit best good 22:20:29 p25 22:01:35 | val best good 22:46:29 p25 22:57:09
+01:47:42 lns 0 raced-out 1351 kicks 2 tried 3200 (14.0/s) accepted 1530 | current good 22:19:34 | fit best good 22:20:29 p25 22:01:35 | val best good 22:46:29 p25 22:57:09
+01:47:58 lns 0 raced-out 1427 kicks 2 tried 3400 (13.9/s) accepted 1633 | current good 22:19:34 | fit best good 22:20:29 p25 22:01:35 | val best good 22:46:29 p25 22:57:09
+01:48:13 lns 0 raced-out 1503 kicks 2 tried 3600 (13.8/s) accepted 1738 | current good 22:19:34 | fit best good 22:20:29 p25 22:01:35 | val best good 22:46:29 p25 22:57:09
+01:49:21 lns 0 raced-out 1815 kicks 3 tried 4400 (13.4/s) accepted 2152 | current good 26:06:58 | fit best good 22:20:29 p25 22:01:35 | val best good 22:46:29 p25 22:57:09
+01:49:40 lns 0 raced-out 1904 kicks 3 tried 4600 (13.3/s) accepted 2239 | current good 26:06:37 | fit best good 22:20:29 p25 22:01:35 | val best good 22:46:29 p25 22:57:09
+01:50:22 lns 0 raced-out 2066 kicks 3 tried 5000 (12.8/s) accepted 2437 | current good 25:50:41 | fit best good 22:20:29 p25 22:01:35 | val best good 22:46:29 p25 22:57:09
+01:50:38 lns 0 raced-out 2152 kicks 4 tried 5200 (12.9/s) accepted 2532 | current good 23:07:22 | fit best good 22:20:29 p25 22:01:35 | val best good 22:46:29 p25 22:57:09
+01:51:04 lns 0 raced-out 2331 kicks 4 tried 5600 (13.0/s) accepted 2713 | current good 23:02:20 | fit best good 22:20:29 p25 22:01:35 | val best good 22:46:29 p25 22:57:09
+01:51:49 lns 0 raced-out 2558 kicks 4 tried 6200 (13.0/s) accepted 3020 | current good 23:02:53 | fit best good 22:20:29 p25 22:01:35 | val best good 22:46:29 p25 22:57:09
+01:52:13 lns 0 raced-out 2743 kicks 5 tried 6600 (13.2/s) accepted 3190 | current good 22:21:56 | fit best good 22:20:29 p25 22:01:35 | val best good 22:46:29 p25 22:57:09
+01:52:27 lns 0 raced-out 2818 kicks 5 tried 6800 (13.2/s) accepted 3297 | current good 22:21:56 | fit best good 22:20:29 p25 22:01:35 | val best good 22:46:29 p25 22:57:09
+01:52:54 lns 0 raced-out 2975 kicks 5 tried 7200 (13.3/s) accepted 3495 | current good 22:20:05 | fit best good 22:20:05 p25 22:21:10 | val best good 22:46:29 p25 22:57:09
+01:53:19 lns 0 raced-out 3133 kicks 5 tried 7600 (13.4/s) accepted 3702 | current good 22:20:05 | fit best good 22:20:05 p25 22:21:10 | val best good 22:46:29 p25 22:57:09
+01:53:35 lns 0 raced-out 3214 kicks 5 tried 7800 (13.4/s) accepted 3803 | current good 22:20:05 | fit best good 22:20:05 p25 22:21:10 | val best good 22:46:29 p25 22:57:09
+01:54:01 lns 0 raced-out 3388 kicks 5 tried 8200 (13.5/s) accepted 3993 | current good 22:20:05 | fit best good 22:20:05 p25 22:21:10 | val best good 22:46:29 p25 22:57:09
+01:54:14 lns 0 raced-out 3469 kicks 5 tried 8400 (13.5/s) accepted 4095 | current good 22:21:09 | fit best good 22:20:05 p25 22:21:10 | val best good 22:46:29 p25 22:57:09
+01:55:16 lns 0 raced-out 3704 kicks 6 tried 9000 (13.2/s) accepted 4387 | current good 25:56:49 | fit best good 22:20:05 p25 22:21:10 | val best good 22:46:29 p25 22:57:09
+01:55:58 lns 0 raced-out 3857 kicks 7 tried 9400 (13.0/s) accepted 4582 | current good 27:04:32 | fit best good 22:20:05 p25 22:21:10 | val best good 22:46:29 p25 22:57:09
+01:57:57 lns 0 raced-out 4474 kicks 8 tried 11000 (13.0/s) accepted 5376 | current good 22:16:06 | fit best good 22:14:32 p25 22:03:27 | val best good 22:46:29 p25 22:57:09
+01:58:10 lns 0 raced-out 4553 kicks 8 tried 11200 (13.1/s) accepted 5472 | current good 22:16:06 | fit best good 22:14:32 p25 22:03:27 | val best good 22:46:29 p25 22:57:09

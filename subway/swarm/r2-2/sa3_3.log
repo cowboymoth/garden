@@ -1,0 +1,15 @@
+start +1 09:09:00 18
+it 0 best dit +1 04:38:30 end +1 07:14:30 miss 7
+it 5 best dit +1 03:00:00 end +1 05:49:30 miss 8
+it 1216 best dit +1 03:20:00 end +1 06:09:30 miss 5
+it 3354 best dit +1 02:01:30 end +1 04:49:30 miss 8
+it 5671 best dit +1 02:40:00 end +1 05:29:30 miss 6
+it 6788 best dit +1 03:40:00 end +1 06:29:00 miss 3
+it 8662 best dit +1 02:40:00 end +1 05:29:30 miss 5
+it 8823 best dit +1 02:19:00 end +1 05:09:30 miss 5
+it 9077 best dit +1 03:20:00 end +1 06:09:30 miss 2
+it 9089 best dit +1 03:00:00 end +1 05:49:30 miss 2
+it 9537 best dit +1 02:40:00 end +1 05:29:30 miss 2
+it 11555 best dit +1 03:20:00 end +1 06:09:30 miss 0
+it 11946 best dit +1 02:19:00 end +1 05:09:30 miss 2
+BEST +1 05:09:30 elapsed +1 01:09:00 miss ['Harlem-148 St', '145 St']

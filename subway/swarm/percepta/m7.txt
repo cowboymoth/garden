@@ -1,0 +1,8 @@
+T0 03:50
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | 168 St
+1 | 168 St-Washington Hts | Van Cortlandt Park-242 St
+D | Norwood-205 St | Bedford Park Blvd
+B | Bedford Park Blvd | Prospect Park
+Q | Prospect Park | Coney Island-Stillwell Av

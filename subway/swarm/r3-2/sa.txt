@@ -1,0 +1,6 @@
+T0 03:35
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Rockaway Blvd
+A | Rockaway Blvd | Ozone Park-Lefferts Blvd
+J | 111 St | Broad St
+N | Whitehall St-South Ferry | Astoria-Ditmars Blvd

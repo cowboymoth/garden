@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fast runner beats the record</title>
+<meta name="claude:search" content="An animated subway map racing two runners over the same all-stations New York subway route on one recorded day, one running 7 mph and one much faster. Play, pause, scrub and change speed to watch the gap open, then see a chart of the lead over the day and the evening moment that decides it. Night transit-map look with line colours.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1117);--ink:light-dark(#121417,#e9edf2);--dim:light-dark(#5b6470,#98a2ae);--line:light-dark(#e3e7ec,#232a33);--panel:light-dark(#f3f5f8,#151b23);--fast:light-dark(#0039a6,#5b8cff);--slow:light-dark(#808183,#9aa0a6);--mo:#ee352e;--map:light-dark(#f7f8fa,#0a0e14)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Archivo,Inter,sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(30px,5vw,48px);font-weight:700}h2{font-size:clamp(22px,3vw,30px);font-weight:700;margin-bottom:10px}
+.w{max-width:1240px;margin:0 auto;padding:0 18px}
+header{padding:26px 0 10px}
+.lede{color:var(--dim);max-width:70ch;margin:10px 0 0}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0 4px}
+.fig{border-top:4px solid var(--c);padding-top:6px}.fig b{display:block;font:700 clamp(24px,3.6vw,38px)/1.1 Archivo,sans-serif}.fig span{color:var(--dim);font-size:14px}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;margin:14px 0 30px}
+@media(max-width:860px){.stage{grid-template-columns:minmax(0,1fr)}}
+canvas{width:100%;display:block;background:var(--map);border-radius:10px}
+#map{height:min(68vh,620px)}
+.side{display:flex;flex-direction:column;gap:12px}
+.clock{font:700 40px/1 Archivo,sans-serif}
+.runner{background:var(--panel);border-radius:10px;padding:10px 12px;border-left:5px solid var(--c)}
+.runner b{font-size:22px;font-family:Archivo,sans-serif}.runner small{display:block;color:var(--dim)}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button,select{font:600 15px Inter,sans-serif;min-height:44px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--fast);outline-offset:2px}
+input[type=range]{width:100%;accent-color:var(--fast);height:44px}
+section{padding:26px 0;border-top:1px solid var(--line)}
+#lead{height:260px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+.tl{position:relative;height:30px;background:var(--panel);border-radius:6px;margin:6px 0 2px}
+.tl i{position:absolute;top:4px;bottom:4px;border-radius:4px}
+.tl em{position:absolute;top:-2px;bottom:-2px;width:2px;background:var(--mo)}
+.lab{font-size:14px;color:var(--dim)}
+table{border-collapse:collapse;width:100%;font-size:15px}td,th{padding:7px 8px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--dim);font-weight:600}td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.note{color:var(--dim);font-size:14px;max-width:80ch}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
+<header class="w">
+<h1>A fast runner turns our champion route into a record: 21:09:51 on Dec 9</h1>
+<p class="lede">Same route, same day, the trains that actually ran on Wednesday Dec 9, 2026. Only the runner's speed between stations changes. The fast runner finishes 4 min 51 s under Mo Abdelhamid's record; at 7 mph the identical plan takes over two hours longer.</p>
+<div class="figs">
+<div class="fig" style="--c:var(--fast)"><b>21:09:51</b><span>fast runner (6:00 mile pace, 4.2 m/s)</span></div>
+<div class="fig" style="--c:var(--mo)"><b>21:14:42</b><span>record to beat (Mo, Nov 2026)</span></div>
+<div class="fig" style="--c:var(--slow)"><b>23:18:15</b><span>same plan at 7 mph (3.13 m/s)</span></div>
+</div>
+</header>
+<div class="w stage">
+<canvas id="map" aria-label="Map of New York subway stations with two runners moving along the route"></canvas>
+<div class="side">
+<div class="clock" id="clk">02:25</div>
+<div class="runner" style="--c:var(--fast)"><b id="fs">0</b> / 472 stations<small id="fa">Fast runner</small></div>
+<div class="runner" style="--c:var(--slow)"><b id="ss">0</b> / 472 stations<small id="sa">7 mph runner</small></div>
+<div class="ctl"><button id="play">Play</button><button id="back">−1 h</button><button id="fwd">+1 h</button>
+<select id="spd" aria-label="Playback speed"><option value="300">5 min/s</option><option value="900" selected>15 min/s</option><option value="1800">30 min/s</option><option value="60">1 min/s</option></select></div>
+<input type="range" id="scrub" min="8700" max="92700" step="30" value="8700" aria-label="Time of day">
+<p class="lab">Blue: fast runner. Grey: 7 mph runner. Lines light up in their own colours as each runner rides them.</p>
+</div></div>

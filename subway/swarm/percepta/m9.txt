@@ -1,0 +1,15 @@
+T0 03:50
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | Inwood-207 St
+1 | 207 St | Van Cortlandt Park-242 St
+4 | Woodlawn | 125 St
+6 | 125 St | Pelham Bay Park
+6X | Pelham Bay Park | Brooklyn Bridge-City Hall
+5 | Brooklyn Bridge-City Hall | Flatbush Av-Brooklyn College
+2 | Flatbush Av-Brooklyn College | Franklin Av-Medgar Evers College
+FS | Botanic Garden | Franklin Av
+FS | Franklin Av | Botanic Garden
+3 | Franklin Av-Medgar Evers College | New Lots Av
+L | Livonia Av | Canarsie-Rockaway Pkwy
+L | Canarsie-Rockaway Pkwy | 8 Av

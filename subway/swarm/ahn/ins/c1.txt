@@ -1,0 +1,16 @@
+3 | Harlem-148 St | 110 St-Malcolm X Plaza
+
+5 | Bowling Green | Flatbush Av-Brooklyn College
+
+E | [A34] | World Trade Center
+
+REPLACE J | Broad St | Chambers St
+J | Broad St | Bowery
+
+FS | Prospect Park | Franklin Av
+
+2 | Park Place | Flatbush Av-Brooklyn College
+
+3 | 135 St | Harlem-148 St
+
+4 | Bowling Green | Borough Hall

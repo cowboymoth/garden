@@ -1,0 +1,32 @@
+T0 00:50
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | Rockaway Blvd
+A | Rockaway Blvd | Ozone Park-Lefferts Blvd
+A | Rockaway Blvd | Inwood-207 St
+1 | 215 St | Van Cortlandt Park-242 St
+D | Norwood-205 St | Coney Island-Stillwell Av
+W | 86 St | 59 St
+R | 59 St | Bay Ridge-95 St
+R | Bay Ridge-95 St | Forest Hills-71 Av
+F | Forest Hills-71 Av | Jamaica-179 St
+E | Jamaica Center-York College | Jamaica-Van Wyck
+J | Sutphin Blvd-Archer Av-JFK Airport | Broad St
+2 | Park Place | Flatbush Av-Brooklyn College
+5 | Flatbush Av-Brooklyn College | Franklin Av-Medgar Evers College
+3 | Franklin Av-Medgar Evers College | New Lots Av
+L | Livonia Av | Canarsie-Rockaway Pkwy
+L | Canarsie-Rockaway Pkwy | 8 Av
+F | 14 St | Coney Island-Stillwell Av
+Q | Coney Island-Stillwell Av | Prospect Park
+FS | Prospect Park | Franklin Av
+G | Classon Av | Court Sq
+7 | Court Sq | Flushing-Main St
+7 | Flushing-Main St | Queensboro Plaza
+N | Queensboro Plaza | Astoria-Ditmars Blvd
+W | Astoria-Ditmars Blvd | Queensboro Plaza
+7 | Queensboro Plaza | 34 St-Hudson Yards
+GS | Times Sq-42 St | Grand Central-42 St
+E | 50 St | Court Sq-23 St
+M | Court Sq-23 St | 57 St
+Q | 57 St-7 Av | 96 St

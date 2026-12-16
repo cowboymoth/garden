@@ -1,0 +1,23 @@
+2026-11-02 04:55 wait 65m A @Euclid Av | 11:23 wait 20m M @Myrtle Av | 12:00 wait 25m M @Middle Village-Met | 23:04 wait 22m 4 @Woodlawn | 03:10 wait 21m E @World Trade Center | elapsed 27:39:00
+2026-11-03 05:23 wait 98m A @Ozone Park-Leffert | 14:31 wait 22m C @168 St | 03:06 wait 46m E @World Trade Center | elapsed 28:29:09
+2026-11-04 05:05 wait 82m A @Ozone Park-Leffert | 22:10 wait 38m D @145 St | 01:39 wait 26m 6 @Pelham Bay Park | 05:02 wait154m 4 @Grand Central-42 S | elapsed 31:13:18
+2026-11-05 05:04 wait 55m A @Ozone Park-Leffert | 05:01 wait231m 4 @Grand Central-42 S | elapsed 31:25:35
+2026-11-06 05:04 wait 79m A @Ozone Park-Leffert | 03:20 wait 33m 7 @Flushing-Main St | 04:32 wait 50m N @Queensboro Plaza | elapsed 30:37:15
+2026-11-09 03:43 wait 22m H @Rockaway Park-Beac | 04:13 wait 22m A @Broad Channel | 05:01 wait244m 4 @Grand Central-42 S | elapsed 29:07:41
+2026-11-10 05:03 wait295m 4 @Grand Central-42 S | 06:33 wait 20m 7 @74 St-Broadway | elapsed 30:49:41
+2026-11-11 TIMEOUT
+2026-11-12 03:58 wait 51m A @Broad Channel | 23:46 wait633m A @Inwood-207 St | 05:13 wait203m 4 @Nevins St | elapsed 40:42:26
+2026-11-13 03:21 wait 20m H @Rockaway Park-Beac | 00:46 wait 49m 6 @Grand Central-42 S | 01:48 wait 41m E @World Trade Center | elapsed 28:37:38
+2026-11-16 05:04 wait 59m A @Ozone Park-Leffert | elapsed 27:20:23
+2026-11-17 04:55 wait 42m A @Euclid Av | elapsed 26:39:19
+2026-11-18 TIMEOUT
+2026-11-19 TIMEOUT
+2026-11-20 03:20 wait 20m H @Rockaway Park-Beac | 05:22 wait 48m A @Euclid Av | elapsed 28:16:06
+2026-11-23 05:10 wait128m H @Rockaway Park-Beac | 05:10 wait280m 5 @Eastchester-Dyre A | elapsed 31:55:00
+2026-11-24 03:20 wait 20m H @Rockaway Park-Beac | 03:55 wait 27m A @Broad Channel | 03:27 wait192m 4 @Grand Central-42 S | 05:12 wait 43m 7X @74 St-Broadway | elapsed 29:45:06
+2026-11-25 elapsed 28:48:39
+2026-11-30 TIMEOUT
+2026-12-01 TIMEOUT
+2026-12-02 03:34 wait 24m A @Broad Channel | 05:30 wait 25m 3 @Park Place | 07:21 wait 34m FS @Franklin Av | 21:40 wait 23m 3 @135 St | 04:42 wait248m 6 @Pelham Bay Park | elapsed 31:23:28
+2026-12-03 04:34 wait 24m A @Euclid Av | 04:39 wait297m 6 @Pelham Bay Park | elapsed 30:06:16
+2026-12-04 17:51 wait 31m B @Broadway-Lafayette | elapsed 28:12:01

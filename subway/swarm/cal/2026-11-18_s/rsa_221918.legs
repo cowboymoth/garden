@@ -1,0 +1,210 @@
+{
+ "T0": 11400,
+ "Legs": [
+  {
+   "Route": "A",
+   "From": "H15",
+   "To": "H04"
+  },
+  {
+   "Route": "A",
+   "From": "A65",
+   "To": "A55"
+  },
+  {
+   "Route": "A",
+   "From": "H06",
+   "To": "H11"
+  },
+  {
+   "Route": "A",
+   "From": "A30",
+   "To": "A02"
+  },
+  {
+   "Route": "1",
+   "From": "101",
+   "To": "142"
+  },
+  {
+   "Route": "6X",
+   "From": "637",
+   "To": "601"
+  },
+  {
+   "Route": "5",
+   "From": "505",
+   "To": "501"
+  },
+  {
+   "Route": "2",
+   "From": "201",
+   "To": "222"
+  },
+  {
+   "Route": "4",
+   "From": "416",
+   "To": "401"
+  },
+  {
+   "Route": "D",
+   "From": "D01",
+   "To": "D12"
+  },
+  {
+   "Route": "3",
+   "From": "301",
+   "To": "256"
+  },
+  {
+   "Route": "2",
+   "From": "244",
+   "To": "247"
+  },
+  {
+   "Route": "L",
+   "From": "L28",
+   "To": "L01"
+  },
+  {
+   "Route": "E",
+   "From": "A28",
+   "To": "E01"
+  },
+  {
+   "Route": "M",
+   "From": "M16",
+   "To": "M01"
+  },
+  {
+   "Route": "1",
+   "From": "101",
+   "To": "142"
+  },
+  {
+   "Route": "J",
+   "From": "J31",
+   "To": "J16"
+  },
+  {
+   "Route": "E",
+   "From": "G05",
+   "To": "F06"
+  },
+  {
+   "Route": "E",
+   "From": "F01",
+   "To": "G08"
+  },
+  {
+   "Route": "R",
+   "From": "G12",
+   "To": "G13"
+  },
+  {
+   "Route": "W",
+   "From": "R14",
+   "To": "Q05"
+  },
+  {
+   "Route": "A",
+   "From": "H10",
+   "To": "H04"
+  },
+  {
+   "Route": "GS",
+   "From": "902",
+   "To": "901"
+  },
+  {
+   "Route": "7X",
+   "From": "724",
+   "To": "726"
+  },
+  {
+   "Route": "FS",
+   "From": "D26",
+   "To": "S01"
+  },
+  {
+   "Route": "L",
+   "From": "L24",
+   "To": "L01"
+  },
+  {
+   "Route": "4",
+   "From": "423",
+   "To": "234"
+  },
+  {
+   "Route": "7X",
+   "From": "719",
+   "To": "721"
+  },
+  {
+   "Route": "FX",
+   "From": "D42",
+   "To": "G14"
+  },
+  {
+   "Route": "7",
+   "From": "701",
+   "To": "714"
+  },
+  {
+   "Route": "W",
+   "From": "R01",
+   "To": "R11"
+  },
+  {
+   "Route": "R",
+   "From": "B08",
+   "To": "R14"
+  },
+  {
+   "Route": "N",
+   "From": "R17",
+   "To": "R36"
+  },
+  {
+   "Route": "N",
+   "From": "D43",
+   "To": "R41"
+  },
+  {
+   "Route": "B",
+   "From": "D26",
+   "To": "S01"
+  },
+  {
+   "Route": "N",
+   "From": "N03",
+   "To": "D43"
+  },
+  {
+   "Route": "D",
+   "From": "N02",
+   "To": "D43"
+  },
+  {
+   "Route": "N",
+   "From": "R16",
+   "To": "R14"
+  },
+  {
+   "Route": "E",
+   "From": "G05",
+   "To": "F06"
+  },
+  {
+   "Route": "Q",
+   "From": "R41",
+   "To": "D43"
+  },
+  {
+   "Route": "W",
+   "From": "R14",
+   "To": "B08"
+  }
+ ]
+}

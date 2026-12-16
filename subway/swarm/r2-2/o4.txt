@@ -1,0 +1,4 @@
+T0 22:40
+A | Inwood-207 St | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | Broad Channel
+H | Broad Channel | Rockaway Park-Beach 116 St

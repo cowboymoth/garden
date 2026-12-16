@@ -1,0 +1,31 @@
+loaded 475 stations, 16284 trips (2 days), 429372 connections in 10.8s
+pool [2026-09-04 2026-09-25 2026-10-13 2026-11-02 2026-11-19 2026-12-07] | modes [proactive reactive] | H=1500 lag=240 margin=240 tight=75 M=8 ms=1500 ride=300
+DAY 2026-09-09 rigid 29:29:54 | proactive 29:29:54 (replans 17 adopt 0 alight 0, 5s) | reactive 29:29:54 (replans 6 adopt 0 alight 0, 1s) leak=0
+DAY 2026-09-21 rigid 27:45:15 | proactive 27:45:15 (replans 17 adopt 0 alight 0, 4s) | reactive 27:45:15 (replans 5 adopt 0 alight 0, 1s) leak=0
+DAY 2026-10-05 rigid 27:33:00 | proactive 27:33:00 (replans 9 adopt 0 alight 0, 3s) | reactive 27:33:00 (replans 4 adopt 0 alight 0, 1s) leak=0
+DAY 2026-10-09 rigid INCOMPLETE | proactive INCOMPLETE (replans 19 adopt 1 alight 0, 4s) | reactive INCOMPLETE (replans 8 adopt 0 alight 0, 1s) leak=0
+DAY 2026-10-15 rigid 30:18:53 | proactive 30:18:53 (replans 8 adopt 0 alight 0, 3s) | reactive 30:18:53 (replans 3 adopt 0 alight 0, 1s) leak=0
+DAY 2026-10-30 rigid 26:05:54 | proactive 26:05:54 (replans 9 adopt 0 alight 0, 3s) | reactive 26:05:54 (replans 0 adopt 0 alight 0, 0s) leak=0
+DAY 2026-11-09 rigid 28:40:39 | proactive 28:40:39 (replans 14 adopt 0 alight 0, 4s) | reactive 28:40:39 (replans 7 adopt 0 alight 0, 1s) leak=0
+DAY 2026-11-18 rigid 28:31:41 | proactive 28:31:41 (replans 15 adopt 0 alight 0, 4s) | reactive 28:31:41 (replans 12 adopt 0 alight 0, 2s) leak=0
+DAY 2026-11-23 rigid 31:23:38 | proactive 31:23:38 (replans 9 adopt 0 alight 0, 3s) | reactive 31:23:38 (replans 7 adopt 0 alight 0, 1s) leak=0
+DAY 2026-11-30 rigid 30:11:39 | proactive 30:11:39 (replans 19 adopt 0 alight 0, 4s) | reactive 30:11:39 (replans 10 adopt 0 alight 0, 2s) leak=0
+DAY 2026-12-09 rigid 23:18:15 | proactive 23:18:15 (replans 9 adopt 0 alight 0, 3s) | reactive 23:18:15 (replans 1 adopt 0 alight 0, 0s) leak=0
+       60.78 real        64.47 user         1.04 sys
+          1758773248  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              123303  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                3605  signals received
+                5734  voluntary context switches
+               51294  involuntary context switches
+        715586411617  instructions retired
+        212593041921  cycles elapsed
+          1818104064  peak memory footprint

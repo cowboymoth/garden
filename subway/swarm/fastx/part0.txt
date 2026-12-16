@@ -1,0 +1,23 @@
+walk overrides: 50
+loaded 472 stations, 15767 trips (2 days), 415821 connections in 13.201s
+pool [] | modes [patched] | H=1500 lag=240 margin=300 tight=75 M=8 ms=1000 ride=300
+DAY 2026-05-26 rigid 21:52:22 | rigidX 22:31:55 | patched 22:31:55 (greedy 2 planned 51 alt 0 same 47, 1s, leak 0) leak=0
+DAY 2026-06-24 rigid 21:47:12 | rigidX 22:04:35 | patched 21:25:51 (greedy 1 planned 52 alt 0 same 50, 1s, leak 0) leak=0
+DAY 2026-09-01 rigid 23:09:36 | rigidX 23:25:56 | patched 23:25:56 (greedy 0 planned 53 alt 0 same 49, 0s, leak 0) leak=0
+DAY 2026-09-08 rigid 21:34:27 | rigidX 21:47:07 | patched 21:47:07 (greedy 1 planned 52 alt 0 same 50, 0s, leak 0) leak=0
+DAY 2026-09-14 rigid 22:16:20 | rigidX 22:51:21 | patched 22:24:57 (greedy 1 planned 52 alt 0 same 50, 1s, leak 0) leak=0
+DAY 2026-09-18 rigid INCOMPLETE | rigidX INCOMPLETE | patched INCOMPLETE (greedy 1 planned 52 alt 0 same 49, 1s, leak 0) leak=0
+DAY 2026-09-24 rigid 28:48:02 | rigidX 28:12:50 | patched 28:43:42 (greedy 1 planned 52 alt 0 same 49, 0s, leak 0) leak=0
+DAY 2026-09-30 rigid INCOMPLETE | rigidX 29:01:37 | patched 28:18:37 (greedy 3 planned 50 alt 0 same 47, 1s, leak 0) leak=0
+DAY 2026-10-06 rigid 29:40:31 | rigidX 26:49:40 | patched 26:49:40 (greedy 1 planned 52 alt 0 same 50, 1s, leak 0) leak=0
+DAY 2026-10-13 rigid 29:59:10 | rigidX 26:54:03 | patched 26:51:39 (greedy 3 planned 50 alt 0 same 48, 0s, leak 0) leak=0
+DAY 2026-10-19 rigid 29:00:54 | rigidX 27:38:43 | patched 22:50:06 (greedy 2 planned 51 alt 0 same 49, 1s, leak 0) leak=0
+DAY 2026-10-23 rigid 22:56:17 | rigidX 24:56:02 | patched 22:56:17 (greedy 4 planned 49 alt 0 same 46, 1s, leak 0) leak=0
+DAY 2026-10-29 rigid 31:09:42 | rigidX 27:21:47 | patched 27:21:47 (greedy 5 planned 48 alt 0 same 43, 1s, leak 0) leak=0
+DAY 2026-11-04 rigid 31:21:34 | rigidX 28:00:58 | patched 28:00:58 (greedy 3 planned 50 alt 0 same 45, 0s, leak 0) leak=0
+DAY 2026-11-10 rigid 29:49:50 | rigidX 26:52:27 | patched 26:52:27 (greedy 1 planned 52 alt 0 same 49, 0s, leak 0) leak=0
+DAY 2026-11-16 rigid 24:29:53 | rigidX 26:42:15 | patched 26:42:15 (greedy 3 planned 50 alt 0 same 47, 1s, leak 0) leak=0
+DAY 2026-11-20 rigid 25:48:49 | rigidX 27:11:28 | patched 27:02:28 (greedy 3 planned 50 alt 0 same 43, 0s, leak 0) leak=0
+DAY 2026-11-30 rigid 30:23:22 | rigidX 23:36:43 | patched 23:36:43 (greedy 1 planned 52 alt 0 same 50, 0s, leak 0) leak=0
+DAY 2026-12-04 rigid 22:05:46 | rigidX 23:54:21 | patched 22:34:50 (greedy 3 planned 50 alt 0 same 43, 0s, leak 0) leak=0
+DAY 2026-12-10 rigid 22:29:21 | rigidX 21:42:04 | patched 22:20:07 (greedy 2 planned 51 alt 0 same 48, 0s, leak 0) leak=0

@@ -1,0 +1,30 @@
+start 999 00:00:00
+it 20 miss 13 end 39:18:30 score 41:28:30
+it 42 miss 13 end 38:03:30 score 40:13:30
+it 71 miss 3 end 38:29:30 score 38:59:30
+it 74 miss 3 end 37:55:30 score 38:25:30
+it 75 miss 3 end 37:25:30 score 37:55:30
+it 118 miss 0 end 37:10:30 score 37:10:30
+it 145 miss 0 end 37:04:30 score 37:04:30
+it 173 miss 0 end 36:59:30 score 36:59:30
+it 180 miss 0 end 36:51:30 score 36:51:30
+it 208 miss 0 end 36:36:30 score 36:36:30
+it 235 miss 4 end 35:44:30 score 36:24:30
+it 290 miss 4 end 35:17:30 score 35:57:30
+it 429 miss 4 end 35:12:30 score 35:52:30
+it 473 miss 4 end 34:41:30 score 35:21:30
+it 694 miss 3 end 34:41:30 score 35:11:30
+it 998 miss 4 end 33:45:00 score 34:25:00
+it 1358 miss 4 end 33:41:30 score 34:21:30
+it 1412 miss 4 end 33:23:00 score 34:03:00
+it 2229 miss 0 end 33:59:30 score 33:59:30
+it 2664 miss 0 end 33:11:00 score 33:11:00
+it 2795 miss 0 end 32:37:00 score 32:37:00
+it 10123 miss 0 end 31:46:30 score 31:46:30
+it 17787 miss 0 end 31:27:30 score 31:27:30
+it 18919 miss 0 end 31:11:30 score 31:11:30
+it 19059 miss 0 end 30:41:30 score 30:41:30
+it 20458 miss 0 end 30:26:30 score 30:26:30
+it 20477 miss 0 end 30:16:30 score 30:16:30
+it 189618 miss 0 end 29:51:30 score 29:51:30
+DONE 464928 0 29:51:30

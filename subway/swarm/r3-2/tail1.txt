@@ -1,0 +1,6 @@
+T0 20:57
+F | Coney Island-Stillwell Av | Forest Hills-71 Av
+E | Forest Hills-71 Av | Queens Plaza
+N | Queensboro Plaza | Astoria-Ditmars Blvd
+N | Astoria-Ditmars Blvd | 59 St
+R | 59 St | Bay Ridge-95 St

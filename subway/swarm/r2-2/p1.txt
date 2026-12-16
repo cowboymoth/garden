@@ -1,0 +1,17 @@
+T0 03:50
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | Inwood-207 St
+1 | 207 St | Van Cortlandt Park-242 St
+4 | Woodlawn | Brooklyn Bridge-City Hall
+6 | Brooklyn Bridge-City Hall | Pelham Bay Park
+5 | Morris Park | Eastchester-Dyre Av
+2 | Wakefield-241 St | Flatbush Av-Brooklyn College
+Q | Newkirk Plaza | Prospect Park
+FS | Prospect Park | Franklin Av
+FS | Franklin Av | Prospect Park
+Q | Prospect Park | Coney Island-Stillwell Av
+D | Coney Island-Stillwell Av | Norwood-205 St
+1 | Van Cortlandt Park-242 St | South Ferry
+F | Coney Island-Stillwell Av | Forest Hills-71 Av
+R | Forest Hills-71 Av | Bay Ridge-95 St

@@ -1,0 +1,160 @@
+PREFIX
+T0 03:50
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Far Rockaway-Mott Av
+1 | 207 St | Van Cortlandt Park-242 St
+== Jer
+4 | Woodlawn | [415]
+5 | [222] | 125 St
+4 | 125 St | 86 St
+6 | 86 St | Pelham Bay Park
+--
+4 | Woodlawn | [415]
+5 | [222] | 86 St
+6 | 86 St | Pelham Bay Park
+--
+4 | Woodlawn | [415]
+5 | [222] | 125 St
+6 | 125 St | Pelham Bay Park
+--
+4 | Woodlawn | [415]
+4 | [415] | 125 St
+4 | 125 St | 86 St
+6 | 86 St | Pelham Bay Park
+== Dyre
+5 | Morris Park | Eastchester-Dyre Av
+== WPR
+2 | Wakefield-241 St | [222]
+--
+2 | Wakefield-241 St | 135 St
+--
+2 | Wakefield-241 St | 3 Av-149 St
+== Three
+3 | Harlem-148 St | New Lots Av
+--
+3 | 135 St | Harlem-148 St
+3 | Harlem-148 St | New Lots Av
+== Lall
+L | Canarsie-Rockaway Pkwy | 8 Av
+--
+L | Livonia Av | Canarsie-Rockaway Pkwy
+L | Canarsie-Rockaway Pkwy | 8 Av
+--
+3 | New Lots Av | Pennsylvania Av
+L | Livonia Av | Canarsie-Rockaway Pkwy
+L | Canarsie-Rockaway Pkwy | 8 Av
+== WTC
+E | 14 St | World Trade Center
+--
+E | [A34] | World Trade Center
+--
+A | 14 St | Chambers St
+== JM
+J | Broad St | Marcy Av
+M | Marcy Av | Middle Village-Metropolitan Av
+M | Middle Village-Metropolitan Av | Myrtle Av
+--
+J | Broad St | Myrtle Av
+M | Myrtle Av | Middle Village-Metropolitan Av
+M | Middle Village-Metropolitan Av | Myrtle Av
+== Jlef
+J | Myrtle Av | 111 St
+A | Ozone Park-Lefferts Blvd | 104 St
+J | 104 St | Jamaica Center-York College
+--
+J | Myrtle Av | 104 St
+A | 104 St | Ozone Park-Lefferts Blvd
+A | Ozone Park-Lefferts Blvd | 111 St
+J | 121 St | Jamaica Center-York College
+--
+J | Myrtle Av | 111 St
+A | 111 St | Ozone Park-Lefferts Blvd
+A | Ozone Park-Lefferts Blvd | 104 St
+J | 121 St | Jamaica Center-York College
+== Jam
+E | Jamaica Center-York College | Jamaica-Van Wyck
+F | Sutphin Blvd | Jamaica-179 St
+F | Jamaica-179 St | Forest Hills-71 Av
+--
+E | Jamaica Center-York College | Kew Gardens-Union Tpke
+F | Kew Gardens-Union Tpke | Jamaica-179 St
+F | Jamaica-179 St | Forest Hills-71 Av
+--
+E | Jamaica Center-York College | Briarwood
+F | Briarwood | Jamaica-179 St
+F | Jamaica-179 St | Forest Hills-71 Av
+== QB
+R | Forest Hills-71 Av | Jackson Hts-Roosevelt Av
+--
+M | Forest Hills-71 Av | Jackson Hts-Roosevelt Av
+== GS
+GS | Times Sq-42 St | Grand Central-42 St
+--
+GS | Grand Central-42 St | Times Sq-42 St
+== Sev
+7 | 34 St-Hudson Yards | Queensboro Plaza
+--
+7 | 5 Av | 34 St-Hudson Yards
+7 | 34 St-Hudson Yards | Queensboro Plaza
+--
+7 | Times Sq-42 St | 34 St-Hudson Yards
+7 | 34 St-Hudson Yards | Queensboro Plaza
+== Ast
+N | Queensboro Plaza | Astoria-Ditmars Blvd
+N | Astoria-Ditmars Blvd | Queensboro Plaza
+--
+W | Queensboro Plaza | Astoria-Ditmars Blvd
+W | Astoria-Ditmars Blvd | Queensboro Plaza
+== G
+G | Court Sq | Fulton St
+--
+G | Court Sq | Clinton-Washington Avs
+--
+G | Court Sq | Hoyt-Schermerhorn Sts
+== FS
+FS | Franklin Av | Botanic Garden
+--
+FS | Franklin Av | Prospect Park
+--
+FS | Prospect Park | Franklin Av
+FS | Franklin Av | Botanic Garden
+== Nos
+2 | Franklin Av-Medgar Evers College | Flatbush Av-Brooklyn College
+--
+5 | Franklin Av-Medgar Evers College | Flatbush Av-Brooklyn College
+== BH
+5 | Flatbush Av-Brooklyn College | Borough Hall
+--
+2 | Flatbush Av-Brooklyn College | Borough Hall
+== SB
+N | Atlantic Av-Barclays Ctr | Coney Island-Stillwell Av
+--
+N | 36 St | Coney Island-Stillwell Av
+--
+D | Atlantic Av-Barclays Ctr | 36 St
+N | 36 St | Coney Island-Stillwell Av
+== Bri
+Q | Coney Island-Stillwell Av | Prospect Park
+--
+Q | Coney Island-Stillwell Av | 96 St
+== QN
+Q | Prospect Park | 96 St
+== Lex
+6 | 96 St | Brooklyn Bridge-City Hall
+--
+6 | 96 St | 116 St
+6 | 116 St | Brooklyn Bridge-City Hall
+== LowL
+4 | Brooklyn Bridge-City Hall | Bowling Green
+--
+5 | Brooklyn Bridge-City Hall | Bowling Green
+--
+R | City Hall | Whitehall St-South Ferry
+SUFFIX
+1 | South Ferry | 231 St
+D | Norwood-205 St | Coney Island-Stillwell Av
+F | Coney Island-Stillwell Av | Jackson Hts-Roosevelt Av
+7 | 74 St-Broadway | Flushing-Main St
+7 | Flushing-Main St | Queensboro Plaza
+N | Queensboro Plaza | 59 St
+R | 59 St | Bay Ridge-95 St

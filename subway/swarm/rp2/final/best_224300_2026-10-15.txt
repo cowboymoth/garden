@@ -1,0 +1,4 @@
+walk overrides: 50
+loaded 472 stations, 16871 trips (2 days), 443132 connections in 1.63s
+pool [] | modes [resolve] | H=1500 lag=240 margin=300 tight=75 M=8 ms=1000 ride=300
+DAY 2026-10-15 rigid 30:18:53 | rigidX 28:17:58 [stuck: 434/472 stations at +1 19:21:39] | resolve INCOMPLETE (checks 72 solves 15 adopt 10 alight 2, 151s, leak 0) leak=0

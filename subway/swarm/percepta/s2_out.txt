@@ -1,0 +1,31 @@
+T0 03:50
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | Inwood-207 St
+#BODY
+4 | [401] | [621]   # Woodlawn -> 125 St
+6 | [603] | [601]   # Middletown Rd -> Pelham Bay Park
+5 | [505] | [501]   # Morris Park -> Eastchester-Dyre Av
+2 | [201] | [208]   # Wakefield-241 St -> Gun Hill Rd
+3 | [225] | [257]   # 125 St -> New Lots Av
+L | [L29] | [L01]   # Canarsie-Rockaway Pkwy -> 8 Av
+GS | [901] | [902]   # Grand Central-42 St -> Times Sq-42 St
+F | [F25] | [B08]   # 15 St-Prospect Park -> Lexington Av/63 St
+D | [D43] | [D01]   # Coney Island-Stillwell Av -> Norwood-205 St
+1 | [101] | [142]   # Van Cortlandt Park-242 St -> South Ferry
+6 | [640] | [607]   # Brooklyn Bridge-City Hall -> Castle Hill Av
+E | [E01] | [G14]   # World Trade Center -> Jackson Hts-Roosevelt Av
+M | [M01] | [G16]   # Middle Village-Metropolitan Av -> Northern Blvd
+Q | [Q05] | [Q03]   # 96 St -> 72 St
+FS | [D26] | [S01]   # Prospect Park -> Franklin Av
+N | [D43] | [N03]   # Coney Island-Stillwell Av -> Fort Hamilton Pkwy
+J | [M23] | [M12]   # Broad St -> Flushing Av
+F | [F01] | [F07]   # Jamaica-179 St -> 75 Av
+4 | [420] | [640]   # Bowling Green -> Brooklyn Bridge-City Hall
+7 | [726] | [720]   # 34 St-Hudson Yards -> Hunters Point Av
+2 | [247] | [235]   # Flatbush Av-Brooklyn College -> Atlantic Av-Barclays Ctr
+A | [A65] | [A30]   # Ozone Park-Lefferts Blvd -> 23 St
+7 | [712] | [701]   # 61 St-Woodside -> Flushing-Main St
+#END
+N | Astoria-Ditmars Blvd | 59 St
+R | 59 St | Bay Ridge-95 St

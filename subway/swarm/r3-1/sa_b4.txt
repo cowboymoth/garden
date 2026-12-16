@@ -1,0 +1,23 @@
+T0 03:00
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | Inwood-207 St
+1 | Van Cortlandt Park-242 St | South Ferry
+Q | Coney Island-Stillwell Av | 96 St
+2 | [215] | [201]
+5 | [501] | [221]
+4 | [401] | [637]
+D | [A24] | [D17]
+GS | [901] | [902]
+7 | [726] | [718]
+Z | [M23] | [M18]
+6X | [631] | [601]
+J | [G05] | [M11]
+2 | [247] | [229]
+E | [E01] | [A31]
+L | [L01] | [L29]
+5 | [256] | [239]
+M | [M01] | [M16]
+7 | [701] | [718]
+W | Astoria-Ditmars Blvd | 86 St
+F | Coney Island-Stillwell Av | Jamaica-179 St

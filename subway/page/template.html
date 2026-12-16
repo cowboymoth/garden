@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subway challenge route</title>
+<meta name="claude:search" content="An animated night map of a planned route that rides every New York City subway station, traced along real track geometry in each line's colours. Play, pause, rewind, step leg by leg, change speed or follow the train with a camera while a clock and station counter run. Below are an hourly progress chart, the biggest time sinks and every ride and run, like a speedrun route replay or a transit tour planner.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f4f1,#0d0d0d);--ink:light-dark(#121212,#f1f1ee);--mute:light-dark(#62625e,#a3a39e);--card:light-dark(#ffffff,#181818);--rule:light-dark(#dcdcd6,#2a2a28);--acc:#ff6319;--night:#0b0d12}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,Helvetica,Arial,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(22px,3.5vw,48px);padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
+.wrap{max-width:1320px;margin:0 auto}
+header{background:#000;color:#fff;padding-bottom:18px}
+h1,h2{font-family:Archivo,Helvetica,Arial,sans-serif;font-weight:800;line-height:1.05;margin:0}
+h1{font-size:clamp(30px,4.6vw,50px);letter-spacing:-.01em;max-width:24ch}
+h2{font-size:clamp(24px,3vw,34px);margin-bottom:14px}
+header p{color:#cfcfca;max-width:70ch;margin:12px 0 0}
+header a{color:#fff}
+.figs{display:flex;flex-wrap:wrap;gap:8px 32px;margin-top:18px}
+.fig b{display:block;font:700 clamp(22px,2.6vw,30px)/1.1 Archivo,sans-serif}
+.fig span{color:#a9a9a4;font-size:14px}
+.fig.gap b{color:var(--acc)}
+/* stage */
+.stage{background:#000;padding-top:0}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:stretch}
+@media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}}
+.map{position:relative;background:var(--night);border-radius:16px;overflow:hidden;border:1px solid #1e222b}
+svg{display:block;width:100%;height:min(76vh,860px);touch-action:none;cursor:grab}
+@media(max-width:600px){svg{height:62vh}}
+.hud{position:absolute;left:16px;top:14px;color:#fff;pointer-events:none;text-shadow:0 1px 6px #000}
+.hud .c{font:800 clamp(34px,5vw,54px)/1 Archivo,sans-serif;font-variant-numeric:tabular-nums}
+.hud .e{color:#b9bcc4;font-size:14px;margin-top:4px}
+.hud .n{font:700 20px/1.2 Archivo,sans-serif;margin-top:10px}
+.hud .bar{width:180px;height:6px;background:#2a2f3a;border-radius:3px;margin-top:6px;overflow:hidden}
+.hud .bar i{display:block;height:100%;background:var(--acc)}
+.side{background:#14171e;color:#eef0f3;border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:14px;border:1px solid #1e222b}
+.side .lab{color:#9aa0ab;font-size:13px}
+.leg1{display:flex;gap:10px;align-items:flex-start}
+.leg1 .sub{color:#9aa0ab;font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+/* transport */
+.tp{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin-top:14px;color:#fff}
+.btns{display:flex;gap:6px}
+.tp button{display:inline-grid;place-items:center;min-width:44px;height:44px;border-radius:22px;border:1px solid #2c313c;background:#161a22;color:#fff;cursor:pointer;font:600 14px Inter,sans-serif;padding:0 12px}
+.tp button:hover{background:#222836}
+.tp button.main{background:var(--acc);border-color:var(--acc);min-width:56px}
+.tp button[aria-pressed=true]{background:#fff;color:#000;border-color:#fff}
+.tp svg.i{width:20px;height:20px;fill:currentColor;cursor:inherit}
+.speed{display:flex;border:1px solid #2c313c;border-radius:22px;overflow:hidden}
+.speed button{border:0;border-radius:0;min-width:44px;background:transparent}
+.speed button[aria-pressed=true]{background:#fff;color:#000}
+.scrub{flex:1 1 100%;position:relative;padding-bottom:20px}
+.scrub input{width:100%;accent-color:var(--acc);height:36px;margin:0}
+.ticks{position:absolute;left:8px;right:8px;bottom:0;height:18px;color:#8b909b;font-size:12px}
+.ticks span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+button:focus-visible,input:focus-visible,.leg:focus-visible,.w:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.keys{color:#8b909b;font-size:13px;margin:6px 0 0}
+/* bullets */
+.bul{flex:none;display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;font:700 14px/1 Helvetica,Arial,sans-serif}
+.bul.sm{width:22px;height:22px;font-size:12px}
+.run{flex:none;display:inline-grid;place-items:center;height:26px;padding:0 8px;border-radius:13px;border:2px dashed currentColor;opacity:.75;font:600 13px Inter,sans-serif}
+/* lower sections */
+.hours{display:flex;align-items:flex-end;gap:3px;height:150px;margin-top:8px}
+.hours div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;cursor:pointer}
+.hours i{display:block;width:100%;background:var(--ink);border-radius:3px 3px 0 0}
+.hours i.lo{background:var(--acc)}
+.hours span{font-size:12px;color:var(--mute);margin-top:4px;height:16px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+.lab{color:var(--mute);font-size:14px}
+.w{display:flex;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid var(--rule);cursor:pointer}
+.w b{font:700 20px Archivo,sans-serif;width:3.4em;flex:none;color:var(--acc)}
+.legs{columns:2 380px;column-gap:28px}
+.leg{break-inside:avoid;display:flex;gap:10px;align-items:center;padding:7px 4px;border-bottom:1px solid var(--rule);cursor:pointer;border-radius:6px}
+.leg:hover,.leg.on{background:light-dark(#ebebe6,#222220)}
+.leg .t{font-variant-numeric:tabular-nums;color:var(--mute);font-size:14px;width:6.2em;flex:none}
+.leg .d{flex:1}
+.leg .n{font:600 14px Inter,sans-serif;font-variant-numeric:tabular-nums;width:4.6em;text-align:right;flex:none}
+.leg .n small{display:block;color:var(--mute);font-weight:400}
+.notes{padding-left:20px}.notes li{margin-bottom:8px;max-width:75ch}
+footer{color:var(--mute);font-size:14px}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <h1 id="h">Every station, timetable-checked</h1>
+  <p>Our current best plan for the New York City Subway Challenge: be on a train that stops at every station. It's checked against the MTA weekday timetable in our model, and builds on <a href="https://www.percepta.ai/blog/solving-the-new-york-subway-challenge">Percepta's</a> published May 2026 route. It doesn't beat the record yet.</p>
+  <div class="figs" id="figs"></div>
+</div></header>
+
+<section class="band stage"><div class="wrap">
+  <div class="grid">
+    <div class="map">
+      <svg id="map" role="img" aria-label="Animated map of the route across New York City"></svg>
+      <div class="hud" aria-live="off">
+        <div class="c" id="clk">--:--</div>
+        <div class="e" id="el">elapsed</div>
+        <div class="n" id="cnt">0 / 475 stations</div>
+        <div class="bar"><i id="pb" style="width:0"></i></div>
+      </div>
+    </div>
+    <aside class="side">
+      <div><div class="lab">Right now</div><div class="leg1" id="now"></div></div>
+      <div><div class="lab">Next</div><div class="leg1" id="nxt"></div></div>
+      <div><div class="lab">Lines ridden so far</div><div class="chips" id="chips"></div></div>
+      <div class="lab">Drag the map to pan and scroll or pinch to zoom. Use Follow to track the train.</div>
+    </aside>
+  </div>
+  <div class="tp">
+    <div class="btns">
+      <button id="b0" type="button" title="Back to start (Home)" aria-label="Back to start"><svg class="i" viewBox="0 0 24 24"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg></button>
+      <button id="bp" type="button" title="Previous leg (←)" aria-label="Previous leg"><svg class="i" viewBox="0 0 24 24"><path d="M11 5v14L2 12zM21 5v14l-9-7z"/></svg></button>
+      <button id="brev" type="button" title="Play backwards (R)" aria-label="Play backwards" aria-pressed="false"><svg class="i" viewBox="0 0 24 24"><path d="M18 5v14L7 12z"/></svg></button>
+      <button id="bplay" class="main" type="button" title="Play / pause (Space)" aria-label="Play"><svg class="i" viewBox="0 0 24 24" id="pi"><path d="M7 5v14l11-7z"/></svg></button>
+      <button id="bn" type="button" title="Next leg (→)" aria-label="Next leg"><svg class="i" viewBox="0 0 24 24"><path d="M3 5v14l9-7zM13 5v14l9-7z"/></svg></button>
+      <button id="b1" type="button" title="Jump to end (End)" aria-label="Jump to end"><svg class="i" viewBox="0 0 24 24"><path d="M16 5h2v14h-2zM4 5v14l11-7z"/></svg></button>
+    </div>
+    <div class="speed" id="speed" role="group" aria-label="Playback speed"></div>
+    <button id="bf" type="button" aria-pressed="false" title="Camera follows the train (F)">Follow</button>
+    <button id="bz" type="button" title="Show the whole city">Whole city</button>
+    <div class="scrub"><input id="t" type="range" min="0" step="10" aria-label="Time into the run"><div class="ticks" id="ticks"></div></div>
+  </div>
+  <p class="keys">Keys: Space play/pause · ← → leg by leg · Shift+← → 10 minutes · R reverse · [ ] slower/faster · F follow</p>
+</div></section>
+
+<section class="band"><div class="wrap two">
+  <div>
+    <h2>New stations by hour</h2>
+    <p class="lab">Orange marks hours with fewer than 10 new stations. Tap a bar to jump there.</p>
+    <div class="hours" id="hrs"></div>
+  </div>
+  <div>
+    <h2>Where the time goes</h2>
+    <div id="waste"></div>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>Every leg</h2>
+  <div class="legs" id="legs"></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>How to read this</h2>
+  <ul class="notes">
+    <li>Timed by our own model: 2 minutes per train change; runs at 6 mph along a street path 1.3× the straight line, plus 2 minutes to exit and enter. Percepta's model is about 1½ hours faster on an identical route, mostly because it assumes faster running.</li>
+    <li>The record is Mo Abdelhamid's 21:14:42 (Guinness, Nov 2026). Under Guinness rules the train must stop at the station; passing through doesn't count.</li>
+    <li>Risky connection: the opening run arrives at Rockaway Park 49 seconds before the 3:00am shuttle. In real life, start a few minutes earlier.</li>
+    <li>Train paths follow the MTA's published track shapes, and times are each train's scheduled stops.</li>
+  </ul>
+  <footer id="src"></footer>
+</div></section>
+
+<script>
+{
+const D=/*DATA*/null;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const hms=s=>{s=Math.round(s);return Math.floor(s/3600)+':'+String(Math.floor(s/60)%60).padStart(2,'0')+':'+String(s%60).padStart(2,'0')};
+const clock=(s,sec)=>{s=((D.t00+Math.round(s))%86400+86400)%86400;let h=Math.floor(s/3600),m=Math.floor(s/60)%60;const ap=h<12?'am':'pm';h=h%12||12;return h+':'+String(m).padStart(2,'0')+(sec?':'+String(s%60).padStart(2,'0'):'')+(sec?' '+ap:ap)};
+const REC=21*3600+14*60+42,T=D.total,A=D.acts;
+const colr=a=>D.col[a.b]||D.col[a.r]||['#808183','#fff'];
+const bul=(a,sm)=>a.k!=='r'?'<span class="run">Run</span>':`<span class="bul${sm?' sm':''}" style="background:${esc(colr(a)[0])};color:${esc(colr(a)[1])}">${esc(a.b)}</span>`;
+
+// header figures
+const feet=A.reduce((s,a)=>s+(a.k==='w'?a.m:0),0)*1.3/1609.34;
+$('h').textContent=`All ${D.stations} stations in ${hms(T)}, ${hms(T-REC)} off the record`;
+$('figs').innerHTML=[[hms(T),'our elapsed time'],[hms(REC),'record (Nov 2026)'],['+'+hms(T-REC),'gap to the record','gap'],[feet.toFixed(1)+' mi','on foot'],[clock(0),'first train'],[clock(T),'last new station']]
+ .map(f=>`<div class="fig ${f[2]||''}"><b>${esc(f[0])}</b><span>${esc(f[1])}</span></div>`).join('');
+
+// projection (lat/lon -> flat), all geometry precomputed
+const cl=Math.cos(40.73*Math.PI/180),K=1000;
+const pj=p=>[p[1]*cl*K,-p[0]*K];
+const visit={};
+A.forEach(a=>{
+  a.pts=a.g.map(pj);a.cum=[0];
+  for(let i=1;i<a.pts.length;i++)a.cum.push(a.cum[i-1]+Math.hypot(a.pts[i][0]-a.pts[i-1][0],a.pts[i][1]-a.pts[i-1][1]));
+  a.len=a.cum[a.cum.length-1]||1e-6;
+  if(a.k==='r')a.s.forEach((id,j)=>{const t=a.st[j];if(!(id in visit)||t<visit[id])visit[id]=t});
+});
+const vt=Object.values(visit).sort((x,y)=>x-y);
+// distance along leg at time t
+function along(a,t){
+  if(t<=a.t0)return 0;if(t>=a.t1)return a.len;
+  if(a.k!=='r')return a.len*(t-a.t0)/(a.t1-a.t0);
+  let j=0;while(j<a.st.length-2&&a.st[j+1]<=t)j++;
+  const t0=a.st[j],t1=a.st[j+1],f=t1>t0?Math.min(1,Math.max(0,(t-t0)/(t1-t0))):1;
+  const d0=a.cum[a.a[j]],d1=a.cum[a.a[j+1]];return d0+(d1-d0)*f;
+}
+function pointAt(a,d){
+  let i=1;while(i<a.cum.length-1&&a.cum[i]<d)i++;
+  const p=a.pts[i-1],q=a.pts[i]||p,seg=(a.cum[i]-a.cum[i-1])||1e-9,f=Math.min(1,Math.max(0,(d-a.cum[i-1])/seg));
+  return [p[0]+(q[0]-p[0])*f,p[1]+(q[1]-p[1])*f];
+}
+
+// build svg
+const svg=$('map'),ns='http://www.w3.org/2000/svg';
+const el=(t,at,par)=>{const e=document.createElementNS(ns,t);for(const k in at)e.setAttribute(k,at[k]);(par||svg).appendChild(e);return e};
+const allP=D.allst.map(pj);
+const xs=allP.map(p=>p[0]),ys=allP.map(p=>p[1]);
+const W0={x:Math.min(...xs)-6,y:Math.min(...ys)-6};W0.w=Math.max(...xs)-W0.x+6;W0.h=Math.max(...ys)-W0.y+6;
+const dstr=pts=>'M'+pts.map(p=>p[0].toFixed(2)+' '+p[1].toFixed(2)).join('L');
+const gBor=el('g',{}),gNet=el('g',{opacity:'.26'}),gDone=el('g',{}),gCur=el('g',{}),gDot=el('g',{}),gTop=el('g',{});
+[['MANHATTAN',[40.79,-73.968]],['BROOKLYN',[40.655,-73.945]],['QUEENS',[40.728,-73.82]],['THE BRONX',[40.852,-73.87]]].forEach(([n,p])=>{const q=pj(p);const t=el('text',{x:q[0],y:q[1],'text-anchor':'middle',fill:'#262b36','font-family':'Archivo,sans-serif','font-weight':'800','letter-spacing':'.08em'},gBor);t.textContent=n;t.dataset.fs='12'});
+D.net.forEach(([r,g])=>el('path',{d:dstr(g.map(pj)),fill:'none',stroke:(D.col[r]||['#808183'])[0],'stroke-width':'1.6','vector-effect':'non-scaling-stroke','stroke-linejoin':'round','stroke-linecap':'round'},gNet));
+const bg=allP.map(p=>el('circle',{cx:p[0],cy:p[1],r:'1',fill:'#2f3440'},gDot));
+const dots={};for(const id in D.st){const q=pj([D.st[id][1],D.st[id][2]]);dots[id]=el('circle',{cx:q[0],cy:q[1],r:'1',fill:'#4a505d'},gDot);dots[id].dataset.on='0'}
+const paths=A.map(a=>{
+  if(a.k==='r'){
+    const halo=el('path',{d:dstr(a.pts),fill:'none',stroke:'#fff','stroke-opacity':'0','stroke-width':'9','vector-effect':'non-scaling-stroke','stroke-linecap':'round','stroke-linejoin':'round',pathLength:a.len,'stroke-dasharray':`${a.len} ${a.len}`,'stroke-dashoffset':a.len},gCur);
+    const p=el('path',{d:dstr(a.pts),fill:'none',stroke:colr(a)[0],'stroke-width':'3.2','vector-effect':'non-scaling-stroke','stroke-linecap':'round','stroke-linejoin':'round',pathLength:a.len,'stroke-dasharray':`${a.len} ${a.len}`,'stroke-dashoffset':a.len},gDone);
+    return {p,halo};
+  }
+  const p0=a.pts[0];
+  return {p:el('line',{x1:p0[0],y1:p0[1],x2:p0[0],y2:p0[1],stroke:'#ffffff','stroke-width':'2','stroke-dasharray':'3 4','vector-effect':'non-scaling-stroke','stroke-linecap':'round',opacity:'.85'},gDone)};
+});
+const lab=(p,txt,anchor)=>{const t=el('text',{x:p[0],y:p[1],fill:'#fff','font-family':'Archivo,sans-serif','font-weight':'700','text-anchor':anchor||'start'},gTop);t.textContent=txt;t.dataset.fs='9';t.dataset.dx='7';t.dataset.dy='3';return t};
+const lastR=[...A].reverse().find(a=>a.k==='r');
+lab(A[0].pts[0],'Start · '+A[0].f);lab(lastR.pts[lastR.pts.length-1],'Finish · '+lastR.to);
+const mk=el('g',{},gTop);
+const mkHalo=el('circle',{r:'10',fill:'none',stroke:'#fff','stroke-opacity':'.5','stroke-width':'1.5','vector-effect':'non-scaling-stroke'},mk);
+const mkC=el('circle',{r:'8',fill:'#fff',stroke:'#0b0d12','stroke-width':'2','vector-effect':'non-scaling-stroke'},mk);
+const mkT=el('text',{'text-anchor':'middle','dominant-baseline':'central',fill:'#000','font-family':'Helvetica,Arial,sans-serif','font-weight':'700'},mk);
+const here=el('text',{fill:'#fff','font-family':'Inter,sans-serif','font-weight':'600',stroke:'#0b0d12','stroke-width':'3','paint-order':'stroke','vector-effect':'non-scaling-stroke'},gTop);here.dataset.fs='8';
+
+// camera: viewBox with smooth follow, drag-pan and wheel/pinch zoom
+let cam={...W0},tgt={...W0},follow=false,lastScale=0;
+function applyCam(){
+  svg.setAttribute('viewBox',`${cam.x} ${cam.y} ${cam.w} ${cam.h}`);
+  const r=svg.getBoundingClientRect(),s=Math.max(cam.w/(r.width||800),cam.h/(r.height||600));
+  if(Math.abs(s-lastScale)/s>0.01){lastScale=s;
+    bg.forEach(c=>c.setAttribute('r',1.6*s));
+    for(const id in dots)dots[id].setAttribute('r',(dots[id].dataset.on==='1'?2.6:1.9)*s);
+    mkC.setAttribute('r',9*s);mkHalo.setAttribute('r',13*s);mkT.setAttribute('font-size',11*s);
+    document.querySelectorAll('[data-fs]').forEach(t=>{t.setAttribute('font-size',+t.dataset.fs*s*1.4);if(t.dataset.dx)t.setAttribute('transform',`translate(${t.dataset.dx*s} ${t.dataset.dy*s})`)});
+  }
+}
+function fit(){const r=svg.getBoundingClientRect(),ar=(r.width||800)/(r.height||600);let w=W0.w,h=W0.h;if(w/h<ar)w=h*ar;else h=w/ar;return {x:W0.x+(W0.w-w)/2,y:W0.y+(W0.h-h)/2,w,h}}
+let camRaf=null;
+function camStep(){const k=0.12;let done=true;for(const p of ['x','y','w','h']){const d=tgt[p]-cam[p];if(Math.abs(d)>0.01*cam.w/100){cam[p]+=d*k;done=false}else cam[p]=tgt[p]}applyCam();camRaf=done?null:requestAnimationFrame(camStep)}
+const goCam=()=>{if(!camRaf)camRaf=requestAnimationFrame(camStep)};
+let pos=[0,0];
+function followTo(p,snap){const r=svg.getBoundingClientRect(),ar=(r.width||800)/(r.height||600),w=W0.w/3.4,h=w/ar;tgt={x:p[0]-w/2,y:p[1]-h/2,w,h};if(snap){cam={...tgt};applyCam()}else goCam()}
+const setFollow=v=>{follow=v;$('bf').setAttribute('aria-pressed',String(v));if(v)followTo(pos);else{tgt=fit();goCam()}};
+$('bf').onclick=()=>setFollow(!follow);
+$('bz').onclick=()=>setFollow(false);
+const toSvg=(cx,cy)=>{const r=svg.getBoundingClientRect(),s=Math.max(cam.w/r.width,cam.h/r.height),ox=(r.width*s-cam.w)/2,oy=(r.height*s-cam.h)/2;return [cam.x+(cx-r.left)*s-ox,cam.y+(cy-r.top)*s-oy]};
+function zoomAt(cx,cy,f){const [px,py]=toSvg(cx,cy);const w=Math.min(W0.w*1.6,Math.max(W0.w/40,cam.w*f)),h=cam.h*w/cam.w;cam={x:px-(px-cam.x)*w/cam.w,y:py-(py-cam.y)*h/cam.h,w,h};tgt={...cam};if(follow){follow=false;$('bf').setAttribute('aria-pressed','false')}applyCam()}
+svg.addEventListener('wheel',e=>{e.preventDefault();zoomAt(e.clientX,e.clientY,Math.exp(e.deltaY*0.0015))},{passive:false});
+const ptrs=new Map();let pinch=0;
+svg.addEventListener('pointerdown',e=>{svg.setPointerCapture(e.pointerId);ptrs.set(e.pointerId,[e.clientX,e.clientY])});
+svg.addEventListener('pointermove',e=>{if(!ptrs.has(e.pointerId))return;const prev=ptrs.get(e.pointerId);ptrs.set(e.pointerId,[e.clientX,e.clientY]);
+  if(ptrs.size===2){const [a,b]=[...ptrs.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]);if(pinch)zoomAt((a[0]+b[0])/2,(a[1]+b[1])/2,pinch/d);pinch=d;return}
+  const [x0,y0]=toSvg(prev[0],prev[1]),[x1,y1]=toSvg(e.clientX,e.clientY);cam.x-=x1-x0;cam.y-=y1-y0;tgt={...cam};if(follow){follow=false;$('bf').setAttribute('aria-pressed','false')}applyCam()});
+const up=e=>{ptrs.delete(e.pointerId);pinch=0};svg.addEventListener('pointerup',up);svg.addEventListener('pointercancel',up);
+const ro=new ResizeObserver(()=>{lastScale=0;if(follow)followTo(pos,true);else{cam=fit();tgt={...cam};applyCam()}});ro.observe(svg);
+
+// state drawing
+const legEls=[];
+function legAt(t){for(let i=0;i<A.length;i++)if(t>=A[i].t0&&t<A[i].t1)return i;return null}
+function lastBefore(t){for(let i=A.length-1;i>=0;i--)if(A[i].t0<=t)return i;return 0}
+let chipKey='';
+function draw(t){
+  const cur=legAt(t);
+  A.forEach((a,i)=>{const d=along(a,t),o=paths[i];
+    if(a.k==='r'){o.p.setAttribute('stroke-dashoffset',a.len-d);o.halo.setAttribute('stroke-dashoffset',a.len-d);o.halo.setAttribute('stroke-opacity',i===cur?'.22':'0')}
+    else{const q=pointAt(a,d);o.p.setAttribute('x2',q[0]);o.p.setAttribute('y2',q[1])}});
+  const s=lastScale||1;let n=0;
+  for(const id in dots){const on=id in visit&&visit[id]<=t?'1':'0';if(dots[id].dataset.on!==on){dots[id].dataset.on=on;dots[id].setAttribute('fill',on==='1'?'#fff':'#4a505d');dots[id].setAttribute('r',(on==='1'?2.6:1.9)*s)}if(on==='1')n++}
+  const li=cur!=null?cur:lastBefore(t),a=A[li];pos=pointAt(a,along(a,t));
+  mk.setAttribute('transform',`translate(${pos[0]} ${pos[1]})`);
+  const ride=cur!=null&&a.k==='r';
+  mkC.setAttribute('fill',ride?colr(a)[0]:'#fff');mkT.setAttribute('fill',ride?colr(a)[1]:'#000');mkT.textContent=ride?a.b:(cur!=null?'':'');
+  mkHalo.setAttribute('stroke-opacity',cur!=null?'.6':'.2');
+  // label: last station stopped at
+  let nm='';if(a.k==='r'){let j=0;while(j<a.st.length-1&&a.st[j+1]<=t)j++;nm=D.st[a.s[j]]?D.st[a.s[j]][0]:''}else nm=cur!=null?'Running to '+a.to:a.to;
+  here.textContent=nm;here.setAttribute('x',pos[0]+14*s);here.setAttribute('y',pos[1]+4*s);
+  if(follow)followTo(pos);
+  $('clk').textContent=clock(t,true);$('el').textContent=hms(t)+' elapsed';
+  $('cnt').textContent=`${n} / ${D.stations} stations`;$('pb').style.width=(100*n/D.stations)+'%';
+  const desc=x=>`${bul(x)}<div>${x.k==='r'?'Riding':'Running'} ${esc(x.f)} → ${esc(x.to)}<div class="sub">${clock(x.t0)}–${clock(x.t1)}${x.k==='r'?' · +'+x.n+' new':' · '+(x.m*1.3/1609.34).toFixed(1)+' mi'}</div></div>`;
+  $('now').innerHTML=cur!=null?desc(A[cur]):(t>=T?'<div>Done: every station visited.</div>':t<A[0].t0?'<div>Not started</div>':`<div>Waiting at ${esc(A[li].to)}</div>`);
+  const nx=A.find(x=>x.t0>t);$('nxt').innerHTML=nx?desc(nx):'<div>—</div>';
+  const seen=[...new Set(A.filter(x=>x.k==='r'&&x.t0<=t).map(x=>x.b))],key=seen.join();
+  if(key!==chipKey){chipKey=key;$('chips').innerHTML=seen.map(b=>bul({k:'r',b,r:b},1)).join('')}
+  legEls.forEach((e,i)=>e.classList.toggle('on',i===cur));
+}
+
+// transport
+const r=$('t');r.max=T;
+const SPEEDS=[0.25,0.5,1,2,4,8,16];let sp=2,dir=1,raf=null,lastTs=0;
+const BASE=3600/6; // 1x: one hour of the run every 6 seconds
+$('speed').innerHTML=SPEEDS.map((v,i)=>`<button type="button" data-i="${i}" aria-pressed="${i===sp}">${v<1?(v===0.25?'¼':'½'):v}×</button>`).join('');
+const setSp=i=>{sp=Math.max(0,Math.min(SPEEDS.length-1,i));document.querySelectorAll('#speed button').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.i===sp)))};
+document.querySelectorAll('#speed button').forEach(b=>b.onclick=()=>setSp(+b.dataset.i));
+const PLAY='<path d="M7 5v14l11-7z"/>',PAUSE='<path d="M6 5h4v14H6zM14 5h4v14h-4z"/>';
+function set(t){t=Math.max(0,Math.min(T,t));r.value=t;draw(t)}
+function stop(){if(raf){cancelAnimationFrame(raf);raf=null}$('pi').innerHTML=PLAY;$('bplay').setAttribute('aria-label','Play');$('brev').setAttribute('aria-pressed','false')}
+function tick(ts){const dt=lastTs?Math.min(100,ts-lastTs):16;lastTs=ts;const t=+r.value+dir*dt/1000*BASE*SPEEDS[sp];
+  if(t>=T||t<=0){set(t);stop();return}set(t);raf=requestAnimationFrame(tick)}
+function play(d){dir=d;if(d>0&&+r.value>=T)set(0);if(d<0&&+r.value<=0)set(T);lastTs=0;$('pi').innerHTML=PAUSE;$('bplay').setAttribute('aria-label','Pause');$('brev').setAttribute('aria-pressed',String(d<0));if(!raf)raf=requestAnimationFrame(tick)}
+$('bplay').onclick=()=>{if(raf&&dir>0)stop();else play(1)};
+$('brev').onclick=()=>{if(raf&&dir<0)stop();else play(-1)};
+const prevLeg=()=>{const t=+r.value;let i=A.length-1;while(i>=0&&A[i].t0>=t-1)i--;set(i>=0?A[i].t0:0)};
+const nextLeg=()=>{const t=+r.value,a=A.find(x=>x.t0>t+1);set(a?a.t0:T)};
+$('bp').onclick=prevLeg;$('bn').onclick=nextLeg;$('b0').onclick=()=>set(0);$('b1').onclick=()=>{stop();set(T)};
+r.addEventListener('input',()=>draw(+r.value));
+document.addEventListener('keydown',e=>{if(e.target.closest&&e.target.closest('input,select,textarea'))if(e.target!==r)return;
+  const k=e.key;
+  if(k===' '){e.preventDefault();$('bplay').click()}
+  else if(k==='ArrowLeft'){e.preventDefault();e.shiftKey?set(+r.value-600):prevLeg()}
+  else if(k==='ArrowRight'){e.preventDefault();e.shiftKey?set(+r.value+600):nextLeg()}
+  else if(k==='r'||k==='R')$('brev').click();
+  else if(k==='[')setSp(sp-1);else if(k===']')setSp(sp+1);
+  else if(k==='f'||k==='F')$('bf').click();
+  else if(k==='Home')set(0);else if(k==='End')set(T)});
+// hour ticks under the scrubber
+$('ticks').innerHTML=Array.from({length:Math.floor(T/3600/3)+1},(_,i)=>i*3*3600).map(s=>`<span style="left:${100*s/T}%">${esc(clock(s))}</span>`).join('');
+
+// timeline list
+$('legs').innerHTML=A.map((a,i)=>`<div class="leg" tabindex="0" data-i="${i}"><span class="t">${clock(a.t0)}</span>${bul(a)}<span class="d">${esc(a.f)} → ${esc(a.to)}</span><span class="n">${a.k==='r'?'+'+a.n:'—'}<small>${a.k==='r'?'':(a.m*1.3/1609.34).toFixed(1)+' mi'}</small></span></div>`).join('');
+const jump=t=>{stop();set(t);$('map').scrollIntoView({behavior:'smooth',block:'center'})};
+document.querySelectorAll('.leg').forEach(e=>{legEls.push(e);const go=()=>jump(A[+e.dataset.i].t0+1);e.onclick=go;e.onkeydown=ev=>{if(ev.key==='Enter'){ev.preventDefault();go()}}});
+
+// hourly bars
+const H=Math.ceil(T/3600),hb=Array(H).fill(0);vt.forEach(t=>hb[Math.min(H-1,Math.floor(t/3600))]++);const hm=Math.max(...hb);
+$('hrs').innerHTML=hb.map((v,i)=>`<div data-t="${i*3600}" title="${esc(clock(i*3600))}: ${v} new"><i class="${v<10?'lo':''}" style="height:${(100*v/hm).toFixed(1)}%"></i><span>${i%3===0?esc(clock(i*3600).replace(':00','')):''}</span></div>`).join('');
+document.querySelectorAll('.hours div').forEach(e=>e.onclick=()=>jump(+e.dataset.t));
+
+// waste
+const waits=[];for(let i=1;i<A.length;i++){const g=A[i].t0-A[i-1].t1;if(g>=300)waits.push({g,i,txt:`Wait at ${A[i].f}${A[i].k==='r'?' for the '+A[i].b:''} (${clock(A[i-1].t1)})`})}
+const zero=A.map((a,i)=>({a,i})).filter(o=>o.a.n===0).map(o=>({g:o.a.t1-o.a.t0,i:o.i,txt:`${o.a.k==='r'?'Ride '+o.a.b:'Run'} ${o.a.f} → ${o.a.to} (${clock(o.a.t0)})`}));
+const sum=l=>l.reduce((s,o)=>s+o.g,0);waits.sort((x,y)=>y.g-x.g);zero.sort((x,y)=>y.g-x.g);
+const row=o=>`<div class="w" tabindex="0" data-t="${Math.max(0,A[o.i].t0-120)}"><b>${Math.round(o.g/60)}m</b><span>${esc(o.txt)}</span></div>`;
+$('waste').innerHTML=`<p><b>${hms(sum(waits))}</b> standing on platforms (waits of 5+ minutes) and <b>${hms(sum(zero))}</b> on runs or rides that add no new station. Many of those runs are still the fastest way across.</p>`+waits.slice(0,4).map(row).join('')+zero.slice(0,4).map(row).join('');
+document.querySelectorAll('.w').forEach(e=>{const go=()=>jump(+e.dataset.t);e.onclick=go;e.onkeydown=ev=>{if(ev.key==='Enter')go()}});
+
+$('src').textContent=`Source plan: ${D.plan}. First train ${D.first}, last new station ${D.finish} (next day). Checked by our independent verifier: all ${D.stations} stations, no timing errors.`;
+cam=fit();tgt={...cam};applyCam();set(T);
+}
+</script>
+</body>
+</html>

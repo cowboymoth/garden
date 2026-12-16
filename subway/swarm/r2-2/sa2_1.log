@@ -1,0 +1,23 @@
+start +1 21:52:30 34
+it 3 best dit +1 20:43:00 end +1 21:52:30 miss 26
+it 6 best dit +1 20:43:00 end +1 21:52:30 miss 24
+it 25 best dit +1 15:56:00 end +1 15:56:00 miss 19
+it 44 best dit +1 14:46:00 end +1 14:46:00 miss 19
+it 57 best dit +1 13:18:30 end +1 13:18:30 miss 19
+it 303 best dit +1 13:18:30 end +1 13:18:30 miss 17
+it 387 best dit +1 09:09:00 end +1 09:09:00 miss 23
+it 445 best dit +1 08:56:30 end +1 08:56:30 miss 20
+it 599 best dit +1 09:25:00 end +1 09:25:00 miss 17
+it 627 best dit +1 09:25:00 end +1 09:25:00 miss 16
+it 705 best dit +1 09:25:00 end +1 09:25:00 miss 14
+it 733 best dit +1 09:09:00 end +1 09:09:00 miss 14
+it 1026 best dit +1 08:36:30 end +1 08:36:30 miss 10
+it 1522 best dit +1 08:36:30 end +1 08:36:30 miss 8
+it 4028 best dit +1 04:54:00 end +1 07:36:30 miss 10
+it 6005 best dit +1 03:20:00 end +1 06:09:30 miss 12
+it 9713 best dit +1 03:20:00 end +1 06:09:30 miss 10
+it 22691 best dit +1 03:20:00 end +1 06:09:30 miss 8
+it 24500 best dit +1 03:20:00 end +1 06:09:30 miss 7
+it 26443 best dit +1 03:40:00 end +1 06:29:00 miss 4
+it 45411 best dit +1 03:40:00 end +1 06:29:00 miss 3
+BEST +1 06:29:00 elapsed +1 02:28:30 miss ['Franklin Av', 'Park Pl', 'Botanic Garden']

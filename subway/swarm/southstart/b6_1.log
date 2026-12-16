@@ -1,0 +1,39 @@
+start 38 36 miss 9 ['D27', 'D28', 'D29', 'D30', 'M09', 'M10', 'M12', 'M13', 'M14']
+[    0s it 1] best 36:06:00 miss 6
+[    0s it 2] best 35:28:00 miss 6
+[    0s it 10] best 35:15:30 miss 6
+[    0s it 116] best 34:28:30 miss 6
+[    0s it 234] best 34:06:00 miss 2
+[    0s it 262] best 33:51:00 miss 2
+[    0s it 383] best 33:40:00 miss 2
+[    0s it 386] best 33:34:30 miss 0
+[    0s it 395] best 33:09:00 miss 0
+[    0s it 397] best 32:36:00 miss 0
+[    0s it 422] best 32:00:30 miss 0
+[    0s it 430] best 31:53:30 miss 0
+[    0s it 436] best 31:42:30 miss 0
+[    1s it 582] best 31:31:00 miss 0
+[    1s it 959] best 31:13:00 miss 0
+[    1s it 1044] best 30:54:00 miss 0
+[    2s it 1912] best 30:38:30 miss 0
+[    3s it 2536] best 30:34:00 miss 0
+[    3s it 2610] best 30:15:00 miss 0
+[    3s it 2835] best 30:00:00 miss 0
+[    4s it 3026] best 29:58:00 miss 0
+[    4s it 3106] best 29:45:30 miss 0
+[    5s it 4041] best 29:20:30 miss 0
+[    5s it 4214] best 29:12:30 miss 0
+[    5s it 4439] best 29:12:00 miss 0
+[    6s it 5230] best 28:59:30 miss 0
+[    6s it 5264] best 28:37:00 miss 0
+[    6s it 5294] best 28:19:30 miss 0
+[    6s it 5722] best 28:06:30 miss 0
+[    8s it 7438] best 28:01:30 miss 0
+[   14s it 13536] best 27:53:00 miss 0
+[   14s it 13713] best 27:42:00 miss 0
+[   15s it 14136] best 27:33:00 miss 0
+[   19s it 19217] best 27:05:30 miss 0
+[   20s it 21214] best 26:45:30 miss 0
+[   53s it 68660] best 26:36:00 miss 0
+iterations 278470
+wrote b6o_1.txt

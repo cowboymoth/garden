@@ -1,0 +1,10 @@
+T0 00:00
+2 | Wakefield-241 St | Franklin Av-Medgar Evers College
+FS | Botanic Garden | Franklin Av
+A | Franklin Av | Broad Channel
+H | Broad Channel | Rockaway Park-Beach 116 St
+H | Rockaway Park-Beach 116 St | Beach 90 St
+A | Beach 67 St | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | Rockaway Blvd
+A | Rockaway Blvd | Ozone Park-Lefferts Blvd
+A | Rockaway Blvd | Inwood-207 St

@@ -1,0 +1,47 @@
+T0 03:40
+A | [H11] | [H07]
+A | [H15] | [H13]
+A | Ozone Park-Lefferts Blvd | [A24]
+D | [D13] | Norwood-205 St
+4 | [401] | [621]
+6 | [608] | [601]
+5 | Morris Park | Eastchester-Dyre Av
+2 | [201] | [222]
+4 | [415] | 138 St-Grand Concourse
+3 | [301] | [257]
+L | [L29] | [L19]
+E | [A34] | World Trade Center
+M | Myrtle Av | Middle Village-Metropolitan Av
+A | Far Rockaway-Mott Av | [A24]
+J | Myrtle Av | 121 St
+L | [L01] | [L17]
+E | Jamaica Center-York College | Jamaica-Van Wyck
+F | Sutphin Blvd | Jamaica-179 St
+F | Jamaica-179 St | Forest Hills-71 Av
+R | Forest Hills-71 Av | Jackson Hts-Roosevelt Av
+F | Jackson Hts-Roosevelt Av | 42 St-Bryant Pk
+7 | 5 Av | 34 St-Hudson Yards
+7 | 34 St-Hudson Yards | Grand Central-42 St
+GS | Grand Central-42 St | Times Sq-42 St
+7 | Times Sq-42 St | Court Sq
+G | Court Sq | Fulton St
+R | [R36] | Bay Ridge-95 St
+N | 8 Av | Coney Island-Stillwell Av
+Q | Coney Island-Stillwell Av | Prospect Park
+FS | Prospect Park | Franklin Av
+FS | Franklin Av | Prospect Park
+Q | Prospect Park | 96 St
+6 | 96 St | 116 St
+6 | 116 St | Brooklyn Bridge-City Hall
+4 | Brooklyn Bridge-City Hall | Bowling Green
+1 | South Ferry | Van Cortlandt Park-242 St
+1 | Van Cortlandt Park-242 St | 207 St
+A | Inwood-207 St | [A24]
+D | [A24] | Coney Island-Stillwell Av
+F | Coney Island-Stillwell Av | Jackson Hts-Roosevelt Av
+7 | 74 St-Broadway | Flushing-Main St
+7 | Flushing-Main St | Queensboro Plaza
+N | Queensboro Plaza | Astoria-Ditmars Blvd
+N | Astoria-Ditmars Blvd | Jay St-MetroTech
+4 | Borough Hall | Franklin Av-Medgar Evers College
+2 | Franklin Av-Medgar Evers College | Flatbush Av-Brooklyn College

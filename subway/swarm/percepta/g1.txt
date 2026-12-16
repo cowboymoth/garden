@@ -1,0 +1,20 @@
+T0 03:50
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | Inwood-207 St
+1 | 207 St | Van Cortlandt Park-242 St
+4 | Woodlawn | 125 St
+6 | 125 St | Pelham Bay Park
+5 | Morris Park | Eastchester-Dyre Av
+2 | Wakefield-241 St | 135 St
+3 | 135 St | Harlem-148 St
+3 | Harlem-148 St | New Lots Av
+L | Livonia Av | Canarsie-Rockaway Pkwy
+L | Livonia Av | Canarsie-Rockaway Pkwy
+L | Canarsie-Rockaway Pkwy | Myrtle-Wyckoff Avs
+M | Myrtle-Wyckoff Avs | Middle Village-Metropolitan Av
+M | Middle Village-Metropolitan Av | Forest Hills-71 Av
+F | Forest Hills-71 Av | Jamaica-179 St
+F | Jamaica-179 St | Kew Gardens-Union Tpke
+E | Kew Gardens-Union Tpke | Jamaica Center-York College
+J | Jamaica Center-York College | Broad St

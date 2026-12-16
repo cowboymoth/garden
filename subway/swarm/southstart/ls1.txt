@@ -1,0 +1,60 @@
+T0 03:10
+## night fixed
+F | Jamaica-179 St | Coney Island-Stillwell Av
+D | Coney Island-Stillwell Av | Norwood-205 St
+## bronx fixed
+4 | Woodlawn | [415]
+2 | [222] | Wakefield-241 St
+5 | Eastchester-Dyre Av | Morris Park
+6X | Pelham Bay Park | Parkchester
+6 | Parkchester | Brooklyn Bridge-City Hall
+## lirt
+5 | Brooklyn Bridge-City Hall | Flatbush Av-Brooklyn College
+## nost opt off
+2 | Flatbush Av-Brooklyn College | Franklin Av-Medgar Evers College
+## three
+3 | Franklin Av-Medgar Evers College | Harlem-148 St
+## threeE
+3 | Crown Hts-Utica Av | New Lots Av
+## rock norev
+A | Euclid Av | Ozone Park-Lefferts Blvd
+A | Ozone Park-Lefferts Blvd | Rockaway Blvd
+A | Rockaway Blvd | Broad Channel
+H | Broad Channel | Rockaway Park-Beach 116 St
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | Rockaway Blvd
+## cfull
+C | Euclid Av | 168 St
+## aN
+A | 168 St | Inwood-207 St
+## one norev
+1 | 215 St | Van Cortlandt Park-242 St
+1 | Van Cortlandt Park-242 St | South Ferry
+## j
+J | Broad St | Jamaica Center-York College
+## e
+E | Jamaica Center-York College | World Trade Center
+## l
+L | 8 Av | Canarsie-Rockaway Pkwy
+## m
+M | Myrtle-Wyckoff Avs | Middle Village-Metropolitan Av
+M | Middle Village-Metropolitan Av | Myrtle-Wyckoff Avs
+## g
+G | Court Sq | Hoyt-Schermerhorn Sts
+## gs
+GS | Times Sq-42 St | Grand Central-42 St
+## coney
+N | Times Sq-42 St | Coney Island-Stillwell Av
+Q | Coney Island-Stillwell Av | 96 St
+## fs
+FS | Prospect Park | Franklin Av
+## x138 opt
+4 | [621] | [416]
+## seven last
+7 | 34 St-Hudson Yards | Flushing-Main St
+7 | Flushing-Main St | Queensboro Plaza
+N | Queensboro Plaza | Astoria-Ditmars Blvd
+## end last
+N | Astoria-Ditmars Blvd | [R41]
+R | [R41] | Bay Ridge-95 St

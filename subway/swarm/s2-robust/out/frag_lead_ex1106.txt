@@ -1,0 +1,78 @@
+step                                                                   loss_tot  wait+  ride+ days>5m   med   max late_med miss   net
+51 N  Coney Island-Stillwell -> 45 St (tt +1 00:36)                         898    870     28      15    10   321      180    3   890
+14 4  Woodlawn -> 138 St-Grand Concourse (tt 10:50)                         631    601     29      12     6   332       45    0   618
+42 FS Prospect Park -> Franklin Av (tt 19:51)                               548    548      0      16    10   123      107    0   522
+03 A  Ozone Park-Lefferts Bl -> Euclid Av (tt 03:59)                        382    378      4      14    16    82       38    5   369
+49 N  Astoria-Ditmars Blvd -> 36 St (tt 22:59)                              368    211    157      19    17    32      171    0   348
+35 GS Times Sq-42 St -> Grand Central-42 St (tt 18:07)                      343    341      1       1     0   335       88    0   310
+48 W  Queensboro Plaza -> Astoria-Ditmars Blvd (tt 22:45)                   304    292     12      18    11    35      148    0   271
+01 H  Rockaway Park-Beach 11 -> Broad Channel (tt 03:20)                    266    261      6       6     1   112        2    0   207
+19 3  Franklin Av-Medgar Eve -> New Lots Av (tt 12:48)                      262    225     37       6     4   190       56    0   231
+21 L  Canarsie-Rockaway Pkwy -> 8 Av (tt 13:28)                             240    200     40       4     3    95       80    0   230
+45 F  W 8 St-NY Aquarium -> Jackson Hts-Roosevelt  (tt 20:44)               212    115     97      15     9    33      118    1   174
+50 D  36 St -> Coney Island-Stillwell (tt +1 00:01)                         201    177     24      12     6    55      172    0   126
+47 7  Flushing-Main St -> Queensboro Plaza (tt 22:25)                       188    165     23      16     9    30      123    1   185
+52 R  45 St -> Bay Ridge-95 St (tt +1 01:18)                                177    174      3       5     0    87      180    1    12
+44 Q  Prospect Park -> W 8 St-NY Aquarium (tt 20:15)                        170     69    101      15     7    17      119    0   146
+38 G  Court Sq -> Hoyt-Schermerhorn Sts (tt 18:40)                          169    149     19      12     5    53       94    0   161
+41 Q  Canal St -> Prospect Park (tt 19:31)                                  154    115     38      16     6    18      108    0   152
+04 A  Euclid Av -> Inwood-207 St (tt 04:13)                                 153    151      2       8     4    27       42    0   -30
+00 A  Far Rockaway-Mott Av -> Beach 67 St (tt 02:42)                        144    119     26       8     1    25        1    0   140
+02 A  Broad Channel -> Aqueduct Racetrack (tt 03:34)                        133    128      6       7     4    23       20    0   132
+06 1  Van Cortlandt Park-242 -> South Ferry (tt 05:57)                      112     84     29       5     3    54       39    0    73
+34 N  96 St -> Times Sq-42 St (tt 17:49)                                    103     83     19       9     4    13       88    0    98
+17 2  Franklin Av-Medgar Eve -> Flatbush Av-Brooklyn C (tt 12:13)           103     74     28       9     4    12       51    0    97
+33 Q  57 St-7 Av -> 96 St (tt 17:38)                                         98     92      6       6     3    20       85    0    67
+46 7  74 St-Broadway -> Flushing-Main St (tt 22:10)                          97     92      5       6     1    17      129    0    36
+23 J  Broad St -> Marcy Av (tt 14:28)                                        88     76     12       7     4    11       77    0    77
+40 B  DeKalb Av -> Grand St (tt 19:16)                                       87     85      2       7     3    13      101    0    46
+10 5  Morris Park -> Eastchester-Dyre Av (tt 08:35)                          78     47     30       4     2    11       43    0    55
+20 L  Livonia Av -> Canarsie-Rockaway Pkwy (tt 13:19)                        73     71      3       3     2    21       56    0    51
+24 M  Marcy Av -> Middle Village-Metropo (tt 14:46)                          72     59     13       5     3    12       88    0    41
+39 4  Borough Hall -> Nevins St (tt 19:08)                                   71     63      8       4     2    26       95    0    66
+09 6  Bleecker St -> Pelham Bay Park (tt 07:16)                              69      0     69       4     3    11       42    0   -33
+11 2  Wakefield-241 St -> 135 St (tt 09:05)                                  69     26     43       6     2    18       44    0    18
+29 F  Sutphin Blvd -> Jamaica-179 St (tt 16:24)                              69     68      1       5     1    14       83    0    13
+28 E  Jamaica Center-York Co -> Jamaica-Van Wyck (tt 16:12)                  64     64      1       5     3     8       81    0    51
+13 D  145 St -> Norwood-205 St (tt 10:17)                                    60     15     45       5     0    15       35    0   -78
+16 2  125 St -> Franklin Av-Medgar Eve (tt 11:27)                            56     34     21       2     2    17       48    0    24
+31 R  Forest Hills-71 Av -> Queens Plaza (tt 16:58)                          54     16     37       2     1    12       83    0    -5
+18 5  Flatbush Av-Brooklyn C -> Franklin Av-Medgar Eve (tt 12:30)            50     30     20       2     3     8       52    1    30
+26 J  Kosciuszko St -> Broadway Junction (tt 15:37)                          42     24     18       3     1    10       79    0   -45
+08 6  Brooklyn Bridge-City H -> Bleecker St (tt 07:05)                       42     42      0       1     2     6       43    0    24
+36 7  Grand Central-42 St -> 34 St-Hudson Yards (tt 18:14)                   38     34      3       2     1     8       92    0    32
+37 7  34 St-Hudson Yards -> Court Sq (tt 18:23)                              37     36      1       2     1     8       92    0    -4
+27 J  Broadway Junction -> Jamaica Center-York Co (tt 15:44)                 32     13     19       1     0    16       78    0    12
+22 E  14 St -> World Trade Center (tt 14:12)                                 30     21      9       2     0     6       80    0   -16
+32 E  Queens Plaza -> 7 Av (tt 17:25)                                        26     19      7       2     0    10       83    0   -51
+07 4  Bowling Green -> Brooklyn Bridge-City H (tt 06:58)                     24     16      9       0     1     4       40    0    12
+12 3  135 St -> Harlem-148 St (tt 09:53)                                     14     12      1       0     0     5       39    0  -119
+30 F  Jamaica-179 St -> Forest Hills-71 Av (tt 16:37)                        13      4      9       0     0     4       87    0   -45
+25 M  Middle Village-Metropo -> Central Av (tt 15:12)                        13     13      0       0     0     4       63    5   -20
+05 1  207 St -> Van Cortlandt Park-242 (tt 05:42)                             9      8      1       0     1     3       40   13     1
+43 FS Franklin Av -> Prospect Park (tt 20:01)                                 8      7      1       0     1     2       84   12    -0
+15 4  138 St-Grand Concourse -> 125 St (tt 11:16)                             1      0      1       0     0     1       43    1    -4
+
+per day: lateness at last planned ride (min) | extra after plan end incl. sweep (min)
+2026-11-02     46     67
+2026-11-03    278     66
+2026-11-04    146      0
+2026-11-05    118      0
+2026-11-09    203     39
+2026-11-10    180      0
+2026-11-11     68    122
+2026-11-12    122      0
+2026-11-13    103     36
+2026-11-16    181      0
+2026-11-17    103      0
+2026-11-18     87      0
+2026-11-19    163     25
+2026-11-20    149     36
+2026-11-23    561    210
+2026-11-24   1070    -31
+2026-11-25    434    102
+2026-11-30    247    280
+2026-12-01    245     48
+2026-12-02    506    195
+2026-12-03    246     82
+2026-12-04    441    195

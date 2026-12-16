@@ -1,0 +1,8 @@
+start +1 06:09:30 3
+it 19 best dit +1 04:25:00 end +1 05:49:30 miss 3
+it 43 best dit +1 05:05:00 end +1 06:29:00 miss 1
+it 77 best dit +1 05:05:00 end +1 06:29:00 miss 0
+it 2356 best dit +1 04:45:00 end +1 06:09:30 miss 0
+it 4241 best dit +1 04:25:00 end +1 05:49:30 miss 0
+it 5879 best dit +1 03:45:00 end +1 05:09:30 miss 1
+BEST +1 05:09:30 elapsed +1 01:09:00 miss ['World Trade Center']

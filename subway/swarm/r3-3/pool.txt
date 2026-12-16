@@ -1,0 +1,158 @@
+1 | 215 St | Van Cortlandt Park-242 St
+1 | Van Cortlandt Park-242 St | South Ferry
+1 | Van Cortlandt Park-242 St | 145 St
+1 | Van Cortlandt Park-242 St | 96 St
+1 | Van Cortlandt Park-242 St | Chambers St
+1 | South Ferry | Van Cortlandt Park-242 St
+1 | 96 St | South Ferry
+1 | South Ferry | 96 St
+1 | Chambers St | South Ferry
+2 | Wakefield-241 St | [222]
+2 | [222] | Wakefield-241 St
+2 | Wakefield-241 St | 135 St
+2 | Wakefield-241 St | 96 St
+2 | Franklin Av-Medgar Evers College | Flatbush Av-Brooklyn College
+2 | Flatbush Av-Brooklyn College | Franklin Av-Medgar Evers College
+2 | Flatbush Av-Brooklyn College | Atlantic Av-Barclays Ctr
+2 | Flatbush Av-Brooklyn College | Chambers St
+2 | 96 St | Flatbush Av-Brooklyn College
+3 | Harlem-148 St | New Lots Av
+3 | New Lots Av | Harlem-148 St
+3 | Harlem-148 St | Franklin Av-Medgar Evers College
+3 | Harlem-148 St | Chambers St
+3 | Franklin Av-Medgar Evers College | New Lots Av
+3 | New Lots Av | Franklin Av-Medgar Evers College
+3 | New Lots Av | Chambers St
+3 | Chambers St | New Lots Av
+4 | Woodlawn | [415]
+4 | [415] | Woodlawn
+4 | Woodlawn | 125 St
+4 | 138 St-Grand Concourse | Woodlawn
+4 | Brooklyn Bridge-City Hall | Bowling Green
+4 | Bowling Green | Brooklyn Bridge-City Hall
+4 | Borough Hall | Nevins St
+4 | Bowling Green | Nevins St
+4 | Bowling Green | Crown Hts-Utica Av
+4 | Crown Hts-Utica Av | Bowling Green
+4 | Grand Central-42 St | Bowling Green
+5 | [222] | 125 St
+5 | Morris Park | Eastchester-Dyre Av
+5 | Eastchester-Dyre Av | Morris Park
+5 | Eastchester-Dyre Av | [222]
+5 | Flatbush Av-Brooklyn College | Franklin Av-Medgar Evers College
+5 | Franklin Av-Medgar Evers College | Flatbush Av-Brooklyn College
+5 | Brooklyn Bridge-City Hall | Bowling Green
+5 | Bowling Green | Flatbush Av-Brooklyn College
+5 | Flatbush Av-Brooklyn College | Bowling Green
+6 | Brooklyn Bridge-City Hall | Pelham Bay Park
+6 | Pelham Bay Park | Brooklyn Bridge-City Hall
+6 | Parkchester | Brooklyn Bridge-City Hall
+6 | 125 St | Pelham Bay Park
+6X | Pelham Bay Park | Parkchester
+6 | 96 St | 116 St
+6 | 116 St | Brooklyn Bridge-City Hall
+7 | 34 St-Hudson Yards | Flushing-Main St
+7 | Flushing-Main St | 34 St-Hudson Yards
+7 | Flushing-Main St | Queensboro Plaza
+7 | 74 St-Broadway | Flushing-Main St
+7 | Flushing-Main St | 74 St-Broadway
+7 | 34 St-Hudson Yards | Court Sq
+7 | Court Sq | 34 St-Hudson Yards
+7 | Queensboro Plaza | 34 St-Hudson Yards
+7 | 34 St-Hudson Yards | Grand Central-42 St
+7 | Grand Central-42 St | 34 St-Hudson Yards
+7 | Times Sq-42 St | Flushing-Main St
+7 | Court Sq | Flushing-Main St
+7 | 74 St-Broadway | Queensboro Plaza
+GS | Grand Central-42 St | Times Sq-42 St
+GS | Times Sq-42 St | Grand Central-42 St
+A | Inwood-207 St | [A24]
+A | Broadway Junction | Ozone Park-Lefferts Blvd
+A | Ozone Park-Lefferts Blvd | Broadway Junction
+D | Norwood-205 St | Coney Island-Stillwell Av
+D | Coney Island-Stillwell Av | Norwood-205 St
+D | Norwood-205 St | [D13]
+D | [D13] | Norwood-205 St
+D | [D13] | Coney Island-Stillwell Av
+D | Norwood-205 St | 7 Av
+D | Coney Island-Stillwell Av | 7 Av
+D | Coney Island-Stillwell Av | Atlantic Av-Barclays Ctr
+D | Atlantic Av-Barclays Ctr | Coney Island-Stillwell Av
+D | [A24] | Coney Island-Stillwell Av
+D | [A24] | Norwood-205 St
+D | 9 Av | Coney Island-Stillwell Av
+E | Jamaica Center-York College | World Trade Center
+E | World Trade Center | Jamaica Center-York College
+E | Jamaica Center-York College | Jamaica-Van Wyck
+E | Jamaica-Van Wyck | Jamaica Center-York College
+E | Jamaica-Van Wyck | World Trade Center
+E | Jamaica-Van Wyck | Lexington Av/53 St
+E | [A31] | World Trade Center
+E | World Trade Center | Court Sq-23 St
+E | Court Sq-23 St | World Trade Center
+E | Jamaica Center-York College | Court Sq-23 St
+G | Court Sq | Fulton St
+G | Fulton St | Court Sq
+G | Court Sq | Hoyt-Schermerhorn Sts
+G | Hoyt-Schermerhorn Sts | Court Sq
+G | Metropolitan Av | Court Sq
+G | Court Sq | Metropolitan Av
+G | Metropolitan Av | Fulton St
+G | Fulton St | Metropolitan Av
+J | Broad St | Myrtle Av
+J | Myrtle Av | Broad St
+J | Broad St | Jamaica Center-York College
+J | Jamaica Center-York College | Broad St
+J | Myrtle Av | Jamaica Center-York College
+J | Jamaica Center-York College | Myrtle Av
+J | Broadway Junction | Jamaica Center-York College
+J | Jamaica Center-York College | Broadway Junction
+J | Broadway Junction | Broad St
+J | Broad St | Broadway Junction
+J | Myrtle Av | Broadway Junction
+J | Broadway Junction | Myrtle Av
+L | Livonia Av | Canarsie-Rockaway Pkwy
+L | Canarsie-Rockaway Pkwy | 8 Av
+L | 8 Av | Canarsie-Rockaway Pkwy
+L | Canarsie-Rockaway Pkwy | Broadway Junction
+L | Canarsie-Rockaway Pkwy | Myrtle-Wyckoff Avs
+L | Myrtle-Wyckoff Avs | 8 Av
+L | 8 Av | Myrtle-Wyckoff Avs
+L | Lorimer St | 8 Av
+L | 8 Av | Lorimer St
+L | Broadway Junction | Canarsie-Rockaway Pkwy
+L | Myrtle-Wyckoff Avs | Canarsie-Rockaway Pkwy
+L | Canarsie-Rockaway Pkwy | Livonia Av
+M | Myrtle Av | Middle Village-Metropolitan Av
+M | Middle Village-Metropolitan Av | Myrtle Av
+M | Myrtle-Wyckoff Avs | Middle Village-Metropolitan Av
+M | Middle Village-Metropolitan Av | Myrtle-Wyckoff Avs
+M | Middle Village-Metropolitan Av | Delancey St-Essex St
+M | Delancey St-Essex St | Middle Village-Metropolitan Av
+Q | Coney Island-Stillwell Av | Newkirk Plaza
+Q | Coney Island-Stillwell Av | Prospect Park
+Q | Coney Island-Stillwell Av | 96 St
+Q | Newkirk Plaza | 96 St
+Q | Prospect Park | 96 St
+Q | 96 St | Coney Island-Stillwell Av
+Q | 96 St | Prospect Park
+Q | 96 St | Newkirk Plaza
+Q | Newkirk Plaza | Coney Island-Stillwell Av
+Q | Prospect Park | Coney Island-Stillwell Av
+Q | Newkirk Plaza | Prospect Park
+Q | Prospect Park | Newkirk Plaza
+Q | Canal St | 96 St
+Q | 96 St | Canal St
+R | 59 St | Bay Ridge-95 St
+R | [R36] | Bay Ridge-95 St
+R | Bay Ridge-95 St | 59 St
+R | Atlantic Av-Barclays Ctr | Bay Ridge-95 St
+FS | Prospect Park | Franklin Av
+FS | Franklin Av | Prospect Park
+FS | Franklin Av | Botanic Garden
+FS | Botanic Garden | Franklin Av
+N | Queensboro Plaza | Astoria-Ditmars Blvd
+N | 8 Av | Coney Island-Stillwell Av
+C | 168 St | Euclid Av
+C | Euclid Av | 168 St
+C | Franklin Av | Euclid Av

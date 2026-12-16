@@ -1,0 +1,22 @@
+T0 00:30
+F | Jamaica-179 St | Coney Island-Stillwell Av
+D | Coney Island-Stillwell Av | Norwood-205 St
+4 | Woodlawn | [415]
+2 | [222] | Wakefield-241 St
+5 | Eastchester-Dyre Av | Morris Park
+6X | Pelham Bay Park | Parkchester
+6 | Parkchester | Brooklyn Bridge-City Hall
+J | Broad St | Jamaica Center-York College
+E | Jamaica Center-York College | World Trade Center
+1 | South Ferry | Van Cortlandt Park-242 St
+1 | Van Cortlandt Park-242 St | 215 St
+A | Inwood-207 St | 168 St
+C | 168 St | Euclid Av
+A | Euclid Av | Ozone Park-Lefferts Blvd
+A | Ozone Park-Lefferts Blvd | Rockaway Blvd
+A | Rockaway Blvd | Broad Channel
+H | Broad Channel | Rockaway Park-Beach 116 St
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | [H01]
+3 | New Lots Av | Crown Hts-Utica Av

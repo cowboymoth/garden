@@ -1,0 +1,15 @@
+T0 03:00
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | Inwood-207 St
+1 | Van Cortlandt Park-242 St | South Ferry
+7 | [724] | [701]
+D | [D11] | [D01]
+4 | [401] | [415]
+6 | Parkchester | Brooklyn Bridge-City Hall
+Z | [M21] | [G06]
+L | Canarsie-Rockaway Pkwy | 8 Av
+2 | Clark St | Flatbush Av-Brooklyn College
+Q | [D42] | [D39]
+W | Astoria-Ditmars Blvd | 86 St
+F | Coney Island-Stillwell Av | Jamaica-179 St

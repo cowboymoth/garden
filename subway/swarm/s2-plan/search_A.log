@@ -1,0 +1,59 @@
+START best_real_260138.legs tt 22:47:30 obj 24:57:30 p25 24:52:46 best 24:14:37 under 0
+[5] ACCEPT t0 +120 tt 22:47:30 obj 24:57:30 p25 24:52:46 best 24:14:37 under 0 legs 51
+[6] ACCEPT dup 6->9 tt 22:47:30 obj 24:57:30 p25 24:52:46 best 24:14:37 under 0 legs 52
+[9] ACCEPT ins 24 ('1', '101', '142') tt 22:47:30 obj 24:57:30 p25 24:52:46 best 24:14:37 under 0 legs 53
+[10] ACCEPT shift 27 ('L', 'L22', 'L21')->('L', 'L22', 'L19') tt 22:47:30 obj 24:57:30 p25 24:52:46 best 24:14:37 under 0 legs 53
+[18] ACCEPT shift 19 ('L', 'L26', 'L29')->('L', 'L28', 'L29') tt 22:47:30 obj 24:57:30 p25 24:52:46 best 24:14:37 under 0 legs 53
+[23] ACCEPT swap 28 tt 22:47:30 obj 24:57:30 p25 24:52:46 best 24:14:37 under 0 legs 53
+[24] ACCEPT ins 49 ('3', '239', '257') tt 22:47:30 obj 24:57:30 p25 24:52:46 best 24:14:37 under 0 legs 54
+[27] ACCEPT drop 19 ('L', 'L28', 'L29') tt 22:47:30 obj 24:55:45 p25 24:52:46 best 24:14:37 under 0 legs 53
+[28] ACCEPT dup 37->42 tt 22:47:30 obj 24:55:45 p25 24:52:46 best 24:14:37 under 0 legs 54
+[30] ACCEPT drop 49 ('3', '239', '257') tt 22:47:30 obj 24:55:45 p25 24:52:46 best 24:14:37 under 0 legs 53
+[31] ACCEPT shift 34 ('Q', 'Q05', 'R16')->('Q', 'Q05', 'B08') tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 53
+[32] ACCEPT shift 36 ('7', '723', '726')->('7', '724', '726') tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 53
+[33] ACCEPT ins 46 ('M', 'M01', 'M10') tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 54
+[34] ACCEPT drop 24 ('M', 'M01', 'M10') tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 53
+[35] ACCEPT ins 33 ('4', '401', '416') tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 54
+[39] ACCEPT dup 50->54 tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 55
+[48] ACCEPT move 16x1->24 tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 55
+[51] ACCEPT t0 -60 tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 55
+[52] ACCEPT shift 24 ('2', '239', '247')->('2', '241', '247') tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 55
+[53] ACCEPT shift 38 ('G', 'G22', 'A42')->('G', 'G22', 'G34') tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 55
+[54] ACCEPT route 9 5->4 tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 55
+[56] ACCEPT route 34 Q->N tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 55
+[65] ACCEPT dup 29->31 tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 56
+[66] ACCEPT dup 32->33 tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 57
+[68] ACCEPT shift 31 ('F', 'F01', 'G08')->('F', 'F01', 'G11') tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 57
+[70] ACCEPT shift 39 ('7', '726', '719')->('7', '726', '720') tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 57
+[72] ACCEPT shift 27 ('J', 'J27', 'G05')->('J', 'J28', 'G05') tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 57
+[73] ACCEPT shift 56 ('N', 'R01', 'R36')->('N', 'R01', 'R40') tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 57
+[77] ACCEPT shift 48 ('M', 'M01', 'M10')->('M', 'M05', 'M10') tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 57
+[78] ACCEPT shift 23 ('J', 'J31', 'J27')->('J', 'J31', 'J28') tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 57
+[82] ACCEPT dup 37->41 tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 58
+[83] ACCEPT swap 36 tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 58
+[86] ACCEPT shift 57 ('N', 'R01', 'R40')->('N', 'R04', 'R40') tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 58
+[91] ACCEPT route 7 6->4 tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 58
+[92] ACCEPT shift 15 ('3', '225', '239')->('3', '225', '237') tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 58
+[94] ACCEPT swap 27 tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 58
+[95] ACCEPT ins 35 ('A', 'H11', 'H06') tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 59
+[96] ACCEPT shift 45 ('Q', 'Q01', 'D26')->('Q', 'Q01', 'D25') tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 59
+[100] ACCEPT dup 29->30 tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 60
+[108] ACCEPT dup 5->7 tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 61
+[109] ACCEPT ins 46 ('3', '224', '301') tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 62
+[112] ACCEPT shift 31 ('F', 'F01', 'G08')->('F', 'F01', 'F06') tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 62
+[115] ACCEPT dup 18->20 tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 63
+[117] ACCEPT dup 51->57 tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 64
+[120] ACCEPT drop 31 ('F', 'F01', 'G08') tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 63
+[121] ACCEPT shift 49 ('7', '726', '719')->('7', '723', '719') tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 63
+[123] ACCEPT shift 10 ('4', '420', '640')->('4', '420', '635') tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 63
+[124] ACCEPT route 62 N->W tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 63
+[125] ACCEPT drop 44 ('GS', '902', '901') tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 62
+[126] ACCEPT shift 37 ('A', 'H11', 'H06')->('A', 'H11', 'H03') tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 62
+[129] ACCEPT t0 -120 tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 62
+[131] ACCEPT t0 -120 tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 62
+[132] ACCEPT shift 35 ('E', 'G21', 'D14')->('E', 'G21', 'A28') tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 62
+[133] ACCEPT swap 48 tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 62
+[135] ACCEPT shift 10 ('4', '420', '635')->('4', '420', '418') tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 62
+[137] ACCEPT t0 -60 tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 62
+[138] ACCEPT dup 61->62 tt 22:47:30 obj 24:48:22 p25 24:49:00 best 24:14:37 under 0 legs 63
+[139] ACCEPT dup 24->26 tt 22:47:30 obj 24:43:39 p25 24:44:11 best 2:36:00 under 1 legs 64

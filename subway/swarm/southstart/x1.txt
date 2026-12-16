@@ -1,0 +1,9 @@
+T0 00:30
+F | Jamaica-179 St | Coney Island-Stillwell Av
+Q | Coney Island-Stillwell Av | Newkirk Plaza
+2 | Flatbush Av-Brooklyn College | Wakefield-241 St
+5 | Eastchester-Dyre Av | Morris Park
+6X | Pelham Bay Park | Parkchester
+6 | Parkchester | 125 St
+4 | 125 St | Woodlawn
+D | Norwood-205 St | Coney Island-Stillwell Av

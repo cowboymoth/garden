@@ -1,0 +1,37 @@
+walk overrides: 50
+loaded 472 stations, 13811 trips (2 days), 366226 connections in 3.23s
+pool [2026-09-08 2026-10-08 2026-11-19] | modes [resolve] | H=1500 lag=240 margin=300 tight=75 M=8 ms=1000 ride=300
+  RS 03:02:15 r-fail ADOPT: forecast +1 07:18:38 -> +1 06:39:50 (1069 iters), fins [111153 110190 109067]
+  RS 05:27:28 fail  ADOPT: forecast +1 08:44:00 -> +1 07:11:37 (934 iters), fins [112687 113602 109297]
+  RS 07:18:15 tight ADOPT: forecast +1 07:11:37 -> +1 07:01:28 (811 iters), fins [112687 111881 109497]
+  RS 12:21:08 r-tight ADOPT: forecast +1 13:35:35 -> +1 10:06:28 (785 iters), fins [123235 121927 122757]
+  RS 12:48:08 slip  ADOPT: forecast +1 10:44:06 -> +1 09:57:07 (801 iters), fins [123235 121421 121018]
+  RS 13:15:56 r-fail ADOPT: forecast +1 12:03:39 -> +1 10:30:08 (716 iters), fins [123927 122558 125175]
+  RS 13:18:11 slip  ADOPT: forecast +1 10:34:32 -> +1 10:25:35 (695 iters), fins [123826 121564 125175]
+  RS 14:04:45 r-slip ADOPT: forecast +1 11:48:57 -> +1 10:58:49 (617 iters), fins [129636 123291 121156]
+  RS 14:58:56 r-slip ADOPT: forecast +1 11:18:41 -> +1 10:52:23 (517 iters), fins [126672 126038 122792]
+  RS 15:05:41 r-slip ADOPT: forecast +1 11:17:05 -> +1 09:47:15 (523 iters), fins [122495 120187 121364]
+  RS 15:39:55 slip  ADOPT: forecast +1 12:49:25 -> +1 10:34:33 (532 iters), fins [122790 126027 123048]
+  RS 16:47:45 r-slip ADOPT: forecast +1 12:27:48 -> +1 10:48:33 (521 iters), fins [125045 121927 127140]
+  RS 17:15:47 r-slip ADOPT: forecast +1 11:14:10 -> +1 10:39:09 (495 iters), fins [122790 121927 127140]
+  RS 17:29:05 r-slip ADOPT: forecast +1 11:41:55 -> +1 11:10:47 (503 iters), fins [125097 122495 129499]
+  RS 19:05:32 r-tight ADOPT: forecast +1 12:55:05 -> +1 11:54:03 (30654360 iters), fins [132318 125286 127052]
+DAY 2026-11-25 rigid 22:27:05 | rigidX 23:30:13 | resolve 34:27:31 (checks 131 solves 15 adopt 15 alight 9, 153s, leak 0) leak=0
+      156.61 real       153.80 user         0.67 sys
+           647593984  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               39770  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                6537  signals received
+                 133  voluntary context switches
+              103255  involuntary context switches
+       1261202682623  instructions retired
+        504126124635  cycles elapsed
+           605456448  peak memory footprint

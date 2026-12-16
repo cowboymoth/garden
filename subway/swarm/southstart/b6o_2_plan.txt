@@ -1,0 +1,44 @@
+T0 03:54
+F | [F01] | [D43]   # Jamaica-179 St -> Coney Island-Stillwell Av
+Q | [D43] | [D31]   # Coney Island-Stillwell Av -> Newkirk Plaza
+2 | [247] | [201]   # Flatbush Av-Brooklyn College -> Wakefield-241 St
+5 | [501] | [505]   # Eastchester-Dyre Av -> Morris Park
+6X | [601] | [608]   # Pelham Bay Park -> Parkchester
+6 | [608] | [621]   # Parkchester -> 125 St
+4 | [621] | [401]   # 125 St -> Woodlawn
+D | [D01] | [D43]   # Norwood-205 St -> Coney Island-Stillwell Av
+FS | [S01] | [D26]   # Franklin Av -> Prospect Park
+6 | [640] | [621]   # Brooklyn Bridge-City Hall -> 125 St
+3 | [224] | [301]   # 135 St -> Harlem-148 St
+GS | [901] | [902]   # Grand Central-42 St -> Times Sq-42 St
+7 | [718] | [701]   # Queensboro Plaza -> Flushing-Main St
+7 | [701] | [719]   # Flushing-Main St -> Court Sq
+7 | [719] | [726]   # Court Sq -> 34 St-Hudson Yards
+B | [D13] | [D03]   # 145 St -> Bedford Park Blvd
+L | [L29] | [L17]   # Canarsie-Rockaway Pkwy -> Myrtle-Wyckoff Avs
+M | [M08] | [M01]   # Myrtle-Wyckoff Avs -> Middle Village-Metropolitan Av
+M | [M01] | [M08]   # Middle Village-Metropolitan Av -> Myrtle-Wyckoff Avs
+L | [L17] | [L01]   # Myrtle-Wyckoff Avs -> 8 Av
+E | [E01] | [G05]   # World Trade Center -> Jamaica Center-York College
+J | [G05] | [M23]   # Jamaica Center-York College -> Broad St
+1 | [142] | [101]   # South Ferry -> Van Cortlandt Park-242 St
+1 | [101] | [107]   # Van Cortlandt Park-242 St -> 215 St
+A | [A02] | [A09]   # Inwood-207 St -> 168 St
+C | [A09] | [A55]   # 168 St -> Euclid Av
+A | [A55] | [A65]   # Euclid Av -> Ozone Park-Lefferts Blvd
+A | [A65] | [A61]   # Ozone Park-Lefferts Blvd -> Rockaway Blvd
+A | [A61] | [H04]   # Rockaway Blvd -> Broad Channel
+H | [H04] | [H15]   # Broad Channel -> Rockaway Park-Beach 116 St
+H | [H15] | [H04]   # Rockaway Park-Beach 116 St -> Broad Channel
+A | [H04] | [H11]   # Broad Channel -> Far Rockaway-Mott Av
+A | [H11] | [H01]   # Far Rockaway-Mott Av -> Aqueduct Racetrack
+3 | [257] | [239]   # New Lots Av -> Franklin Av-Medgar Evers College
+N | [R09] | [R01]   # Queensboro Plaza -> Astoria-Ditmars Blvd
+N | [R01] | [R09]   # Astoria-Ditmars Blvd -> Queensboro Plaza
+G | [G22] | [A42]   # Court Sq -> Hoyt-Schermerhorn Sts
+Q | [Q05] | [D26]   # 96 St -> Prospect Park
+N | [D43] | [R41]   # Coney Island-Stillwell Av -> 59 St
+R | [R41] | [R45]   # 59 St -> Bay Ridge-95 St
+R | [R45] | [R11]   # Bay Ridge-95 St -> Lexington Av/59 St
+4 | [416] | [621]   # 138 St-Grand Concourse -> 125 St
+4 | [423] | [640]   # Borough Hall -> Brooklyn Bridge-City Hall

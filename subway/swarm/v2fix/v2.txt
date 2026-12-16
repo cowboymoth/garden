@@ -1,0 +1,40 @@
+T0 01:30
+# night: Rockaways, then the overnight A runs local all the way to Inwood
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | Rockaway Blvd
+A | Rockaway Blvd | Ozone Park-Lefferts Blvd
+A | Rockaway Blvd | Inwood-207 St
+# dawn: Bronx (Mo's shape)
+1 | 215 St | Van Cortlandt Park-242 St
+4 | Woodlawn | [415]
+2 | [222] | Wakefield-241 St
+5 | Eastchester-Dyre Av | Morris Park
+6X | Pelham Bay Park | Parkchester
+6 | Parkchester | Brooklyn Bridge-City Hall
+# Brooklyn IRT + L
+5 | Brooklyn Bridge-City Hall | Flatbush Av-Brooklyn College
+2 | Flatbush Av-Brooklyn College | Franklin Av-Medgar Evers College
+3 | Franklin Av-Medgar Evers College | New Lots Av
+L | Livonia Av | Canarsie-Rockaway Pkwy
+L | Canarsie-Rockaway Pkwy | 8 Av
+# J west, M both branches, Queens
+J | Broad St | Myrtle Av
+M | Myrtle Av | Middle Village-Metropolitan Av
+M | Middle Village-Metropolitan Av | Forest Hills-71 Av
+E | Forest Hills-71 Av | Jamaica Center-York College
+J | Jamaica Center-York College | Myrtle Av
+# G, Culver, Brighton, 2nd Ave
+G | Broadway | Court Sq
+G | Court Sq | Church Av
+F | Church Av | Coney Island-Stillwell Av
+Q | Coney Island-Stillwell Av | 96 St
+# Lenox, Concourse, 1
+3 | 96 St | Harlem-148 St
+D | 145 St | Norwood-205 St
+1 | Van Cortlandt Park-242 St | South Ferry
+# late: N local Astoria -> Brooklyn, Bay Ridge, Sea Beach, West End
+N | Astoria-Ditmars Blvd | 59 St
+R | 59 St | Bay Ridge-95 St
+N | 8 Av | Coney Island-Stillwell Av
+D | Coney Island-Stillwell Av | 9 Av

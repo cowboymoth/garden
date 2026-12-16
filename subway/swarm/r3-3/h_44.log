@@ -1,0 +1,16 @@
+start 17 32:18:30
+it 20 miss 17 end 31:20:00 score 32:45:00
+it 42 miss 9 end 31:20:00 score 32:05:00
+it 87 miss 9 end 31:15:00 score 32:00:00
+it 135 miss 10 end 30:36:30 score 31:26:30
+it 146 miss 10 end 30:10:30 score 31:00:30
+it 267 miss 10 end 29:18:00 score 30:08:00
+it 275 miss 10 end 28:54:30 score 29:44:30
+it 417 miss 10 end 28:00:00 score 28:50:00
+it 2583 miss 9 end 28:00:00 score 28:45:00
+it 6683 miss 8 end 28:00:00 score 28:40:00
+it 6836 miss 6 end 28:00:00 score 28:30:00
+it 7037 miss 4 end 28:00:00 score 28:20:00
+it 15837 miss 3 end 28:00:00 score 28:15:00
+it 19344 miss 3 end 27:40:00 score 27:55:00
+DONE 763617 3 27:40:00

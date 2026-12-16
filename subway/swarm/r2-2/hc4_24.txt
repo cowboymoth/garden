@@ -1,0 +1,76 @@
+T0 03:50
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | Inwood-207 St
+1 | [104] | [101]
+5 | [621] | [416]
+6 | [617] | [601]
+5 | [505] | [504]
+2 | [201] | [218]
+3 | [301] | [257]
+3 | [256] | [302]
+3 | [257] | [248]
+L | [L29] | [L01]
+1 | [107] | [106]
+J | [M22] | [M23]
+A | Far Rockaway-Mott Av | Inwood-207 St
+M | [M01] | [M09]
+H | Rockaway Park-Beach 116 St | Broad Channel
+J | [J21] | [J17]
+A | [A65] | [A60]
+E | [G05] | [G06]
+F | [F01] | [F07]
+L | [L29] | [L01]
+R | [G12] | [G08]
+L | [L27] | [L01]
+J | [J13] | [M22]
+5 | [501] | [218]
+M | Myrtle Av | Middle Village-Metropolitan Av
+GS | [902] | [901]
+L | [L01] | [L26]
+E | 14 St | World Trade Center
+L | Livonia Av | Canarsie-Rockaway Pkwy
+E | [A25] | [E01]
+M | Middle Village-Metropolitan Av | Myrtle Av
+3 | [257] | [301]
+E | [G05] | [F07]
+3 | [253] | [255]
+L | [L24] | [L29]
+L | [L01] | [L29]
+F | Jamaica-179 St | Forest Hills-71 Av
+F | Jamaica-179 St | Forest Hills-71 Av
+7 | [726] | [721]
+3 | [250] | [257]
+E | [A34] | [A33]
+F | Jamaica-179 St | Forest Hills-71 Av
+J | [M18] | [M20]
+GS | Grand Central-42 St | Times Sq-42 St
+A | Rockaway Blvd | Ozone Park-Lefferts Blvd
+N | [D43] | [N02]
+4 | [234] | [423]
+L | [L29] | [L24]
+GS | [901] | [902]
+3 | New Lots Av | Franklin Av-Medgar Evers College
+F | Kew Gardens-Union Tpke | Jamaica-179 St
+G | Court Sq | Hoyt-Schermerhorn Sts
+5 | [222] | [416]
+L | 8 Av | Canarsie-Rockaway Pkwy
+5 | [247] | [245]
+Q | [D31] | [D42]
+2 | [245] | [201]
+FS | [S04] | [S01]
+5 | [213] | [504]
+Q | [R30] | [Q05]
+6 | [621] | [601]
+4 | Woodlawn | [415]
+6 | [622] | [636]
+4 | [413] | [402]
+M | Middle Village-Metropolitan Av | Myrtle Av
+L | [L03] | [L20]
+L | [L29] | [L01]
+3 | New Lots Av | Franklin Av-Medgar Evers College
+1 | South Ferry | 231 St
+D | Norwood-205 St | Coney Island-Stillwell Av
+7 | 74 St-Broadway | Flushing-Main St
+N | Queensboro Plaza | Astoria-Ditmars Blvd
+R | 59 St | Bay Ridge-95 St

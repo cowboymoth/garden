@@ -1,0 +1,69 @@
+T0 03:35
+OPEN: H | Rockaway Park-Beach 116 St | Broad Channel; A | Broad Channel | Far Rockaway-Mott Av; A | Far Rockaway-Mott Av | Rockaway Blvd; A | Ozone Park-Lefferts Blvd | Inwood-207 St; 1 | 215 St | Van Cortlandt Park-242 St; 1 | Van Cortlandt Park-242 St | South Ferry; 4 | Bowling Green | Brooklyn Bridge-City Hall; 6 | Brooklyn Bridge-City Hall | Pelham Bay Park; 5 | Morris Park | Eastchester-Dyre Av; 2 | Wakefield-241 St | [222]; 4 | [415] | Woodlawn; D | Norwood-205 St | Coney Island-Stillwell Av
+END: F | Coney Island-Stillwell Av | Jackson Hts-Roosevelt Av; 7 | 74 St-Broadway | Flushing-Main St; 7 | Flushing-Main St | Queensboro Plaza; N | Queensboro Plaza | Astoria-Ditmars Blvd
+B three
+3 | Harlem-148 St | New Lots Av
+3 | New Lots Av | Harlem-148 St
+B ell
+L | Livonia Av | Canarsie-Rockaway Pkwy ; L | Canarsie-Rockaway Pkwy | 8 Av
+L | 8 Av | Canarsie-Rockaway Pkwy ; L | Canarsie-Rockaway Pkwy | Livonia Av
+L | Livonia Av | Canarsie-Rockaway Pkwy ; L | Canarsie-Rockaway Pkwy | Myrtle-Wyckoff Avs
+L | Myrtle-Wyckoff Avs | 8 Av
+B wtc
+E | [A31] | World Trade Center
+E | World Trade Center | [A31]
+B jm
+J | Broad St | Myrtle Av ; M | Myrtle Av | Middle Village-Metropolitan Av ; M | Middle Village-Metropolitan Av | Myrtle Av ; J | Myrtle Av | Jamaica Center-York College
+J | Jamaica Center-York College | Myrtle Av ; M | Myrtle Av | Middle Village-Metropolitan Av ; M | Middle Village-Metropolitan Av | Myrtle Av ; J | Myrtle Av | Broad St
+J | Broad St | Jamaica Center-York College
+J | Jamaica Center-York College | Broad St
+B em
+M | Myrtle-Wyckoff Avs | Middle Village-Metropolitan Av ; M | Middle Village-Metropolitan Av | Myrtle-Wyckoff Avs
+M | Myrtle Av | Middle Village-Metropolitan Av ; M | Middle Village-Metropolitan Av | Myrtle Av
+B jam
+E | Jamaica Center-York College | Jamaica-Van Wyck ; F | Sutphin Blvd | Jamaica-179 St ; F | Jamaica-179 St | 5 Av/53 St
+E | Jamaica Center-York College | Jamaica-Van Wyck ; F | Sutphin Blvd | Jamaica-179 St ; F | Jamaica-179 St | Forest Hills-71 Av ; R | Forest Hills-71 Av | Jackson Hts-Roosevelt Av ; F | Jackson Hts-Roosevelt Av | 42 St-Bryant Pk
+F | 5 Av/53 St | Jamaica-179 St ; E | Jamaica Center-York College | Jamaica-Van Wyck
+B sev1
+7 | 5 Av | 34 St-Hudson Yards ; 7 | 34 St-Hudson Yards | Grand Central-42 St ; GS | Grand Central-42 St | Times Sq-42 St ; 7 | Times Sq-42 St | Court Sq
+GS | Grand Central-42 St | Times Sq-42 St ; 7 | Times Sq-42 St | 34 St-Hudson Yards ; 7 | 34 St-Hudson Yards | Court Sq
+GS | Times Sq-42 St | Grand Central-42 St ; 7 | Grand Central-42 St | 34 St-Hudson Yards ; 7 | 34 St-Hudson Yards | Court Sq
+B gee
+G | Court Sq | Fulton St
+G | Fulton St | Court Sq
+G | Court Sq | Hoyt-Schermerhorn Sts
+G | Hoyt-Schermerhorn Sts | Court Sq
+B bh
+4 | Borough Hall | Nevins St
+4 | Nevins St | Borough Hall
+B bayr
+R | Queens Plaza | Bay Ridge-95 St
+R | Bay Ridge-95 St | Queens Plaza
+R | Lexington Av/59 St | Bay Ridge-95 St
+R | Bay Ridge-95 St | Lexington Av/59 St
+R | Court St | Bay Ridge-95 St
+B sb
+N | 59 St | Coney Island-Stillwell Av
+N | Coney Island-Stillwell Av | 59 St
+N | 8 Av | Coney Island-Stillwell Av
+B bs
+Q | Coney Island-Stillwell Av | Prospect Park
+Q | Prospect Park | Coney Island-Stillwell Av
+Q | Coney Island-Stillwell Av | Newkirk Plaza
+Q | Newkirk Plaza | Coney Island-Stillwell Av
+B fs
+FS | Prospect Park | Franklin Av ; FS | Franklin Av | Botanic Garden
+FS | Botanic Garden | Franklin Av ; FS | Franklin Av | Prospect Park
+FS | Prospect Park | Franklin Av
+FS | Franklin Av | Prospect Park
+B nost
+5 | Franklin Av-Medgar Evers College | Flatbush Av-Brooklyn College
+5 | Flatbush Av-Brooklyn College | Franklin Av-Medgar Evers College
+B bn
+Q | Newkirk Plaza | 96 St
+Q | 96 St | Newkirk Plaza
+Q | Prospect Park | 96 St
+Q | 96 St | Prospect Park
+B ast
+N | Astoria-Ditmars Blvd | Whitehall St-South Ferry
+N | Queensboro Plaza | Astoria-Ditmars Blvd

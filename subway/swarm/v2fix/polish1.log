@@ -1,0 +1,26 @@
+loaded 475 stations, 16953 trips (2 days), 461618 connections in 425ms
+hand seed: 28:34:30 (first train 01:40:30), 40 legs kept
+greedy: 8 complete routes, best 28:34:30, median 28:34:30 (1s)
+  [   0s] worker 0 new best 28:14:30 (40 legs)
+  [   4s] worker 0 new best 27:54:30 (33 legs)
+  [   9s] worker 0 new best 27:44:00 (33 legs)
+  [   9s] worker 0 new best 27:39:30 (31 legs)
+  [  12s] worker 1 new best 27:24:30 (31 legs)
+  [  17s] worker 0 new best 27:04:30 (31 legs)
+  [  18s] worker 1 new best 27:03:00 (29 legs)
+  [  23s] worker 1 new best 26:43:00 (29 legs)
+  [  24s] worker 1 new best 26:40:00 (28 legs)
+  [  40s] worker 1 new best 26:20:00 (28 legs)
+  [  47s] worker 0 new best 26:00:00 (27 legs)
+annealing evals: 73928
+unreachable Times Sq-42 St from Harlem-148 St 23:36:00 nvis 396
+station-order seed decodes to 298261:37:04
+  [   0s] perm worker 0 new best 27:20:00
+  [   2s] perm worker 0 new best 27:01:30
+  [  96s] perm worker 0 new best 26:40:00
+  [ 104s] perm worker 1 new best 26:20:00
+  [ 161s] perm worker 1 new best 26:00:00
+perm annealing evals: ~160000
+
+BEST ROUTE: 26:00:00  (first train 03:22:00, last new station +1 05:22:00), 475/475 stations, ~28.2 km on foot
+wrote /Users/arakelian/Desktop/garden/subway/swarm/v2fix/polished.json

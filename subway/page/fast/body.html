@@ -1,0 +1,29 @@
+<section><div class="w">
+<h2>The lead builds slowly, then the evening decides it</h2>
+<p class="note">How many minutes ahead the fast runner is, measured each time it reaches a new station count, plotted against its clock.</p>
+<canvas id="lead" aria-label="Chart of the fast runner's lead in minutes through the day"></canvas>
+<div class="two" style="margin-top:18px">
+<div><h2 style="font-size:20px">Morning: speed buys nothing yet</h2><p>Until about 8:00 both runners reach every station at the same minute. The faster legs between stations just turn into longer waits on the platform for the very same trains. That's because overnight and early-morning trains run every 15–20 minutes.</p></div>
+<div><h2 style="font-size:20px">Daytime: earlier trains, compounding</h2><p>Once trains come every few minutes, each faster run means boarding an earlier train. By late afternoon the fast runner is about 35 minutes ahead, and by the Bronx 6 it's a full hour.</p></div>
+</div>
+</div></section>
+<section><div class="w">
+<h2>The decisive train: the Bronx 6 from Pelham Bay Park</h2>
+<p>Both runners ride the 6 from Pelham Bay Park to Brooklyn Bridge. The fast runner boards at <b>20:48</b>, a local that stops everywhere: <b>36 new stations</b>. The 7 mph runner arrives an hour later and boards the <b>22:03</b>. In the recorded data that train ran express through the South Bronx (its trip ID marks it as an express run), skipping 9 stations, from St Lawrence Av to Brook Av. It collects only 25. Those skipped stations then cost the slow runner a separate trip at the end of the night.</p>
+<div id="tls"></div>
+<p class="lab">Timeline from 20:00 to 02:00. Red mark: the fast runner's finish, 23:35:01.</p>
+</div></section>
+<section><div class="w">
+<h2>Where the running happens</h2>
+<p class="note">Every run between stations in the fast plan, longest first, with the same run at 7 mph. The fast runner spends 151 minutes running across the day, against 208 at 7 mph. The direct saving is 57 minutes; the rest of the two hours comes from catching earlier trains.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>From</th><th>To</th><th>Fast</th><th>7 mph</th></tr></thead><tbody id="runs"></tbody></table></div>
+</div></section>
+<section><div class="w">
+<h2>How sure is this?</h2>
+<ul class="note">
+<li>The route is fixed. It wasn't tuned to Dec 9: it's our best general route, replayed on the trains recorded that day (subwaydata.nyc archive of the MTA real-time feed).</li>
+<li>The model reproduces Percepta's published May 26 replay within 2 minutes: 472 stations, 30-second same-station changes, Percepta's street-routed run times (scaled for the faster runner).</li>
+<li>Dec 9 is a good day for this route, not a typical one. Across 78 recorded days the fast runner beats 21:14:42 once; the median day is 28:31.</li>
+<li>The runner needs to repeat runs of 1–2 miles at about 6:30–7:00 per mile across a 21-hour day. The longest is Beach 67 St to Rockaway Park at 2 am.</li>
+</ul>
+</div></section>

@@ -1,0 +1,33 @@
+T0 03:10
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | Rockaway Blvd
+A | Rockaway Blvd | Ozone Park-Lefferts Blvd
+A | Rockaway Blvd | Inwood-207 St
+1 | 215 St | Van Cortlandt Park-242 St
+4 | Woodlawn | [415]
+2 | [222] | Wakefield-241 St
+5 | Eastchester-Dyre Av | Morris Park
+6X | Pelham Bay Park | Parkchester
+6 | Parkchester | Brooklyn Bridge-City Hall
+4 | Brooklyn Bridge-City Hall | [423]
+3 | [232] | Park Place
+2 | Park Place | Flatbush Av-Brooklyn College
+5 | Flatbush Av-Brooklyn College | Franklin Av-Medgar Evers College
+3 | Franklin Av-Medgar Evers College | New Lots Av
+L | Livonia Av | Canarsie-Rockaway Pkwy
+L | Canarsie-Rockaway Pkwy | 8 Av
+F | 14 St | Coney Island-Stillwell Av
+Q | Coney Island-Stillwell Av | 96 St
+J | Broad St | Jamaica Center-York College
+E | Jamaica Center-York College | Kew Gardens-Union Tpke
+F | Kew Gardens-Union Tpke | Jamaica-179 St
+F | Jamaica-179 St | Coney Island-Stillwell Av
+Q | Coney Island-Stillwell Av | 96 St
+4 | 125 St | 138 St-Grand Concourse
+3 | Harlem-148 St | 96 St
+2 | 96 St | Times Sq-42 St
+GS | Times Sq-42 St | Grand Central-42 St
+7 | Grand Central-42 St | Flushing-Main St
+7 | Flushing-Main St | Court Sq
+G | Court Sq | Hoyt-Schermerhorn Sts

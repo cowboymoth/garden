@@ -1,0 +1,28 @@
+T0 03:50
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | Inwood-207 St
+#BODY
+N | [R03] | [R01]   # Astoria Blvd -> Astoria-Ditmars Blvd
+J | [M23] | [G05]   # Broad St -> Jamaica Center-York College
+GS | [901] | [902]   # Grand Central-42 St -> Times Sq-42 St
+E | [G08] | [A30]   # Forest Hills-71 Av -> 23 St
+5 | [640] | [501]   # Brooklyn Bridge-City Hall -> Eastchester-Dyre Av
+2 | [201] | [221]   # Wakefield-241 St -> 3 Av-149 St
+6 | [601] | [637]   # Pelham Bay Park -> Bleecker St
+1 | [142] | [101]   # South Ferry -> Van Cortlandt Park-242 St
+3 | [301] | [254]   # Harlem-148 St -> Junius St
+A | [A65] | [A42]   # Ozone Park-Lefferts Blvd -> Hoyt-Schermerhorn Sts
+7 | [726] | [701]   # 34 St-Hudson Yards -> Flushing-Main St
+Q | [D42] | [Q05]   # W 8 St-NY Aquarium -> 96 St
+W | [N10] | [R11]   # 86 St -> Lexington Av/59 St
+F | [D42] | [F01]   # W 8 St-NY Aquarium -> Jamaica-179 St
+L | [L29] | [L01]   # Canarsie-Rockaway Pkwy -> 8 Av
+5 | [629] | [247]   # 59 St -> Flatbush Av-Brooklyn College
+FS | [D26] | [S01]   # Prospect Park -> Franklin Av
+4 | [401] | [624]   # Woodlawn -> 103 St
+M | [D18] | [M01]   # 23 St -> Middle Village-Metropolitan Av
+#END
+N | Queensboro Plaza | Astoria-Ditmars Blvd
+N | Astoria-Ditmars Blvd | 59 St
+R | 59 St | Bay Ridge-95 St

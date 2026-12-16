@@ -1,0 +1,9 @@
+RSA start: fit 9 days | under 1 | good 25:26:06 | p25 26:34:09 | median 28:12:39 | best 21:13:52
+           val 5 days | under 0 | good 27:27:20 | p25 27:34:34 | median 27:37:04 | best 27:20:06
+00:36:14 lns 20 raced-out 0 kicks 0 tried 200 (3.3/s) accepted 82 | current good 25:03:32 | fit best good 25:03:32 p25 26:42:50 | val best good 27:27:20 p25 27:34:34
+00:36:56 NEW BEST (fit good 24:54:11 p25 26:05:25 best 21:13:52) | VAL under 0 good 27:15:02 p25 27:20:06 median 27:34:48 best 27:09:59 | legs 51 start 2:26:00 -> swarm/near5/rsa_val272006.legs
+00:37:05 lns 36 raced-out 0 kicks 0 tried 400 (3.6/s) accepted 164 | current good 24:54:11 | fit best good 24:54:11 p25 26:05:25 | val best good 27:15:02 p25 27:20:06
+00:37:57 lns 54 raced-out 0 kicks 0 tried 600 (3.7/s) accepted 252 | current good 24:49:55 | fit best good 24:49:55 p25 26:05:25 | val best good 27:15:02 p25 27:20:06
+00:39:24 lns 79 raced-out 0 kicks 1 tried 800 (3.2/s) accepted 335 | current good 26:43:49 | fit best good 24:49:55 p25 26:05:25 | val best good 27:15:02 p25 27:20:06
+00:40:22 lns 95 raced-out 0 kicks 1 tried 1000 (3.2/s) accepted 415 | current good 26:09:58 | fit best good 24:49:55 p25 26:05:25 | val best good 27:15:02 p25 27:20:06
+00:41:40 lns 115 raced-out 0 kicks 2 tried 1200 (3.1/s) accepted 510 | current good 24:49:42 | fit best good 24:49:55 p25 26:05:25 | val best good 27:15:02 p25 27:20:06

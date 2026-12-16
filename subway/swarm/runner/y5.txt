@@ -1,0 +1,7 @@
+T0 04:50
+N | Coney Island-Stillwell Av | Astoria-Ditmars Blvd
+7 | [718] | Flushing-Main St
+7X | Flushing-Main St | 34 St-Hudson Yards
+E | World Trade Center | Jamaica Center-York College
+F | Jamaica-179 St | Coney Island-Stillwell Av
+Q | Coney Island-Stillwell Av | 96 St

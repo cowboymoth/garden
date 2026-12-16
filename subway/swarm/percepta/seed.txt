@@ -1,0 +1,38 @@
+T0 01:30
+H | [H15] | [H04]   # Rockaway Park-Beach 116 St -> Broad Channel
+A | [H04] | [H11]   # Broad Channel -> Far Rockaway-Mott Av
+A | [H11] | [A61]   # Far Rockaway-Mott Av -> Rockaway Blvd
+A | [A61] | [A65]   # Rockaway Blvd -> Ozone Park-Lefferts Blvd
+A | [A65] | [A61]   # Ozone Park-Lefferts Blvd -> Rockaway Blvd
+A | [A61] | [A02]   # Rockaway Blvd -> Inwood-207 St
+1 | [107] | [101]   # 215 St -> Van Cortlandt Park-242 St
+4 | [401] | [415]   # Woodlawn -> 149 St-Hostos
+2 | [222] | [201]   # 149 St-Hostos -> Wakefield-241 St
+5 | [501] | [505]   # Eastchester-Dyre Av -> Morris Park
+6X | [601] | [608]   # Pelham Bay Park -> Parkchester
+6 | [608] | [640]   # Parkchester -> Brooklyn Bridge-City Hall
+4 | [640] | [250]   # Brooklyn Bridge-City Hall -> Crown Hts-Utica Av
+3 | [250] | [257]   # Crown Hts-Utica Av -> New Lots Av
+L | [L26] | [L29]   # Livonia Av -> Canarsie-Rockaway Pkwy
+L | [L29] | [L01]   # Canarsie-Rockaway Pkwy -> 8 Av
+J | [M23] | [G05]   # Broad St -> Jamaica Center-York College
+E | [G05] | [G07]   # Jamaica Center-York College -> Jamaica-Van Wyck
+F | [F01] | [G08]   # Jamaica-179 St -> Forest Hills-71 Av
+R | [G08] | [G21]   # Forest Hills-71 Av -> Queens Plaza
+7 | [718] | [701]   # Queensboro Plaza -> Flushing-Main St
+7 | [701] | [726]   # Flushing-Main St -> 34 St-Hudson Yards
+1 | [128] | [142]   # 34 St-Penn Station -> South Ferry
+R | [R27] | [R45]   # Whitehall St-South Ferry -> Bay Ridge-95 St
+D | [B12] | [D43]   # 9 Av -> Coney Island-Stillwell Av
+F | [D43] | [D15]   # Coney Island-Stillwell Av -> 47-50 Sts-Rockefeller Ctr
+Q | [R14] | [D43]   # 57 St-7 Av -> Coney Island-Stillwell Av
+FS | [D26] | [S01]   # Prospect Park -> Franklin Av
+2 | [239] | [247]   # Franklin Av-Medgar Evers College -> Flatbush Av-Brooklyn College
+2 | [247] | [222]   # Flatbush Av-Brooklyn College -> 149 St-Hostos
+3 | [302] | [301]   # 145 St -> Harlem-148 St
+D | [D13] | [D01]   # 145 St -> Norwood-205 St
+D | [D01] | [A24]   # Norwood-205 St -> 59 St-Columbus Circle
+M | [D15] | [M01]   # 47-50 Sts-Rockefeller Ctr -> Middle Village-Metropolitan Av
+G | [G22] | [F27]   # Court Sq -> Church Av
+GS | [901] | [902]   # Grand Central-42 St -> Times Sq-42 St
+N | [R01] | [D43]   # Astoria-Ditmars Blvd -> Coney Island-Stillwell Av

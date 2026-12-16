@@ -1,0 +1,14 @@
+T0 23:40
+7 | Flushing-Main St | 34 St-Hudson Yards
+A | 34 St-Penn Station | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | Broad Channel
+H | Broad Channel | Rockaway Park-Beach 116 St
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Rockaway Blvd
+A | Rockaway Blvd | Ozone Park-Lefferts Blvd
+A | Rockaway Blvd | Inwood-207 St
+1 | 215 St | Van Cortlandt Park-242 St
+D | Norwood-205 St | Coney Island-Stillwell Av
+W | 86 St | 59 St
+R | 59 St | Bay Ridge-95 St
+R | Bay Ridge-95 St | Forest Hills-71 Av

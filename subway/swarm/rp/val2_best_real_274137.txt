@@ -1,0 +1,31 @@
+loaded 475 stations, 16284 trips (2 days), 429372 connections in 10.733s
+pool [2026-09-04 2026-09-25 2026-10-13 2026-11-02 2026-11-19 2026-12-07] | modes [proactive reactive] | H=1500 lag=240 margin=240 tight=75 M=8 ms=1500 ride=300
+DAY 2026-09-09 rigid 29:19:55 | proactive 29:30:35 (replans 23 adopt 1 alight 1, 6s) | reactive 29:19:55 (replans 8 adopt 0 alight 0, 2s) leak=0
+DAY 2026-09-21 rigid 27:01:45 | proactive 27:01:45 (replans 16 adopt 0 alight 0, 4s) | reactive 30:09:32 (replans 8 adopt 1 alight 0, 1s) leak=0
+DAY 2026-10-05 rigid 26:49:52 | proactive 26:49:52 (replans 19 adopt 0 alight 0, 5s) | reactive 26:49:52 (replans 5 adopt 0 alight 0, 1s) leak=0
+DAY 2026-10-09 rigid 25:30:58 | proactive 25:30:58 (replans 14 adopt 0 alight 0, 4s) | reactive 25:30:58 (replans 4 adopt 0 alight 0, 1s) leak=0
+DAY 2026-10-15 rigid 26:13:20 | proactive 25:35:10 (replans 18 adopt 1 alight 0, 4s) | reactive 26:13:20 (replans 4 adopt 0 alight 0, 1s) leak=0
+DAY 2026-10-30 rigid 23:36:19 | proactive 23:20:25 (replans 10 adopt 1 alight 0, 4s) | reactive 23:20:25 (replans 3 adopt 1 alight 0, 1s) leak=0
+DAY 2026-11-09 rigid 24:15:20 | proactive 24:11:05 (replans 27 adopt 1 alight 0, 7s) | reactive 24:11:05 (replans 7 adopt 1 alight 0, 1s) leak=0
+DAY 2026-11-18 rigid 25:19:07 | proactive 25:19:07 (replans 25 adopt 0 alight 0, 5s) | reactive 25:19:07 (replans 7 adopt 0 alight 0, 1s) leak=0
+DAY 2026-11-23 rigid 32:13:27 | proactive 32:13:27 (replans 26 adopt 0 alight 0, 6s) | reactive 32:13:27 (replans 5 adopt 0 alight 0, 1s) leak=0
+DAY 2026-11-30 rigid 31:28:17 | proactive 31:28:17 (replans 23 adopt 1 alight 0, 5s) | reactive 31:28:17 (replans 6 adopt 0 alight 0, 1s) leak=0
+DAY 2026-12-09 rigid 23:56:56 | proactive 23:41:30 (replans 32 adopt 2 alight 0, 8s) | reactive 23:41:30 (replans 8 adopt 1 alight 0, 1s) leak=0
+       80.09 real        84.12 user         1.10 sys
+          1579515904  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              123869  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                4511  signals received
+                3537  voluntary context switches
+               59239  involuntary context switches
+        924060687139  instructions retired
+        277468368381  cycles elapsed
+          1728745664  peak memory footprint

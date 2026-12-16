@@ -1,0 +1,44 @@
+loaded 472 stations, 16539 trips (2 days), 434689 connections in 2.301s
+BAD LEG: {A A65 A55}
+02:22:35-02:30:00 ride A   Far Rockaway-Mott Av           -> Beach 67 St                    +6    6
+02:30:00-02:59:41 walk     Beach 67 St                    -> Rockaway Park-Beach 116 St     +0    6
+03:00:30-03:08:02 ride H   Rockaway Park-Beach 116 St     -> Broad Channel                  +5   11
+03:14:35-03:27:35 ride A   Broad Channel                  -> Rockaway Blvd                  +4   15
+03:27:35-03:34:20 ride A   Rockaway Blvd                  -> Euclid Av                      +4   19
+03:34:20-04:04:10 ride A   Euclid Av                      -> Chambers St                    +17  36
+04:04:10-04:07:10 walk     Chambers St                    -> Park Place                     +0   36
+04:16:15-04:37:26 ride 2   Park Place                     -> Franklin Av-Medgar Evers Colle +12  48
+05:09:44-05:22:44 ride 2   Franklin Av-Medgar Evers Colle -> Flatbush Av-Brooklyn College   +7   55
+05:35:00-05:46:38 ride 2   Flatbush Av-Brooklyn College   -> Franklin Av-Medgar Evers Colle +0   55
+05:46:38-05:49:38 walk     Franklin Av-Medgar Evers Colle -> Botanic Garden                 +0   55
+05:52:21-05:54:12 ride FS  Botanic Garden                 -> Franklin Av                    +3   58
+06:00:00-06:07:16 ride FS  Franklin Av                    -> Botanic Garden                 +0   58
+06:07:16-06:10:16 walk     Botanic Garden                 -> Franklin Av-Medgar Evers Colle +0   58
+06:17:41-06:22:02 ride 3   Franklin Av-Medgar Evers Colle -> Crown Hts-Utica Av             +3   61
+06:22:32-06:35:59 ride 3   Crown Hts-Utica Av             -> New Lots Av                    +7   68
+06:39:00-06:41:10 ride 3   New Lots Av                    -> Pennsylvania Av                +0   68
+06:41:10-06:49:33 walk     Pennsylvania Av                -> Sutter Av                      +0   68
+06:49:36-06:55:52 ride L   Sutter Av                      -> Canarsie-Rockaway Pkwy         +5   73
+06:59:00-07:40:06 ride L   Canarsie-Rockaway Pkwy         -> 8 Av                           +18  91
+07:40:06-07:41:36 walk     8 Av                           -> 14 St                          +0   91
+07:42:50-07:45:05 ride E   14 St                          -> W 4 St-Wash Sq                 +2   93
+07:45:05-07:48:05 walk     W 4 St-Wash Sq                 -> W 4 St-Wash Sq                 +0   93
+07:56:15-08:31:35 ride M   W 4 St-Wash Sq                 -> Forest Hills-71 Av             +22 115
+08:35:15-08:47:00 ride F   Forest Hills-71 Av             -> Jamaica-179 St                 +7  122
+08:49:40-08:53:05 ride F   Jamaica-179 St                 -> Parsons Blvd                   +0  122
+08:53:05-09:00:08 walk     Parsons Blvd                   -> Jamaica Center-York College    +0  122
+09:00:30-09:03:25 ride J   Jamaica Center-York College    -> Sutphin Blvd-Archer Av-JFK Air +2  124
+09:05:30-09:07:20 ride E   Sutphin Blvd-Archer Av-JFK Air -> Jamaica-Van Wyck               +1  125
+09:07:20-09:17:17 walk     Jamaica-Van Wyck               -> 121 St                         +0  125
+09:18:40-09:47:06 ride J   121 St                         -> Myrtle Av                      +14 139
+09:56:31-10:08:37 ride M   Myrtle Av                      -> Middle Village-Metropolitan Av +7  146
+10:15:30-10:42:27 ride M   Middle Village-Metropolitan Av -> Delancey St-Essex St           +5  151
+10:47:32-10:53:28 ride J   Delancey St-Essex St           -> Broad St                       +5  156
+10:53:28-10:59:46 walk     Broad St                       -> South Ferry                    +0  156
+11:03:00-11:57:30 ride 1   South Ferry                    -> 238 St                         +37 193
+11:57:30-12:03:52 walk     238 St                         -> Van Cortlandt Park-242 St      +0  193
+12:07:00-12:12:48 ride 1   Van Cortlandt Park-242 St      -> 215 St                         +1  194
+12:12:48-12:18:08 walk     215 St                         -> Inwood-207 St                  +0  194
++1 23:46:12-+1 23:48:08 ride A   Inwood-207 St                  -> 168 St                         +4  198
+covered 198/472, first train 02:22:35, now +1 23:48:08, elapsed 45:25:33
+MISSING: Wakefield-241 St[201] Nereid Av[204] 233 St[205] 225 St[206] 219 St[207] Gun Hill Rd[208] Burke Av[209] Allerton Av[210] Pelham Pkwy[211] Bronx Park East[212] E 180 St[213] West Farms Sq-E Tremont Av[214] 174 St[215] Freeman St[216] Simpson St[217] Intervale Av[218] Prospect Av[219] Jackson Av[220] 3 Av-149 St[221] 149 St-Hostos[222] 135 St[224] 125 St[225] 116 St[226] 110 St-Malcolm X Plaza[227] Harlem-148 St[301] 145 St[302] Woodlawn[401] Mosholu Pkwy[402] Bedford Park Blvd-Lehman College[405] Kingsbridge Rd[406] Fordham Rd[407] 183 St[408] Burnside Av[409] 176 St[410] Mt Eden Av[411] 170 St[412] 167 St[413] 161 St-Yankee Stadium[414] 149 St-Hostos[415] 138 St-Grand Concourse[416] Fulton St[418] Wall St[419] Bowling Green[420] Borough Hall[423] Eastchester-Dyre Av[501] Baychester Av[502] Gun Hill Rd[503] Pelham Pkwy[504] Morris Park[505] Pelham Bay Park[601] Buhre Av[602] Middletown Rd[603] Westchester Sq-E Tremont Av[604] Zerega Av[606] Castle Hill Av[607] Parkchester[608] St Lawrence Av[609] Morrison Av-Soundview[610] Elder Av[611] Whitlock Av[612] Hunts Point Av[613] Longwood Av[614] E 149 St[615] E 143 St-St Mary's St[616] Cypress Av[617] Brook Av[618] 3 Av-138 St[619] 125 St[621] 116 St[622] 110 St[623] 103 St[624] 96 St[625] 86 St[626] 77 St[627] 68 St-Hunter College[628] 59 St[629] 51 St[630] Grand Central-42 St[631] 33 St[632] 28 St[633] 23 St-Baruch College[634] 14 St-Union Sq[635] Astor Pl[636] Bleecker St[637] Spring St[638] Canal St[639] Brooklyn Bridge-City Hall[640] Flushing-Main St[701] Mets-Willets Point[702] 111 St[705] 103 St-Corona Plaza[706] Junction Blvd[707] 90 St-Elmhurst Av[708] 82 St-Jackson Hts[709] 74 St-Broadway[710] 69 St[711] 61 St-Woodside[712] 52 St[713] 46 St-Bliss St[714] 40 St-Lowery St[715] 33 St-Rawson St[716] Queensboro Plaza[718] Court Sq[719] Hunters Point Av[720] Vernon Blvd-Jackson Av[721] Grand Central-42 St[723] 5 Av[724] Times Sq-42 St[725] 34 St-Hudson Yards[726] Grand Central-42 St[901] Times Sq-42 St[902] Dyckman St[A03] 190 St[A05] 181 St[A06] 175 St[A07] 145 St[A12] 135 St[A14] 125 St[A15] 116 St[A16] Cathedral Pkwy (110 St)[A17] 103 St[A18] 96 St[A19] 86 St[A20] 81 St-Museum of Natural History[A21] 72 St[A22] 59 St-Columbus Circle[A24] 50 St[A25] 42 St-Port Authority Bus Terminal[A27] 34 St-Penn Station[A28] 23 St[A30] Spring St[A33] Canal St[A34] 9 Av[B12] Fort Hamilton Pkwy[B13] 50 St[B14] 55 St[B15] 62 St[B16] 71 St[B17] 79 St[B18] 18 Av[B19] 20 Av[B20] Bay Pkwy[B21] 25 Av[B22] Bay 50 St[B23] Norwood-205 St[D01] Bedford Park Blvd[D03] Kingsbridge Rd[D04] Fordham Rd[D05] 182-183 Sts[D06] Tremont Av[D07] 174-175 Sts[D08] 170 St[D09] 167 St[D10] 161 St-Yankee Stadium[D11] 155 St[D12] 145 St[D13] 7 Av[D14] Broadway-Lafayette St[D21] Grand St[D22] Atlantic Av-Barclays Ctr[D24] 7 Av[D25] Prospect Park[D26] Parkside Av[D27] Church Av[D28] Beverley Rd[D29] Cortelyou Rd[D30] Newkirk Plaza[D31] Avenue H[D32] Avenue J[D33] Avenue M[D34] Kings Hwy[D35] Avenue U[D37] Neck Rd[D38] Sheepshead Bay[D39] Brighton Beach[D40] Ocean Pkwy[D41] W 8 St-NY Aquarium[D42] Coney Island-Stillwell Av[D43] World Trade Center[E01] Court Sq-23 St[F09] Lexington Av/53 St[F11] 5 Av/53 St[F12] 2 Av[F14] Delancey St-Essex St[F15] East Broadway[F16] York St[F18] Bergen St[F20] Carroll St[F21] Smith-9 Sts[F22] 4 Av-9 St[F23] 7 Av[F24] 15 St-Prospect Park[F25] Fort Hamilton Pkwy[F26] Church Av[F27] Ditmas Av[F29] 18 Av[F30] Avenue I[F31] Bay Pkwy[F32] Avenue N[F33] Avenue P[F34] Kings Hwy[F35] Avenue U[F36] Avenue X[F38] Neptune Av[F39] Queens Plaza[G21] Court Sq[G22] 21 St[G24] Greenpoint Av[G26] Nassau Av[G28] Metropolitan Av[G29] Broadway[G30] Flushing Av[G31] Myrtle-Willoughby Avs[G32] Bedford-Nostrand Avs[G33] Classon Av[G34] Clinton-Washington Avs[G35] Fulton St[G36] Chauncey St[J28] Halsey St[J29] Gates Av[J30] Kosciuszko St[J31] Wilson Av[L20] 8 Av[N02] Fort Hamilton Pkwy[N03] New Utrecht Av[N04] 18 Av[N05] 20 Av[N06] Bay Pkwy[N07] Kings Hwy[N08] Avenue U[N09] 86 St[N10] Canal St[Q01] 72 St[Q03] 86 St[Q04] 96 St[Q05] Astoria-Ditmars Blvd[R01] Astoria Blvd[R03] 30 Av[R04] Broadway[R05] 36 Av[R06] 39 Av-Dutch Kills[R08] Queensboro Plaza[R09] Lexington Av/59 St[R11] 5 Av/59 St[R13] 57 St-7 Av[R14] 49 St[R15] Times Sq-42 St[R16] 34 St-Herald Sq[R17] 28 St[R18] 23 St[R19] 14 St-Union Sq[R20] 8 St-NYU[R21] Prince St[R22] Canal St[R23] City Hall[R24] Cortlandt St[R25] Rector St[R26] Whitehall St-South Ferry[R27] Court St[R28] Jay St-MetroTech[R29] DeKalb Av[R30] Atlantic Av-Barclays Ctr[R31] Union St[R32] 4 Av-9 St[R33] Prospect Av[R34] 25 St[R35] 36 St[R36] 45 St[R39] 53 St[R40] 59 St[R41] Bay Ridge Av[R42] 77 St[R43] 86 St[R44] Bay Ridge-95 St[R45]

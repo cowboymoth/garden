@@ -1,0 +1,40 @@
+start +1 18:46:30 6
+it 0 best dit +1 12:42:30 end +1 15:42:30 miss 1
+it 16 best dit +1 12:55:00 end +1 15:49:00 miss 0
+it 54 best dit +1 12:04:30 end +1 15:01:00 miss 3
+it 112 best dit +1 08:17:30 end +1 11:10:30 miss 17
+it 116 best dit +1 08:27:30 end +1 11:18:00 miss 16
+it 197 best dit +1 08:05:30 end +1 11:03:30 miss 17
+it 198 best dit +1 07:43:30 end +1 10:39:30 miss 17
+it 201 best dit +1 07:23:30 end +1 10:14:00 miss 18
+it 202 best dit +1 06:35:30 end +1 09:25:00 miss 21
+it 216 best dit +1 05:51:30 end +1 08:44:00 miss 20
+it 230 best dit +1 04:20:00 end +1 07:14:30 miss 26
+it 1020 best dit +1 03:40:00 end +1 06:41:30 miss 26
+it 1917 best dit +1 04:54:00 end +1 07:49:30 miss 21
+it 2356 best dit +1 03:20:00 end +1 06:41:30 miss 26
+it 2436 best dit +1 02:40:00 end +1 06:41:30 miss 27
+it 2639 best dit +1 02:40:00 end +1 06:41:30 miss 26
+it 2723 best dit +1 02:19:00 end +1 06:41:30 miss 24
+it 2761 best dit +1 02:01:30 end +1 06:41:30 miss 24
+it 4011 best dit +1 04:54:00 end +1 07:49:30 miss 12
+it 4106 best dit +1 04:38:30 end +1 07:36:30 miss 11
+it 4138 best dit +1 03:40:00 end +1 06:41:30 miss 14
+it 4582 best dit +1 02:19:00 end +1 06:41:30 miss 18
+it 6511 best dit +1 01:01:30 end +1 06:41:30 miss 22
+it 8199 best dit +1 00:41:30 end +1 06:41:30 miss 21
+it 10807 best dit +1 00:41:30 end +1 06:41:30 miss 20
+it 14233 best dit +1 00:21:30 end +1 06:41:30 miss 21
+it 14691 best dit +1 00:21:30 end +1 06:41:30 miss 20
+it 14868 best dit 23:39:00 end +1 06:41:30 miss 22
+it 15675 best dit 23:26:30 end +1 06:41:30 miss 22
+it 15793 best dit +1 00:21:30 end +1 06:41:30 miss 18
+it 15824 best dit +1 00:21:30 end +1 06:41:30 miss 17
+it 18051 best dit +1 02:19:00 end +1 06:41:30 miss 9
+it 18064 best dit +1 02:01:30 end +1 06:41:30 miss 10
+it 18128 best dit +1 01:01:30 end +1 06:41:30 miss 13
+it 18137 best dit +1 00:21:30 end +1 06:41:30 miss 15
+it 19529 best dit +1 00:06:30 end +1 06:41:30 miss 15
+it 19914 best dit +1 00:41:30 end +1 06:41:30 miss 11
+it 19928 best dit +1 00:21:30 end +1 06:41:30 miss 10
+BEST +1 06:41:30 elapsed +1 02:41:00 miss ['Harlem-148 St', '145 St', 'Woodlawn', '104 St', '111 St', 'Ozone Park-Lefferts Blvd', 'World Trade Center', 'Jamaica-179 St', '169 St', 'Jamaica-Van Wyck']

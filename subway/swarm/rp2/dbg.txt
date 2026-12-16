@@ -1,0 +1,16 @@
+walk overrides: 50
+loaded 472 stations, 16756 trips (2 days), 443816 connections in 1.575s
+pool [] | modes [resolve] | H=1500 lag=240 margin=300 tight=75 M=8 ms=1000 ride=300
+  RS 05:12:07 r-slip keep: forecast +1 05:46:30 -> +1 05:46:30 (2398 iters), fins [107190]
+  RS 05:38:42 slip  ADOPT: forecast +1 06:05:00 -> +1 05:26:30 (2557 iters), fins [105990]
+  RS 05:50:22 r-fail keep: forecast +1 04:46:30 -> +1 04:46:30 (4094 iters), fins [103590]
+  RS 07:52:34 slip  ADOPT: forecast +1 05:06:30 -> +1 04:46:30 (4258 iters), fins [103590]
+  RS 08:24:11 r-fail keep: forecast +1 04:46:30 -> +1 04:46:30 (3392 iters), fins [103590]
+  RS 08:49:52 fail  keep: forecast +1 04:46:30 -> +1 04:46:30 (4560 iters), fins [103590]
+  RS 10:30:27 r-tight keep: forecast +1 04:46:30 -> +1 04:46:30 (2880 iters), fins [103590]
+  RS 14:31:56 fail  keep: forecast +1 04:46:30 -> +1 04:46:30 (10285 iters), fins [103590]
+  RS 15:15:10 fail  ADOPT: forecast +1 04:46:30 -> +1 04:26:30 (12314 iters), fins [102390]
+  RS 15:30:57 r-tight ADOPT: forecast +1 04:46:30 -> +1 04:26:30 (17441 iters), fins [102390]
+  RS 15:47:22 r-fail keep: forecast +1 04:26:30 -> +1 04:26:30 (16015 iters), fins [102390]
+  RS 15:59:02 r-slip ADOPT: forecast +1 05:06:30 -> +1 04:46:30 (21124 iters), fins [103590]
+DAY 2026-09-21 rigid 27:45:15 | rigidX 27:46:44 | resolve 29:52:05 (checks 138 solves 12 adopt 5 alight 1, 73s, leak 0) leak=0

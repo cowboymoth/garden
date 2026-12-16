@@ -1,0 +1,82 @@
+T0 03:35
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | Rockaway Blvd
+A | Ozone Park-Lefferts Blvd | Inwood-207 St
+1 | Van Cortlandt Park-242 St | South Ferry
+4 | Bowling Green | Brooklyn Bridge-City Hall
+6 | Brooklyn Bridge-City Hall | Pelham Bay Park
+4 | Bowling Green | 125 St
+5 | Morris Park | Eastchester-Dyre Av
+2 | Wakefield-241 St | [222]
+4 | [415] | Woodlawn
+1 | South Ferry | 96 St
+D | 9 Av | Coney Island-Stillwell Av
+D | [A24] | Norwood-205 St
+D | Norwood-205 St | Coney Island-Stillwell Av
+Q | Prospect Park | 96 St
+1 | 96 St | Van Cortlandt Park-242 St
+Q | 96 St | Coney Island-Stillwell Av
+Q | 96 St | Prospect Park
+3 | Harlem-148 St | New Lots Av
+L | Livonia Av | Canarsie-Rockaway Pkwy
+6 | Pelham Bay Park | Brooklyn Bridge-City Hall
+E | Jamaica Center-York College | World Trade Center
+2 | Wakefield-241 St | [222]
+J | Broad St | Broadway Junction
+D | [D13] | Coney Island-Stillwell Av
+J | Broadway Junction | Myrtle Av
+E | [A31] | World Trade Center
+Q | 96 St | Prospect Park
+E | Jamaica-Van Wyck | World Trade Center
+E | World Trade Center | Jamaica Center-York College
+J | Broadway Junction | Broad St
+2 | [222] | Wakefield-241 St
+D | Coney Island-Stillwell Av | 7 Av
+1 | 96 St | South Ferry
+6 | 125 St | Pelham Bay Park
+M | Middle Village-Metropolitan Av | Myrtle-Wyckoff Avs
+3 | Franklin Av-Medgar Evers College | New Lots Av
+E | Jamaica Center-York College | Court Sq-23 St
+1 | 96 St | South Ferry
+5 | [222] | 125 St
+E | Jamaica Center-York College | Jamaica-Van Wyck
+J | Broadway Junction | Broad St
+4 | Bowling Green | [415]
+J | Broadway Junction | Myrtle Av
+E | Court Sq-23 St | World Trade Center
+D | [A24] | Coney Island-Stillwell Av
+M | Myrtle-Wyckoff Avs | Middle Village-Metropolitan Av
+4 | [415] | Woodlawn
+4 | [415] | Woodlawn
+1 | Van Cortlandt Park-242 St | South Ferry
+Q | Prospect Park | Newkirk Plaza
+2 | Wakefield-241 St | 96 St
+E | World Trade Center | Jamaica Center-York College
+6 | Parkchester | Brooklyn Bridge-City Hall
+5 | Eastchester-Dyre Av | Morris Park
+J | Broadway Junction | Myrtle Av
+4 | Bowling Green | Brooklyn Bridge-City Hall
+4 | Brooklyn Bridge-City Hall | Bowling Green
+C | 168 St | Euclid Av
+L | Canarsie-Rockaway Pkwy | Broadway Junction
+D | Norwood-205 St | Coney Island-Stillwell Av
+5 | Morris Park | Eastchester-Dyre Av
+L | Canarsie-Rockaway Pkwy | Myrtle-Wyckoff Avs
+D | [D13] | Norwood-205 St
+1 | 215 St | Chambers St
+L | Myrtle-Wyckoff Avs | 8 Av
+J | Broadway Junction | Broad St
+E | [A31] | World Trade Center
+1 | Van Cortlandt Park-242 St | Chambers St
+Q | Prospect Park | Canal St
+6 | 96 St | Pelham Bay Park
+J | Broadway Junction | Broad St
+A | Inwood-207 St | [A24]
+D | Norwood-205 St | Coney Island-Stillwell Av
+D | Norwood-205 St | [D13]
+6 | 96 St | 116 St
+Q | Prospect Park | 96 St
+D | Norwood-205 St | 7 Av
+W | Astoria-Ditmars Blvd | 86 St
+F | Coney Island-Stillwell Av | Jamaica-179 St

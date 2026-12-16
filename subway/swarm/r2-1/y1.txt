@@ -1,0 +1,29 @@
+T0 03:50
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | Rockaway Blvd
+A | Rockaway Blvd | Ozone Park-Lefferts Blvd
+A | Ozone Park-Lefferts Blvd | Euclid Av
+C | Euclid Av | 168 St
+A | 168 St | Inwood-207 St
+1 | 207 St | Van Cortlandt Park-242 St
+1 | Van Cortlandt Park-242 St | South Ferry
+J | Broad St | Jamaica Center-York College
+F | Jamaica-179 St | Forest Hills-71 Av
+M | Forest Hills-71 Av | Middle Village-Metropolitan Av
+M | Middle Village-Metropolitan Av | Myrtle-Wyckoff Avs
+L | Myrtle-Wyckoff Avs | 8 Av
+E | 14 St | World Trade Center
+E | World Trade Center | Court Sq-23 St
+7 | Court Sq | 34 St-Hudson Yards
+GS | Times Sq-42 St | Grand Central-42 St
+7 | Grand Central-42 St | Court Sq
+G | Court Sq | Fulton St
+N | Atlantic Av-Barclays Ctr | Coney Island-Stillwell Av
+Q | Coney Island-Stillwell Av | 96 St
+6 | 96 St | 116 St
+6 | 116 St | Brooklyn Bridge-City Hall
+4 | Brooklyn Bridge-City Hall | Franklin Av-Medgar Evers College
+FS | Botanic Garden | Franklin Av
+FS | Franklin Av | Botanic Garden
+5 | Franklin Av-Medgar Evers College | Flatbush Av-Brooklyn College

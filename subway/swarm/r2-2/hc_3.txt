@@ -1,0 +1,75 @@
+T0 03:50
+H | Rockaway Park-Beach 116 St | Broad Channel
+A | Broad Channel | Far Rockaway-Mott Av
+A | Far Rockaway-Mott Av | Inwood-207 St
+1 | [103] | [101]
+5 | [222] | 125 St
+A | Far Rockaway-Mott Av | Inwood-207 St
+1 | [101] | [106]
+6 | [621] | [601]
+5 | [505] | [501]
+2 | [201] | [224]
+3 | [301] | [257]
+L | [L29] | [L01]
+J | [M23] | [M11]
+M | [M01] | [M11]
+J | [G05] | [G06]
+A | [A60] | [A65]
+F | [F06] | [F01]
+F | [F01] | [G08]
+L | Livonia Av | Canarsie-Rockaway Pkwy
+L | 8 Av | Canarsie-Rockaway Pkwy
+3 | Harlem-148 St | 135 St
+H | [H04] | [H12]
+M | [M08] | [M05]
+M | [M08] | [M01]
+R | [G08] | [G13]
+3 | [257] | [238]
+J | [M14] | [G05]
+3 | [257] | [224]
+4 | [621] | [416]
+7 | [726] | [723]
+GS | [901] | [902]
+L | [L02] | [L25]
+J | [M18] | [J15]
+7 | [720] | [719]
+Q | [D43] | [D27]
+J | Jamaica Center-York College | Myrtle Av
+F | Jamaica-179 St | Forest Hills-71 Av
+GS | [901] | [902]
+M | [M01] | [M11]
+FS | [S01] | [S03]
+J | [G05] | [M22]
+5 | Franklin Av-Medgar Evers College | Flatbush Av-Brooklyn College
+J | [G06] | [J28]
+J | [J21] | [M14]
+3 | Crown Hts-Utica Av | New Lots Av
+5 | [245] | [247]
+F | [G14] | [F01]
+E | Jamaica Center-York College | Kew Gardens-Union Tpke
+J | [G05] | [M23]
+A | [H11] | [A05]
+Q | [D28] | [Q05]
+N | Coney Island-Stillwell Av | 59 St
+Q | Avenue H | Coney Island-Stillwell Av
+Q | Avenue H | Coney Island-Stillwell Av
+6 | [622] | [638]
+A | Broad Channel | Far Rockaway-Mott Av
+E | 14 St | World Trade Center
+M | [M09] | [M01]
+3 | [257] | [239]
+6X | [601] | [606]
+E | 14 St | World Trade Center
+2 | [222] | Wakefield-241 St
+3 | Crown Hts-Utica Av | New Lots Av
+L | [L01] | [L17]
+6X | [601] | [613]
+4 | Brooklyn Bridge-City Hall | Borough Hall
+1 | South Ferry | Van Cortlandt Park-242 St
+D | Norwood-205 St | Coney Island-Stillwell Av
+F | Coney Island-Stillwell Av | Jackson Hts-Roosevelt Av
+7 | 74 St-Broadway | Flushing-Main St
+7 | Flushing-Main St | Queensboro Plaza
+N | Queensboro Plaza | Astoria-Ditmars Blvd
+N | Astoria-Ditmars Blvd | 59 St
+R | 59 St | Bay Ridge-95 St

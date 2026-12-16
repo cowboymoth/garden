@@ -1,0 +1,250 @@
+RSA start: fit 1 days | under 0 | good 22:41:04 | p25 22:41:04 | median 22:41:04 | best 22:41:04
+21:46:53 tried 200 (124.3/s) accepted 89 | current good 22:41:04 | fit best good 22:41:04 p25 22:41:04 | val best good 0:00:00 p25 0:00:00
+21:46:53 NEW BEST under 0 | p25 22:22:14 | median 22:22:14 | best day 22:22:14 | mean 22:22:14 | legs 59 | start 2:29:00 -> swarm/hd/2026-09-02_cool1/rsa_222214.legs
+21:46:56 NEW BEST under 0 | p25 22:22:14 | median 22:22:14 | best day 22:22:14 | mean 22:22:14 | legs 58 | start 2:27:00 -> swarm/hd/2026-09-02_cool1/rsa_222214.legs
+21:46:59 tried 400 (53.3/s) accepted 192 | current good 22:22:14 | fit best good 22:22:14 p25 22:22:14 | val best good 0:00:00 p25 0:00:00
+21:47:05 tried 600 (42.2/s) accepted 308 | current good 22:22:14 | fit best good 22:22:14 p25 22:22:14 | val best good 0:00:00 p25 0:00:00
+21:47:12 tried 800 (38.5/s) accepted 423 | current good 22:22:14 | fit best good 22:22:14 p25 22:22:14 | val best good 0:00:00 p25 0:00:00
+21:47:19 tried 1000 (36.4/s) accepted 558 | current good 22:22:14 | fit best good 22:22:14 p25 22:22:14 | val best good 0:00:00 p25 0:00:00
+21:47:26 tried 1200 (34.9/s) accepted 707 | current good 22:22:14 | fit best good 22:22:14 p25 22:22:14 | val best good 0:00:00 p25 0:00:00
+21:47:32 tried 1400 (34.1/s) accepted 861 | current good 22:22:14 | fit best good 22:22:14 p25 22:22:14 | val best good 0:00:00 p25 0:00:00
+21:47:39 tried 1600 (33.8/s) accepted 1007 | current good 22:22:14 | fit best good 22:22:14 p25 22:22:14 | val best good 0:00:00 p25 0:00:00
+21:47:45 tried 1800 (33.5/s) accepted 1142 | current good 22:22:14 | fit best good 22:22:14 p25 22:22:14 | val best good 0:00:00 p25 0:00:00
+21:47:52 tried 2000 (33.0/s) accepted 1295 | current good 22:22:14 | fit best good 22:22:14 p25 22:22:14 | val best good 0:00:00 p25 0:00:00
+21:47:58 tried 2200 (32.9/s) accepted 1443 | current good 22:22:14 | fit best good 22:22:14 p25 22:22:14 | val best good 0:00:00 p25 0:00:00
+21:48:04 tried 2400 (32.9/s) accepted 1590 | current good 22:04:43 | fit best good 22:22:14 p25 22:22:14 | val best good 0:00:00 p25 0:00:00
+21:48:10 tried 2600 (33.1/s) accepted 1750 | current good 22:04:43 | fit best good 22:22:14 p25 22:22:14 | val best good 0:00:00 p25 0:00:00
+21:48:15 tried 2800 (33.3/s) accepted 1904 | current good 22:04:43 | fit best good 22:22:14 p25 22:22:14 | val best good 0:00:00 p25 0:00:00
+21:48:21 NEW BEST under 0 | p25 22:04:43 | median 22:04:43 | best day 22:04:43 | mean 22:04:43 | legs 126 | start 2:50:00 -> swarm/hd/2026-09-02_cool1/rsa_220443.legs
+21:48:21 tried 3000 (33.4/s) accepted 2056 | current good 22:04:43 | fit best good 22:04:43 p25 22:04:43 | val best good 0:00:00 p25 0:00:00
+21:48:22 NEW BEST under 0 | p25 22:04:43 | median 22:04:43 | best day 22:04:43 | mean 22:04:43 | legs 125 | start 2:49:00 -> swarm/hd/2026-09-02_cool1/rsa_220443.legs
+21:48:25 NEW BEST under 0 | p25 22:04:43 | median 22:04:43 | best day 22:04:43 | mean 22:04:43 | legs 124 | start 2:57:00 -> swarm/hd/2026-09-02_cool1/rsa_220443.legs
+21:48:26 NEW BEST under 0 | p25 22:04:43 | median 22:04:43 | best day 22:04:43 | mean 22:04:43 | legs 123 | start 2:48:00 -> swarm/hd/2026-09-02_cool1/rsa_220443.legs
+21:48:26 NEW BEST under 0 | p25 22:04:43 | median 22:04:43 | best day 22:04:43 | mean 22:04:43 | legs 122 | start 2:48:00 -> swarm/hd/2026-09-02_cool1/rsa_220443.legs
+21:48:26 NEW BEST under 0 | p25 22:04:43 | median 22:04:43 | best day 22:04:43 | mean 22:04:43 | legs 121 | start 2:48:00 -> swarm/hd/2026-09-02_cool1/rsa_220443.legs
+21:48:28 tried 3200 (33.3/s) accepted 2199 | current good 22:04:43 | fit best good 22:04:43 p25 22:04:43 | val best good 0:00:00 p25 0:00:00
+21:48:34 tried 3400 (33.2/s) accepted 2346 | current good 22:04:43 | fit best good 22:04:43 p25 22:04:43 | val best good 0:00:00 p25 0:00:00
+21:48:41 tried 3600 (32.8/s) accepted 2498 | current good 22:04:43 | fit best good 22:04:43 p25 22:04:43 | val best good 0:00:00 p25 0:00:00
+21:48:48 tried 3800 (32.6/s) accepted 2647 | current good 22:04:43 | fit best good 22:04:43 p25 22:04:43 | val best good 0:00:00 p25 0:00:00
+21:48:48 NEW BEST under 0 | p25 21:58:39 | median 21:58:39 | best day 21:58:39 | mean 21:58:39 | legs 144 | start 2:52:00 -> swarm/hd/2026-09-02_cool1/rsa_215839.legs
+21:48:55 tried 4000 (32.3/s) accepted 2794 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:49:02 tried 4200 (32.0/s) accepted 2950 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:49:08 tried 4400 (32.2/s) accepted 3104 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:49:15 tried 4600 (32.1/s) accepted 3263 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:49:21 tried 4800 (32.0/s) accepted 3417 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:49:28 tried 5000 (31.9/s) accepted 3557 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:49:37 tried 5200 (31.4/s) accepted 3707 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:49:49 tried 5400 (30.3/s) accepted 3857 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:49:52 NEW BEST under 0 | p25 21:58:39 | median 21:58:39 | best day 21:58:39 | mean 21:58:39 | legs 143 | start 2:49:00 -> swarm/hd/2026-09-02_cool1/rsa_215839.legs
+21:49:59 tried 5600 (29.8/s) accepted 4005 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:50:09 tried 5800 (29.4/s) accepted 4156 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:50:22 tried 6000 (28.4/s) accepted 4326 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:50:32 tried 6200 (28.1/s) accepted 4488 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:50:42 tried 6400 (27.7/s) accepted 4640 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:50:52 tried 6600 (27.4/s) accepted 4802 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:51:04 tried 6800 (26.9/s) accepted 4957 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:51:08 tried 7000 (27.2/s) accepted 5117 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:51:09 tried 7200 (27.9/s) accepted 5274 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:51:11 tried 7400 (28.5/s) accepted 5436 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:51:12 tried 7600 (29.2/s) accepted 5593 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:51:13 tried 7800 (29.8/s) accepted 5757 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:51:14 tried 8000 (30.4/s) accepted 5912 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:51:15 tried 8200 (31.0/s) accepted 6078 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:51:17 tried 8400 (31.7/s) accepted 6239 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:51:18 tried 8600 (32.3/s) accepted 6399 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:51:19 NEW BEST under 0 | p25 21:58:39 | median 21:58:39 | best day 21:58:39 | mean 21:58:39 | legs 142 | start 3:06:00 -> swarm/hd/2026-09-02_cool1/rsa_215839.legs
+21:51:19 NEW BEST under 0 | p25 21:58:39 | median 21:58:39 | best day 21:58:39 | mean 21:58:39 | legs 141 | start 3:06:00 -> swarm/hd/2026-09-02_cool1/rsa_215839.legs
+21:51:19 NEW BEST under 0 | p25 21:58:39 | median 21:58:39 | best day 21:58:39 | mean 21:58:39 | legs 140 | start 3:06:00 -> swarm/hd/2026-09-02_cool1/rsa_215839.legs
+21:51:19 tried 8800 (32.9/s) accepted 6552 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:51:20 tried 9000 (33.5/s) accepted 6712 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:51:21 NEW BEST under 0 | p25 21:58:39 | median 21:58:39 | best day 21:58:39 | mean 21:58:39 | legs 139 | start 3:04:00 -> swarm/hd/2026-09-02_cool1/rsa_215839.legs
+21:51:21 NEW BEST under 0 | p25 21:58:39 | median 21:58:39 | best day 21:58:39 | mean 21:58:39 | legs 138 | start 2:59:00 -> swarm/hd/2026-09-02_cool1/rsa_215839.legs
+21:51:21 NEW BEST under 0 | p25 21:58:39 | median 21:58:39 | best day 21:58:39 | mean 21:58:39 | legs 137 | start 2:59:00 -> swarm/hd/2026-09-02_cool1/rsa_215839.legs
+21:51:21 NEW BEST under 0 | p25 21:58:39 | median 21:58:39 | best day 21:58:39 | mean 21:58:39 | legs 136 | start 3:03:00 -> swarm/hd/2026-09-02_cool1/rsa_215839.legs
+21:51:22 NEW BEST under 0 | p25 21:58:39 | median 21:58:39 | best day 21:58:39 | mean 21:58:39 | legs 135 | start 2:52:00 -> swarm/hd/2026-09-02_cool1/rsa_215839.legs
+21:51:22 NEW BEST under 0 | p25 21:58:39 | median 21:58:39 | best day 21:58:39 | mean 21:58:39 | legs 134 | start 2:52:00 -> swarm/hd/2026-09-02_cool1/rsa_215839.legs
+21:51:22 NEW BEST under 0 | p25 21:58:39 | median 21:58:39 | best day 21:58:39 | mean 21:58:39 | legs 133 | start 2:52:00 -> swarm/hd/2026-09-02_cool1/rsa_215839.legs
+21:51:22 tried 9200 (34.0/s) accepted 6868 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:51:22 NEW BEST under 0 | p25 21:58:39 | median 21:58:39 | best day 21:58:39 | mean 21:58:39 | legs 132 | start 3:02:00 -> swarm/hd/2026-09-02_cool1/rsa_215839.legs
+21:51:22 NEW BEST under 0 | p25 21:58:39 | median 21:58:39 | best day 21:58:39 | mean 21:58:39 | legs 131 | start 3:03:00 -> swarm/hd/2026-09-02_cool1/rsa_215839.legs
+21:51:22 NEW BEST under 0 | p25 21:58:39 | median 21:58:39 | best day 21:58:39 | mean 21:58:39 | legs 130 | start 3:05:00 -> swarm/hd/2026-09-02_cool1/rsa_215839.legs
+21:51:23 tried 9400 (34.6/s) accepted 7027 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:51:24 tried 9600 (35.1/s) accepted 7182 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:51:26 tried 9800 (35.7/s) accepted 7336 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:51:27 tried 10000 (36.3/s) accepted 7476 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:51:28 tried 10200 (36.8/s) accepted 7634 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:51:29 tried 10400 (37.4/s) accepted 7786 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:51:31 tried 10600 (37.9/s) accepted 7953 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:51:32 tried 10800 (38.5/s) accepted 8104 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:51:33 tried 11000 (39.0/s) accepted 8255 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:51:34 tried 11200 (39.6/s) accepted 8413 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:51:36 tried 11400 (40.1/s) accepted 8573 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:51:37 tried 11600 (40.6/s) accepted 8722 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:51:39 tried 11800 (41.1/s) accepted 8865 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:51:40 tried 12000 (41.6/s) accepted 9020 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:51:41 tried 12200 (42.1/s) accepted 9178 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:51:43 tried 12400 (42.6/s) accepted 9337 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:51:44 tried 12600 (43.0/s) accepted 9496 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:51:45 tried 12800 (43.5/s) accepted 9658 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:51:47 tried 13000 (44.0/s) accepted 9815 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:51:48 tried 13200 (44.5/s) accepted 9980 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:51:50 tried 13400 (44.9/s) accepted 10142 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:51:51 tried 13600 (45.4/s) accepted 10310 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:51:53 tried 13800 (45.8/s) accepted 10464 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:51:54 tried 14000 (46.3/s) accepted 10624 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:51:55 tried 14200 (46.7/s) accepted 10778 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:51:57 tried 14400 (47.1/s) accepted 10932 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:51:59 tried 14600 (47.5/s) accepted 11095 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:52:00 tried 14800 (47.9/s) accepted 11252 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:52:02 tried 15000 (48.3/s) accepted 11411 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:52:03 tried 15200 (48.7/s) accepted 11568 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:52:05 tried 15400 (49.2/s) accepted 11718 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:52:06 tried 15600 (49.6/s) accepted 11868 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:52:07 tried 15800 (50.0/s) accepted 12028 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:52:08 tried 16000 (50.5/s) accepted 12183 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:52:10 tried 16200 (50.9/s) accepted 12338 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:52:11 tried 16400 (51.3/s) accepted 12504 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:52:12 tried 16600 (51.7/s) accepted 12667 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:52:14 tried 16800 (52.1/s) accepted 12822 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:52:15 tried 17000 (52.5/s) accepted 12982 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:52:16 tried 17200 (52.9/s) accepted 13146 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:52:18 tried 17400 (53.3/s) accepted 13311 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:52:19 tried 17600 (53.7/s) accepted 13474 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:52:21 tried 17800 (54.0/s) accepted 13642 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:52:22 tried 18000 (54.4/s) accepted 13805 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:52:24 tried 18200 (54.7/s) accepted 13967 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:52:25 tried 18400 (55.1/s) accepted 14126 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:52:27 tried 18600 (55.4/s) accepted 14281 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:52:28 tried 18800 (55.8/s) accepted 14440 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:52:30 tried 19000 (56.1/s) accepted 14595 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:52:31 tried 19200 (56.5/s) accepted 14752 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:52:33 tried 19400 (56.8/s) accepted 14908 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:52:34 tried 19600 (57.1/s) accepted 15063 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:52:36 tried 19800 (57.4/s) accepted 15228 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:52:37 tried 20000 (57.8/s) accepted 15401 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:52:39 tried 20200 (58.1/s) accepted 15559 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:52:40 tried 20400 (58.5/s) accepted 15719 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:52:41 tried 20600 (58.8/s) accepted 15883 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:52:43 tried 20800 (59.2/s) accepted 16046 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:52:44 tried 21000 (59.5/s) accepted 16190 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:52:46 tried 21200 (59.8/s) accepted 16337 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:52:47 tried 21400 (60.1/s) accepted 16487 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:52:49 tried 21600 (60.4/s) accepted 16645 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:52:51 tried 21800 (60.7/s) accepted 16799 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:52:52 tried 22000 (61.0/s) accepted 16959 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:52:54 tried 22200 (61.3/s) accepted 17123 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:52:55 tried 22400 (61.5/s) accepted 17282 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:52:57 tried 22600 (61.8/s) accepted 17443 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:52:58 tried 22800 (62.1/s) accepted 17593 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:00 tried 23000 (62.3/s) accepted 17744 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:02 tried 23200 (62.6/s) accepted 17899 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:03 tried 23400 (62.9/s) accepted 18046 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:05 tried 23600 (63.2/s) accepted 18192 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:06 tried 23800 (63.5/s) accepted 18346 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:08 tried 24000 (63.8/s) accepted 18500 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:09 tried 24200 (64.1/s) accepted 18657 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:10 tried 24400 (64.3/s) accepted 18817 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:12 tried 24600 (64.6/s) accepted 18980 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:13 tried 24800 (64.9/s) accepted 19131 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:15 tried 25000 (65.2/s) accepted 19283 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:16 tried 25200 (65.4/s) accepted 19433 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:18 tried 25400 (65.7/s) accepted 19588 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:19 tried 25600 (66.0/s) accepted 19743 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:21 tried 25800 (66.2/s) accepted 19893 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:22 tried 26000 (66.5/s) accepted 20050 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:24 tried 26200 (66.8/s) accepted 20214 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:25 tried 26400 (67.0/s) accepted 20381 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:27 tried 26600 (67.3/s) accepted 20535 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:28 tried 26800 (67.6/s) accepted 20689 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:29 tried 27000 (67.8/s) accepted 20853 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:31 tried 27200 (68.1/s) accepted 21014 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:32 tried 27400 (68.4/s) accepted 21168 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:33 tried 27600 (68.6/s) accepted 21326 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:35 tried 27800 (68.9/s) accepted 21480 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:36 tried 28000 (69.2/s) accepted 21645 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:37 tried 28200 (69.4/s) accepted 21800 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:39 tried 28400 (69.7/s) accepted 21961 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:40 tried 28600 (69.9/s) accepted 22113 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:42 tried 28800 (70.2/s) accepted 22260 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:43 tried 29000 (70.5/s) accepted 22402 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:44 tried 29200 (70.7/s) accepted 22549 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:45 tried 29400 (71.0/s) accepted 22703 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:47 tried 29600 (71.3/s) accepted 22857 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:47 NEW BEST under 0 | p25 21:58:39 | median 21:58:39 | best day 21:58:39 | mean 21:58:39 | legs 129 | start 3:01:00 -> swarm/hd/2026-09-02_cool1/rsa_215839.legs
+21:53:47 NEW BEST under 0 | p25 21:58:39 | median 21:58:39 | best day 21:58:39 | mean 21:58:39 | legs 128 | start 2:59:00 -> swarm/hd/2026-09-02_cool1/rsa_215839.legs
+21:53:47 NEW BEST under 0 | p25 21:58:39 | median 21:58:39 | best day 21:58:39 | mean 21:58:39 | legs 127 | start 2:55:00 -> swarm/hd/2026-09-02_cool1/rsa_215839.legs
+21:53:47 NEW BEST under 0 | p25 21:58:39 | median 21:58:39 | best day 21:58:39 | mean 21:58:39 | legs 126 | start 2:55:00 -> swarm/hd/2026-09-02_cool1/rsa_215839.legs
+21:53:47 NEW BEST under 0 | p25 21:58:39 | median 21:58:39 | best day 21:58:39 | mean 21:58:39 | legs 125 | start 2:55:00 -> swarm/hd/2026-09-02_cool1/rsa_215839.legs
+21:53:47 NEW BEST under 0 | p25 21:58:39 | median 21:58:39 | best day 21:58:39 | mean 21:58:39 | legs 124 | start 3:01:00 -> swarm/hd/2026-09-02_cool1/rsa_215839.legs
+21:53:48 tried 29800 (71.5/s) accepted 23016 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:49 tried 30000 (71.8/s) accepted 23174 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:50 tried 30200 (72.1/s) accepted 23331 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:51 NEW BEST under 0 | p25 21:58:39 | median 21:58:39 | best day 21:58:39 | mean 21:58:39 | legs 123 | start 2:44:00 -> swarm/hd/2026-09-02_cool1/rsa_215839.legs
+21:53:51 NEW BEST under 0 | p25 21:58:39 | median 21:58:39 | best day 21:58:39 | mean 21:58:39 | legs 122 | start 2:44:00 -> swarm/hd/2026-09-02_cool1/rsa_215839.legs
+21:53:51 NEW BEST under 0 | p25 21:58:39 | median 21:58:39 | best day 21:58:39 | mean 21:58:39 | legs 121 | start 2:53:00 -> swarm/hd/2026-09-02_cool1/rsa_215839.legs
+21:53:51 NEW BEST under 0 | p25 21:58:39 | median 21:58:39 | best day 21:58:39 | mean 21:58:39 | legs 120 | start 2:53:00 -> swarm/hd/2026-09-02_cool1/rsa_215839.legs
+21:53:52 NEW BEST under 0 | p25 21:58:39 | median 21:58:39 | best day 21:58:39 | mean 21:58:39 | legs 119 | start 2:51:00 -> swarm/hd/2026-09-02_cool1/rsa_215839.legs
+21:53:52 NEW BEST under 0 | p25 21:58:39 | median 21:58:39 | best day 21:58:39 | mean 21:58:39 | legs 118 | start 2:51:00 -> swarm/hd/2026-09-02_cool1/rsa_215839.legs
+21:53:52 NEW BEST under 0 | p25 21:58:39 | median 21:58:39 | best day 21:58:39 | mean 21:58:39 | legs 117 | start 2:51:00 -> swarm/hd/2026-09-02_cool1/rsa_215839.legs
+21:53:52 NEW BEST under 0 | p25 21:58:39 | median 21:58:39 | best day 21:58:39 | mean 21:58:39 | legs 116 | start 2:51:00 -> swarm/hd/2026-09-02_cool1/rsa_215839.legs
+21:53:52 NEW BEST under 0 | p25 21:58:39 | median 21:58:39 | best day 21:58:39 | mean 21:58:39 | legs 115 | start 2:51:00 -> swarm/hd/2026-09-02_cool1/rsa_215839.legs
+21:53:52 tried 30400 (72.3/s) accepted 23482 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:53 tried 30600 (72.5/s) accepted 23632 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:55 tried 30800 (72.7/s) accepted 23779 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:56 tried 31000 (73.0/s) accepted 23950 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:58 tried 31200 (73.2/s) accepted 24098 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:53:59 tried 31400 (73.4/s) accepted 24242 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:54:01 tried 31600 (73.6/s) accepted 24392 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:54:02 tried 31800 (73.7/s) accepted 24537 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:54:04 tried 32000 (73.9/s) accepted 24679 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:54:06 tried 32200 (74.1/s) accepted 24829 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:54:08 tried 32400 (74.3/s) accepted 24984 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:54:09 tried 32600 (74.5/s) accepted 25139 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:54:11 tried 32800 (74.7/s) accepted 25297 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:54:12 tried 33000 (74.9/s) accepted 25449 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:54:13 tried 33200 (75.1/s) accepted 25599 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:54:15 tried 33400 (75.3/s) accepted 25753 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:54:16 tried 33600 (75.5/s) accepted 25911 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:54:18 tried 33800 (75.7/s) accepted 26072 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:54:20 tried 34000 (75.8/s) accepted 26223 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:54:21 tried 34200 (76.0/s) accepted 26386 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:54:23 tried 34400 (76.1/s) accepted 26543 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:54:25 tried 34600 (76.3/s) accepted 26687 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:54:27 tried 34800 (76.4/s) accepted 26836 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:54:28 tried 35000 (76.6/s) accepted 26991 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:54:30 tried 35200 (76.7/s) accepted 27147 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:54:32 tried 35400 (76.8/s) accepted 27299 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:54:34 tried 35600 (77.0/s) accepted 27452 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:54:35 tried 35800 (77.2/s) accepted 27601 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:54:37 tried 36000 (77.4/s) accepted 27762 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:54:38 tried 36200 (77.6/s) accepted 27935 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:54:39 tried 36400 (77.8/s) accepted 28082 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:54:40 tried 36600 (78.0/s) accepted 28232 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:54:42 tried 36800 (78.2/s) accepted 28380 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:54:43 tried 37000 (78.5/s) accepted 28544 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:54:44 tried 37200 (78.7/s) accepted 28700 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:54:45 tried 37400 (79.0/s) accepted 28861 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:54:46 tried 37600 (79.2/s) accepted 29014 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:54:47 tried 37800 (79.4/s) accepted 29165 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:54:49 tried 38000 (79.6/s) accepted 29325 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:54:50 tried 38200 (79.8/s) accepted 29473 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:54:51 tried 38400 (80.0/s) accepted 29635 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:54:52 tried 38600 (80.2/s) accepted 29788 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:54:53 tried 38800 (80.5/s) accepted 29946 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:54:55 tried 39000 (80.7/s) accepted 30096 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:54:56 tried 39200 (80.9/s) accepted 30250 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:54:57 tried 39400 (81.1/s) accepted 30402 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:54:58 tried 39600 (81.3/s) accepted 30558 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:54:59 tried 39800 (81.6/s) accepted 30715 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:55:00 tried 40000 (81.8/s) accepted 30875 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:55:02 tried 40200 (82.0/s) accepted 31026 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:55:03 tried 40400 (82.2/s) accepted 31173 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:55:04 tried 40600 (82.4/s) accepted 31332 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:55:05 tried 40800 (82.6/s) accepted 31486 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:55:07 tried 41000 (82.7/s) accepted 31642 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:55:08 tried 41200 (82.9/s) accepted 31802 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:55:09 tried 41400 (83.1/s) accepted 31969 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:55:10 tried 41600 (83.3/s) accepted 32105 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:55:12 tried 41800 (83.5/s) accepted 32236 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:55:13 tried 42000 (83.7/s) accepted 32390 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
+21:55:14 tried 42200 (83.9/s) accepted 32525 | current good 21:58:39 | fit best good 21:58:39 p25 21:58:39 | val best good 0:00:00 p25 0:00:00
