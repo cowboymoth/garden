@@ -16,8 +16,9 @@
 <body>
 <!--
   durak — the table. Rules live in engine.js, bots in bots.js; this file only
-  draws and takes clicks. Everything is drawn by hand in code: wobbly ink
-  outlines on black, lit by a flickering candle. No image files.
+  draws and takes clicks. A cabin at night: a real perspective camera (see
+  "the camera") but every pixel is painted with the flat 2D canvas. No image
+  files, no 3D library.
 
   Run:  cd durak && python3 -m http.server 8000   →   http://localhost:8000
 -->
@@ -26,7 +27,7 @@ import * as E from './engine.js';
 import { Bot, BOT_NAMES } from './bots.js';
 
 // ── look ─────────────────────────────────────────────────────────────────────
-const INK = [241, 229, 207];        // warm white: paper by candlelight — the only colour
+const INK = [241, 229, 207];        // warm white: anything written on the dark
 const FONT = '"Oranienbaum", "Didot", serif';   // Russian high-contrast serif
 const REF_W = 100, REF_H = 145;     // cards are drawn at this size, then scaled
 const HUMAN = 0;
@@ -42,6 +43,7 @@ let dealCursor = 0;                  // staggers cards leaving the deck
 let selected = null;                 // your card waiting for a target (defending)
 let shake = { card: null, at: 0 };   // "can't play that" wiggle
 let floats = [], evIdx = 0, overAt = null;
+let glow = 1, gutter = 0;               // how bright the candles are; gutter = they're dying
 let buttons = [], L = {}, flick = 1, now = 0, hoverCard = null;
 
 // ── tiny helpers ─────────────────────────────────────────────────────────────
@@ -128,11 +130,12 @@ function suitArt(s, size, ox, oy, seed, amp, rot = 0) {
   else a.fills = loops.map((pts, i) => inked(pts.map(tf(1)), seed + i * 5, amp));
   return a;
 }
-function drawSuitArt(a, alpha) {
-  if (a.fills) { ctx.fillStyle = rgba(INK, 0.9 * alpha); a.fills.forEach(q => ctx.fill(q)); }
-  ctx.strokeStyle = rgba(INK, 0.92 * alpha);
+function drawSuitArt(a, alpha, col = INK) {
+  const solid = a.fills || (col !== INK && a.lines);
+  if (solid) { ctx.fillStyle = rgba(col, 0.9 * alpha); solid.forEach(q => ctx.fill(q)); }
+  ctx.strokeStyle = rgba(col, 0.92 * alpha);
   a.lines.forEach(q => ctx.stroke(q));
-  if (a.inner) { ctx.strokeStyle = rgba(INK, 0.38 * alpha); ctx.stroke(a.inner); }
+  if (a.inner && !solid) { ctx.strokeStyle = rgba(col, 0.38 * alpha); ctx.stroke(a.inner); }
 }
 
 // ── card art ─────────────────────────────────────────────────────────────────
@@ -259,29 +262,55 @@ const BACK = (() => {
   };
 })();
 
+// ── the camera ───────────────────────────────────────────────────────────────
+// The room is measured in card-widths: x = right, y = up (0 is the tabletop),
+// z = away from you. proj() turns a spot in the room into a spot on screen;
+// further things come out smaller, and that is the whole 3D trick.
+const PITCH = 34 * Math.PI / 180, SP = Math.sin(PITCH), CP = Math.cos(PITCH);
+const FACING = Math.PI / 2 - PITCH;             // tilt that makes a card face you squarely
+const cam = { x: 0, y: 7.2, z: -7.9 };
+const TABLE = { z: 0.8, r: 5.6 }, WALL_Z = 10;
+function proj(x, y, z) {
+  const dy = y - cam.y, dz = z - cam.z;
+  const k = L.F / Math.max(0.5, dz * CP - dy * SP);
+  return { x: L.W / 2 + (x - cam.x) * k, y: L.H / 2 - (dy * CP + dz * SP) * k, k };
+}
+// The reverse: the spot in the room that appears at (sx, sy), d units deep.
+function unproj(sx, sy, d) {
+  const u = (L.H / 2 - sy) * d / L.F;
+  return { x: cam.x + (sx - L.W / 2) * d / L.F, y: cam.y + u * CP - d * SP, z: cam.z + u * SP + d * CP };
+}
+
 // ── layout (recomputed every frame, so resizing just works) ──────────────────
+const polar = (th, r) => ({ x: r * Math.sin(th), z: TABLE.z + r * Math.cos(th) });
 function layout() {
   const W = p.width, H = p.height;
-  const ch = Math.min(H * 0.18, W * 0.2, 175), cw = ch * REF_W / REF_H;
-  const cx = W / 2, cy = H * 0.44;
-  const n = g ? g.n : setup.players;
-  const seats = Array.from({ length: n }, (_, i) => {
-    const a = Math.PI / 2 + i * 2 * Math.PI / n;    // clockwise on screen, starting with you at the bottom
-    return { x: cx + Math.cos(a) * W * 0.41, y: cy + Math.sin(a) * H * 0.34 };
-  });
-  seats[0] = { x: cx, y: H - ch * 0.62 };
-  const side = Math.min(W * 0.24, cw * 3.05);
-  L = { W, H, ch, cw, cx, cy, seats, deck: { x: cx - side, y: cy }, discard: { x: cx + side, y: cy } };
+  const ch = Math.min(H * 0.25, W * 0.25, 240), cw = ch * REF_W / REF_H;   // your own cards, in pixels
+  const n = g ? g.n : setup.players, bn = n - 1;
+  // the others sit around the far side, left to right in turn order
+  const half = [0, 0, 44, 60, 68, 72][bn] * Math.PI / 180;
+  const seats = [{ th: Math.PI }];
+  for (let i = 0; i < bn; i++) seats.push({ th: bn === 1 ? 0 : -half + 2 * half * i / (bn - 1) });
+  // candles stand in the gaps between them
+  const gap = bn === 1 ? 0.5 : half / (bn - 1);
+  const candles = (bn % 2 ? [-gap, gap] : [0]).map((th, i) => ({ ...polar(th, 3.55), h: i ? 0.62 : 0.95 }));
+  L = { W, H, ch, cw, cx: W / 2, F: Math.min(H * 1.3, W * 0.84), seats, candles,
+    handY: H - ch * 0.44, deck: { x: -3.45, z: -0.1 }, discard: { x: 3.5, z: -0.1 } };
+  L.handTop = L.handY - ch / 2;
 }
-const anchor = q => q === HUMAN ? { x: L.cx, y: L.seats[0].y - L.ch * 0.66 } : L.seats[q];
-const nameY = q => L.seats[q].y + L.ch * 0.25 + 20;
+const seatAt = (q, r) => polar(L.seats[q].th, r);
+// where words said by a player appear, and where the role arrow starts/ends
+const anchor = q => { if (q === HUMAN) return { x: L.cx, y: L.handTop - 40 }; const s = seatAt(q, 6.5), a = proj(s.x, 2.1, s.z); return { x: a.x + a.k * 1.15, y: a.y }; };
+const nameAt = q => { const s = seatAt(q, 4.25); return proj(s.x, 0, s.z); };
 
 // ── text & buttons ───────────────────────────────────────────────────────────
 function txt(s, x, y, size, { a = 1, col = INK, align = 'center', weight = 400 } = {}) {
   ctx.font = `${weight} ${size}px ${FONT}`;
   ctx.textAlign = align; ctx.textBaseline = 'middle';
+  ctx.save(); ctx.shadowColor = `rgba(0,0,0,${0.9 * a})`; ctx.shadowBlur = 9;   // so it reads on wood
   ctx.fillStyle = rgba(col, a);
-  ctx.fillText(s, x, y);
+  ctx.fillText(s, x, y); ctx.fillText(s, x, y);
+  ctx.restore();
   return ctx.measureText(s).width;
 }
 function button(label, x, y, size, onClick, { selected = false, a = 0.62, seed = 0 } = {}) {
@@ -298,8 +327,7 @@ function button(label, x, y, size, onClick, { selected = false, a = 0.62, seed =
 
 // ── setup screen ─────────────────────────────────────────────────────────────
 function drawSetup() {
-  const { cx, H, cw } = L;
-  [-1, 0, 1].forEach(k => drawCard(0, { x: cx + k * cw * 0.34, y: H * 0.25 + Math.abs(k) * 7, rot: k * 0.2, face: 0, s: 0.8, alpha: 1 }));
+  const { cx, H } = L;
   // a label on the left, its choices laid out to the right
   const row = (label, y, choices, key, seed) => {
     txt(label, cx - 26, y, 20, { a: 0.5, align: 'right' });
@@ -338,7 +366,7 @@ function gameStep(dt) {
   for (; evIdx < g.events.length; evIdx++) {
     const e = g.events[evIdx];
     const word = { pass: 'pass', take: 'take', transfer: 'passed on' }[e.kind];
-    if (word) floats.push({ text: word, ...anchor(e.p), dy: e.p === HUMAN ? -20 : -38, born: now });
+    if (word) floats.push({ text: word, ...anchor(e.p), dy: e.p === HUMAN ? -20 : 0, born: now });
     if (e.kind === 'over') overAt = now;
   }
   if (selected != null && !(g.defender === HUMAN && g.phase === 'battle' && g.hands[HUMAN].includes(selected))) selected = null;
@@ -355,18 +383,18 @@ function humanPlayable() {
 
 // Where every card should be. Sprites then glide there.
 function placeAll() {
-  const { cw, ch, cx, cy } = L;
+  const { cw, ch, cx } = L;
   const lay = [];
-  g.discard.forEach((c, i) => lay.push([c, { key: 'discard', x: L.discard.x + (hash(c, 5) - 0.5) * 18, y: L.discard.y + (hash(c, 6) - 0.5) * 18, rot: (hash(c, 7) - 0.5) * 0.9, face: 0, s: 1, z: 100 + i }]));
+  g.discard.forEach((c, i) => lay.push([c, { key: 'discard', x: L.discard.x + (hash(c, 5) - 0.5) * 0.5, y: i * 0.012, z: L.discard.z + (hash(c, 6) - 0.5) * 0.4, rot: (hash(c, 7) - 0.5) * 1.1, face: 0, s: 1, o: 100 + i, pile: i > 2 }]));
 
   const k = g.table.length;
   const canTarget = selected != null;
   g.table.forEach((x, i) => {
-    const { x: X, y: Y } = slotXY(i, k);
-    const r = (hash(x.a, 8) - 0.5) * 0.12;
+    const { x: X, z: Z } = slotAt(i, k);
+    const r = (hash(x.a, 8) - 0.5) * 0.16;
     const halo = canTarget && x.d == null && E.beats(selected, x.a, g.trump);
-    lay.push([x.a, { key: 'table', x: X, y: Y, rot: r, face: 1, s: 1, z: 300 + 2 * i, halo }]);
-    if (x.d != null) lay.push([x.d, { key: 'table', x: X + cw * 0.17, y: Y + ch * 0.13, rot: r + 0.13 + (hash(x.d, 8) - 0.5) * 0.1, face: 1, s: 1, z: 301 + 2 * i }]);
+    lay.push([x.a, { key: 'table', x: X, y: 0.01, z: Z, rot: r, face: 1, s: 1, o: 300 + 2 * i, halo }]);
+    if (x.d != null) lay.push([x.d, { key: 'table', x: X + 0.2, y: 0.04, z: Z - 0.24, rot: r + 0.15 + (hash(x.d, 8) - 0.5) * 0.1, face: 1, s: 1, o: 301 + 2 * i }]);
   });
 
   // hands — visited round-robin so cards leave the deck in dealing order
@@ -382,14 +410,16 @@ function placeAll() {
     const off = i - (hk - 1) / 2;
     const live = playable == null || playable.has(c);
     const lift = c === selected ? ch * 0.22 : (c === hoverCard && live && playable) ? ch * 0.1 : 0;
-    targets.set(c, { key: 'hand0', x: cx + off * spacing, y: L.seats[0].y + off * off * 1.2 - lift, rot: off * 0.028, face: 1, s: 1, z: 500 + i, alpha: live ? 1 : 0.36 });
+    // held up close, square to your eyes
+    const at = unproj(cx + off * spacing, L.handY + off * off * 1.5 - lift, REF_H / REF_W * L.F / ch);
+    targets.set(c, { key: 'hand0', ...at, tilt: FACING, rot: off * 0.03, face: 1, s: 1, o: 500 + i, alpha: live ? 1 : 0.42 });
   });
   const over = g.phase === 'over';
   for (let q = 1; q < g.n; q++) {
-    const h = g.hands[q], n = h.length, spread = Math.min(cw * 0.2, cw * 1.5 / Math.max(1, n - 1));
+    const h = g.hands[q], n = h.length, spread = Math.min(0.27, 1.9 / Math.max(1, n - 1)), at = seatAt(q, 5.0);
     h.forEach((c, i) => {
       const off = i - (n - 1) / 2;
-      targets.set(c, { key: 'hand' + q, x: L.seats[q].x + off * spread, y: L.seats[q].y + off * off * 0.8, rot: off * 0.07, face: over ? 1 : 0, s: 0.5, z: 200 + q * 40 + i });
+      targets.set(c, { key: 'hand' + q, x: at.x + off * spread, y: 0.78 - off * off * 0.012, z: at.z - i * 0.004, tilt: 1.25, rot: off * 0.075, face: over ? 1 : 0, s: 0.84, o: -1000 + q * 40 + i });
     });
   }
   const maxLen = Math.max(...g.hands.map(h => h.length));
@@ -398,120 +428,424 @@ function placeAll() {
   // the deck last, so the trump card flips over after the deal
   for (let i = g.deck.length - 1; i >= 0; i--) {
     const c = g.deck[i];
-    if (i === 0) lay.push([c, { key: 'trump', x: L.deck.x - cw * 0.62, y: L.deck.y + 2, rot: -Math.PI / 2 + 0.05, face: 1, s: 1, z: 0 }]);
-    else lay.push([c, { key: 'deck', x: L.deck.x - i * 0.22, y: L.deck.y - i * 0.32, rot: (hash(i, 9) - 0.5) * 0.04, face: 0, s: 1, z: 1 + i }]);
+    if (i === 0) lay.push([c, { key: 'trump', x: L.deck.x - 0.62, y: 0, z: L.deck.z, rot: -Math.PI / 2 + 0.05, face: 1, s: 1, o: 0 }]);
+    else lay.push([c, { key: 'deck', x: L.deck.x + (hash(i, 4) - 0.5) * 0.03, y: i * 0.026, z: L.deck.z, rot: (hash(i, 9) - 0.5) * 0.06, face: 0, s: 1, o: 1 + i, pile: i > 1 && i !== g.deck.length - 1 }]);
   }
   for (const [c, t] of lay) place(c, t);
 }
 
 // Where attack i of k sits: one row of up to 3, then two rows.
-function slotXY(i, k) {
+function slotAt(i, k) {
   const col = i % 3, row = Math.floor(i / 3), inRow = row === 0 ? Math.min(k, 3) : k - 3;
-  return {
-    x: L.cx + (col - (inRow - 1) / 2) * L.cw * 1.38,
-    y: k > 3 ? L.cy + (row === 0 ? -1 : 1) * L.ch * 0.62 : L.cy,
-  };
+  return { x: (col - (inRow - 1) / 2) * 1.5, z: k > 3 ? (row === 0 ? 2.25 : 0.5) : 1.1 };
 }
 // The empty slot you click to pass the attack on (perevodnoy).
-function ghostXY() {
-  const k = g.table.length;
-  if (k >= 3) return slotXY(k, k + 1);
-  const last = slotXY(k - 1, k);
-  return { x: last.x + L.cw * 1.38, y: last.y };
+function ghostSpot() {
+  const k = g.table.length, flat = { y: 0.01, rot: 0, tilt: 0, face: 1, s: 1 };
+  if (k >= 3) return { ...slotAt(k, k + 1), ...flat };
+  const last = slotAt(k - 1, k);
+  return { x: last.x + 1.5, z: last.z, ...flat };
 }
 
 function place(c, t) {
   let sp = sprites.get(c);
-  if (!sp) { sp = { x: L.deck.x, y: L.deck.y, rot: 0, face: 0, s: 1, alpha: 1, key: 'deck', startAt: 0 }; sprites.set(c, sp); }
+  if (!sp) { sp = { x: L.deck.x, y: 0.5, z: L.deck.z, tilt: 0, rot: 0, face: 0, s: 1, alpha: 1, lift: 0, key: 'deck', startAt: 0 }; sprites.set(c, sp); }
   if (sp.key !== t.key) {
     if (sp.key === 'deck') { dealCursor = Math.max(now, dealCursor) + (holdUntil == null ? 70 : 140); sp.startAt = dealCursor; }
     sp.key = t.key;
   }
-  sp.tx = t.x; sp.ty = t.y; sp.trot = t.rot; sp.tface = t.face; sp.ts = t.s; sp.z = t.z;
-  sp.talpha = t.alpha ?? 1; sp.halo = !!t.halo;
+  sp.to = t;
 }
 
 function animate(dt) {
-  const a = 1 - Math.exp(-dt / 80), af = 1 - Math.exp(-dt / 110);
+  const a = 1 - Math.exp(-dt / 95), af = 1 - Math.exp(-dt / 120);
   for (const sp of sprites.values()) {
+    const t = sp.to;
     if (now < sp.startAt) { sp.zd = 60; continue; }          // still waiting on the deck
-    sp.x += (sp.tx - sp.x) * a; sp.y += (sp.ty - sp.y) * a;
-    sp.rot += (sp.trot - sp.rot) * a; sp.s += (sp.ts - sp.s) * a;
-    sp.face += (sp.tface - sp.face) * af; sp.alpha += (sp.talpha - sp.alpha) * a;
-    sp.zd = sp.z + (Math.hypot(sp.tx - sp.x, sp.ty - sp.y) > 4 ? 1000 : 0);  // cards in flight on top
+    for (const k of ['x', 'y', 'z', 'rot', 's']) sp[k] += (t[k] - sp[k]) * a;
+    sp.tilt += ((t.tilt ?? 0) - sp.tilt) * a;
+    sp.face += (t.face - sp.face) * af; sp.alpha += ((t.alpha ?? 1) - sp.alpha) * a;
+    const far = Math.hypot(t.x - sp.x, t.y - sp.y, t.z - sp.z);
+    sp.lift += ((t.key === 'hand0' ? 0 : Math.min(1.1, far * 0.3)) - sp.lift) * a;   // tossed, not slid
+    sp.zd = t.o + (far > 0.12 ? 3000 : 0);                   // cards in flight on top
   }
 }
 
 // ── drawing a card ───────────────────────────────────────────────────────────
-function drawCard(c, sp) {
-  const k = L.ch / REF_H * sp.s;
-  const flip = Math.cos(Math.PI * (1 - sp.face));             // 1 = face up, -1 = face down
-  let sx = 0;
-  if (c === shake.card && now - shake.at < 450) { const t = now - shake.at; sx = Math.sin(t / 22) * 7 * Math.exp(-t / 160); }
-  ctx.save();
-  ctx.translate(sp.x + sx, sp.y); ctx.rotate(sp.rot);
-  ctx.scale(k * Math.max(0.03, Math.abs(flip)), k);
-  ctx.fillStyle = '#000'; ctx.fill(CARD_FILL);
-  ctx.lineWidth = 1.15 / k; ctx.lineJoin = ctx.lineCap = 'round';
-  const a = sp.alpha;
-  if (flip >= 0) {
-    const A = cardArt(c);
-    if (sp.halo) {
-      ctx.save(); ctx.scale(1.07, 1.05); ctx.lineWidth = 1.6 / k;
-      ctx.strokeStyle = rgba(INK, 0.35 + 0.25 * Math.sin(now / 260)); ctx.stroke(A.outline[1]); ctx.restore();
-    }
-    ctx.strokeStyle = rgba(INK, 0.88 * a); ctx.stroke(A.outline[0]);
-    ctx.strokeStyle = rgba(INK, 0.25 * a); ctx.stroke(A.outline[1]);
-    // the printed frame
-    ctx.strokeStyle = rgba(INK, 0.5 * a); ctx.stroke(FRAME.outer);
-    ctx.strokeStyle = rgba(INK, 0.2 * a); ctx.stroke(FRAME.inner);
-    ctx.strokeStyle = rgba(INK, 0.55 * a); ctx.stroke(FRAME.curls);
-    for (const q of FRAME.loz) { ctx.fillStyle = '#000'; ctx.fill(q); ctx.strokeStyle = rgba(INK, 0.7 * a); ctx.stroke(q); }
-    ctx.fillStyle = rgba(INK, 0.6 * a);
-    for (const [x, y] of FRAME.dots) { ctx.beginPath(); ctx.arc(x, y, 1.1, 0, 6.283); ctx.fill(); }
-    // the middle: pips, an ace medallion, or a court cartouche
-    if (A.ring) {
-      ctx.strokeStyle = rgba(INK, 0.55 * a); A.ring.rings.forEach(q => ctx.stroke(q));
-      ctx.strokeStyle = rgba(INK, 0.4 * a); ctx.stroke(A.ring.rays);
-      ctx.fillStyle = rgba(INK, 0.5 * a);
-      for (const [x, y] of A.ring.dots) { ctx.beginPath(); ctx.arc(x, y, 0.7, 0, 6.283); ctx.fill(); }
-    }
-    A.pips.forEach(q => drawSuitArt(q, a));
-    if (A.court) {
-      const C = A.court;
-      ctx.strokeStyle = rgba(INK, 0.6 * a); ctx.stroke(C.ovals[0]);
-      ctx.strokeStyle = rgba(INK, 0.25 * a); ctx.stroke(C.ovals[1]);
-      ctx.save(); ctx.translate(0, -15);
-      ctx.strokeStyle = rgba(INK, 0.85 * a); C.mark.lines.forEach(q => ctx.stroke(q));
-      ctx.fillStyle = rgba(INK, 0.85 * a);
-      for (const [x, y, r] of C.mark.dots) { ctx.beginPath(); ctx.arc(x, y, r, 0, 6.283); ctx.fill(); }
-      ctx.restore();
-      C.pips.forEach(q => drawSuitArt(q, a));
-      ctx.font = `400 34px ${FONT}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-      ctx.fillStyle = rgba(INK, a); ctx.fillText(A.rank, 0, 10);
-    }
-    // corner indices, top-left and (turned) bottom-right
-    ctx.font = `400 19px ${FONT}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-    for (let i = 0; i < 2; i++) {
-      if (i) ctx.rotate(Math.PI);
-      ctx.fillStyle = rgba(INK, a); ctx.fillText(A.rank, IDX_X, IDX_Y);
-      drawSuitArt(A.small, a);
-    }
-  } else {
-    ctx.strokeStyle = rgba(INK, 0.72 * a); ctx.stroke(BACK.outline[0]);
-    ctx.strokeStyle = rgba(INK, 0.2 * a); ctx.stroke(BACK.outline[1]);
-    ctx.strokeStyle = rgba(INK, 0.4 * a); ctx.stroke(BACK.inner);
-    ctx.strokeStyle = rgba(INK, 0.18 * a); ctx.stroke(BACK.inner2);
-    ctx.strokeStyle = rgba(INK, 0.15 * a); ctx.stroke(BACK.lattice);
-    ctx.strokeStyle = rgba(INK, 0.4 * a); ctx.stroke(BACK.corners);
-    ctx.fillStyle = '#000'; ctx.fill(BACK.disc);
-    ctx.strokeStyle = rgba(INK, 0.55 * a); ctx.stroke(BACK.rings[0]);
-    ctx.strokeStyle = rgba(INK, 0.25 * a); ctx.stroke(BACK.rings[1]);
-    ctx.strokeStyle = rgba(INK, 0.7 * a); ctx.stroke(BACK.moon);
-    ctx.fillStyle = rgba(INK, 0.55 * a);
-    for (const [x, y, r] of BACK.stars) { ctx.beginPath(); ctx.arc(x, y, r, 0, 6.283); ctx.fill(); }
+// Each card is printed once onto a small picture (aged paper, dark ink), then
+// that picture is stretched onto the card's four corners every frame.
+const PRINT = 3, DARK = [30, 18, 11], BLOOD = [128, 24, 16], BONE = [214, 178, 122];
+const prints = new Map();
+document.fonts?.load(`400 34px ${FONT}`).then(() => prints.clear());   // reprint once the font arrives
+
+function print(id) {
+  if (prints.has(id)) return prints.get(id);
+  const cv = document.createElement('canvas'); cv.width = REF_W * PRINT; cv.height = REF_H * PRINT;
+  const keep = [ctx, flick]; ctx = cv.getContext('2d'); flick = 1;
+  ctx.scale(PRINT, PRINT); ctx.translate(REF_W / 2, REF_H / 2); ctx.clip(CARD_FILL);
+  const back = id === 'back', sd = back ? 991 : id * 7 + 3;
+  ctx.fillStyle = back ? '#3b1c14' : '#d3b988'; ctx.fillRect(-60, -80, 120, 160);
+  for (let i = 0; i < 16; i++) {                               // stains and thumb grease
+    const x = (hash(sd, i) - 0.5) * 110, y = (hash(sd, i + 40) - 0.5) * 150, r = 10 + hash(sd, i + 80) * 34;
+    const gr = ctx.createRadialGradient(x, y, 0, x, y, r), lite = i % 3 === 0;
+    gr.addColorStop(0, lite ? 'rgba(255,232,180,0.16)' : 'rgba(84,46,18,0.15)'); gr.addColorStop(1, 'rgba(84,46,18,0)');
+    ctx.fillStyle = gr; ctx.fillRect(x - r, y - r, 2 * r, 2 * r);
+  }
+  ctx.lineWidth = 0.35;
+  for (let i = 0; i < 130; i++) {                              // paper fibres
+    const x = (hash(sd, i + 200) - 0.5) * 100, y = (hash(sd, i + 400) - 0.5) * 145, t = hash(sd, i + 600) * 6.28;
+    ctx.strokeStyle = i % 2 ? 'rgba(60,32,12,0.17)' : 'rgba(255,240,205,0.13)';
+    ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x + 5 * Math.cos(t), y + 5 * Math.sin(t)); ctx.stroke();
+  }
+  for (const w of [26, 17, 10, 5, 2.5]) { ctx.lineWidth = w; ctx.strokeStyle = 'rgba(52,24,8,0.13)'; ctx.stroke(CARD_FILL); }  // handled edges
+  ctx.lineWidth = 0.95; ctx.lineJoin = ctx.lineCap = 'round';
+  back ? inkBack() : inkFace(id);
+  [ctx, flick] = keep;
+  prints.set(id, cv);
+  return cv;
+}
+
+function inkFace(c) {
+  const A = cardArt(c), suit = E.RED[E.suitOf(c)] ? BLOOD : DARK;
+  const line = (q, a, col = DARK) => { ctx.strokeStyle = rgba(col, a); ctx.stroke(q); };
+  const dots = (list, a, r0, col = DARK) => { ctx.fillStyle = rgba(col, a); for (const [x, y, r = r0] of list) { ctx.beginPath(); ctx.arc(x, y, r, 0, 6.283); ctx.fill(); } };
+  line(FRAME.outer, 0.6); line(FRAME.inner, 0.3); line(FRAME.curls, 0.65);
+  for (const q of FRAME.loz) { ctx.fillStyle = '#c4a671'; ctx.fill(q); line(q, 0.8); }
+  dots(FRAME.dots, 0.7, 1.1);
+  if (A.ring) { A.ring.rings.forEach(q => line(q, 0.65)); line(A.ring.rays, 0.55); dots(A.ring.dots, 0.6, 0.7); }
+  A.pips.forEach(q => drawSuitArt(q, 1, suit));
+  if (A.court) {
+    const C = A.court;
+    ctx.fillStyle = rgba(suit, 0.1); ctx.fill(C.ovals[0]);
+    line(C.ovals[0], 0.75); line(C.ovals[1], 0.35);
+    ctx.save(); ctx.translate(0, -15); C.mark.lines.forEach(q => line(q, 0.95, suit)); dots(C.mark.dots, 0.95, 1, suit); ctx.restore();
+    C.pips.forEach(q => drawSuitArt(q, 1, suit));
+    ctx.font = `400 34px ${FONT}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.fillStyle = rgba(suit, 1); ctx.fillText(A.rank, 0, 10);
+  }
+  ctx.font = `400 21px ${FONT}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  for (let i = 0; i < 2; i++) {                                // corner indices, the second turned round
+    if (i) ctx.rotate(Math.PI);
+    ctx.fillStyle = rgba(suit, 1); ctx.fillText(A.rank, IDX_X + 1.5, IDX_Y + 1);
+    ctx.save(); ctx.translate(1.5, 1.5); drawSuitArt(A.small, 1, suit); ctx.restore();
+  }
+}
+function inkBack() {
+  const line = (q, a) => { ctx.strokeStyle = rgba(BONE, a); ctx.stroke(q); };
+  line(BACK.inner, 0.75); line(BACK.inner2, 0.35); line(BACK.lattice, 0.3); line(BACK.corners, 0.6);
+  ctx.fillStyle = '#26110c'; ctx.fill(BACK.disc);
+  line(BACK.rings[0], 0.8); line(BACK.rings[1], 0.4); line(BACK.moon, 0.95);
+  ctx.fillStyle = rgba(BONE, 0.8);
+  for (const [x, y, r] of BACK.stars) { ctx.beginPath(); ctx.arc(x, y, r, 0, 6.283); ctx.fill(); }
+}
+
+// The card's four corners in the room: turned over, spun, tilted up, then placed.
+function corners3(sp, grow = 1) {
+  const hw = 0.5 * sp.s * grow, hh = 0.725 * sp.s * grow, ph = Math.PI * (1 - sp.face);
+  const cf = Math.cos(ph), sf = Math.sin(ph), ct = Math.cos(sp.tilt), st = Math.sin(sp.tilt), cr = Math.cos(sp.rot), sr = Math.sin(sp.rot);
+  const y0 = sp.y + (sp.lift ?? 0) + Math.abs(sf) * hw * ct;   // don't flip through the table
+  return [[-1, -1], [1, -1], [1, 1], [-1, 1]].map(([i, j]) => {
+    const ax = hw * i * cf, up = hw * i * sf, ly = hh * j;
+    const rx = ax * cr - ly * sr, ry = ax * sr + ly * cr;
+    return [sp.x + rx, y0 - ry * st + up * ct, sp.z - ry * ct - up * st];
+  });
+}
+const quadOf = (sp, grow) => corners3(sp, grow).map(v => proj(...v));
+function trace(q, dy = 0) { ctx.beginPath(); q.forEach((v, i) => i ? ctx.lineTo(v.x, v.y + dy) : ctx.moveTo(v.x, v.y + dy)); ctx.closePath(); }
+
+// Stretch a picture onto four corners, in thin strips so it narrows with distance.
+function stretch(img, [a, b, c, d], strips) {
+  const w = img.width, h = img.height / strips;
+  const mix = (m, n, t) => ({ x: m.x + (n.x - m.x) * t, y: m.y + (n.y - m.y) * t });
+  ctx.save(); trace([a, b, c, d]); ctx.clip();
+  for (let i = 0; i < strips; i++) {
+    const tl = mix(a, d, i / strips), tr = mix(b, c, (i + 0.5) / strips), bl = mix(a, d, (i + 1) / strips), ml = mix(a, d, (i + 0.5) / strips);
+    const extra = i < strips - 1 ? 3 : 0;                      // overlap hides the seams
+    ctx.save();
+    ctx.transform((tr.x - ml.x) / w, (tr.y - ml.y) / w, (bl.x - tl.x) / h, (bl.y - tl.y) / h, tl.x, tl.y);
+    ctx.drawImage(img, 0, i * h, w, h + extra, 0, 0, w, h + extra);
+    ctx.restore();
   }
   ctx.restore();
+}
+
+// How much candlelight reaches a spot, 0..1.
+function lightAt(x, y, z) {
+  let l = 0.2;
+  for (const c of L.candles) l += (1.02 / L.candles.length) / (1 + ((x - c.x) ** 2 + (y - c.h) ** 2 + (z - c.z) ** 2) / 17);
+  return Math.min(1, l) * glow;
+}
+
+function drawShadow(sp) {
+  if (sp.tilt > 0.6 || (sp.to?.pile && sp.lift < 0.05)) return;
+  const c = L.candles[0], ly = 3.2;                            // cast away from the flame, onto the wood
+  const q = corners3(sp).map(([x, y, z]) => { const h = Math.max(0.02, y) + 0.03, t = h / Math.max(0.6, ly - h); return proj(x + (x - c.x) * t, 0, z + (z - c.z) * t); });
+  ctx.fillStyle = `rgba(0,0,0,${0.42 / (1 + (sp.lift ?? 0))})`;
+  trace(q); ctx.fill(); trace(q, 3); ctx.fill();
+}
+
+function drawCard(c, sp) {
+  let s = sp;
+  if (c === shake.card && now - shake.at < 450) { const t = now - shake.at; s = { ...sp, x: sp.x + Math.sin(t / 22) * 0.08 * Math.exp(-t / 160) }; }
+  let q = quadOf(s);
+  sp.quad = q;                                                 // remembered for clicks
+  const [a, b, , d] = q;
+  const faceUp = (b.x - a.x) * (d.y - a.y) - (b.y - a.y) * (d.x - a.x) > 0;
+  if (!faceUp) q = [q[1], q[0], q[3], q[2]];
+  drawShadow(s);
+  if (sp.to?.halo) {
+    ctx.save(); ctx.shadowColor = 'rgba(255,150,60,0.9)'; ctx.shadowBlur = 16; ctx.lineWidth = 2.5; ctx.lineJoin = 'round';
+    ctx.strokeStyle = `rgba(255,186,104,${0.65 + 0.3 * Math.sin(now / 260)})`; trace(quadOf(s, 1.06)); ctx.stroke(); ctx.restore();
+  }
+  const held = sp.tilt > 0.3 && sp.key === 'hand0';
+  if (!held) { ctx.fillStyle = '#1c0f08'; trace(q, 1.6); ctx.fill(); }          // the card's edge
+  stretch(print(faceUp ? c : 'back'), q, held ? 2 : 12);
+  const l = (held ? 0.93 * glow : lightAt(s.x, s.y, s.z)) * (0.25 + 0.75 * sp.alpha);
+  ctx.save(); trace(q); ctx.clip();
+  ctx.fillStyle = `rgba(14,6,3,${Math.max(0, 1 - l)})`; ctx.fill();
+  if (held) {                                                  // your cards: lit at the top, dark in your lap
+    const top = L.handTop, gr = ctx.createLinearGradient(0, top, 0, L.H);
+    gr.addColorStop(0, `rgba(255,170,80,${0.1 * glow})`); gr.addColorStop(0.3, 'rgba(20,8,3,0)'); gr.addColorStop(1, 'rgba(12,5,2,0.62)');
+    ctx.fillStyle = gr; ctx.fill();
+  }
+  ctx.restore();
+  if (held) { ctx.lineWidth = 1; ctx.strokeStyle = 'rgba(20,9,4,0.75)'; trace(q); ctx.stroke(); }
+}
+
+// ── the room ─────────────────────────────────────────────────────────────────
+function sheet(w, h, draw) { const cv = document.createElement('canvas'); cv.width = w; cv.height = h; draw(cv.getContext('2d')); return cv; }
+
+// The tabletop seen from straight above; tilted into place by paintTable().
+const WOOD = sheet(1500, 1500, x => {
+  const N = 9, pw = 1500 / N;
+  for (let b = 0; b < N; b++) {
+    const v = hash(b, 71), X = b * pw;
+    x.fillStyle = `rgb(${92 + v * 26},${52 + v * 15},${27 + v * 8})`; x.fillRect(X, 0, pw + 1, 1500);
+    x.save(); x.beginPath(); x.rect(X, 0, pw, 1500); x.clip();
+    const kx = X + pw * (0.3 + 0.4 * hash(b, 72)), ky = 200 + 1100 * hash(b, 73);      // one knot per plank
+    for (let i = 0; i < 34; i++) {
+      const gx = X + pw * i / 33;
+      x.strokeStyle = i % 4 ? `rgba(32,14,5,${0.14 + 0.3 * hash(i, b)})` : 'rgba(190,120,62,0.16)'; x.lineWidth = 0.8 + 2.4 * hash(i, b + 9);
+      x.beginPath();
+      for (let y = 0; y <= 1500; y += 20) {
+        const near = Math.exp(-(((y - ky) / 85) ** 2)), side = Math.sign(gx - kx) || 1;
+        const q = gx + side * near * 24 * Math.exp(-Math.abs(gx - kx) / 40) + 3 * Math.sin(y / 170 + b * 2 + i * 0.25);
+        y ? x.lineTo(q, y) : x.moveTo(q, y);
+      }
+      x.stroke();
+    }
+    x.fillStyle = 'rgba(24,10,4,0.75)'; x.beginPath(); x.ellipse(kx, ky, 8, 17, 0, 0, 7); x.fill();
+    x.restore();
+    x.fillStyle = 'rgba(8,3,1,0.85)'; x.fillRect(X - 2.5, 0, 5, 1500);
+    x.fillStyle = 'rgba(220,150,85,0.14)'; x.fillRect(X + 3, 0, 2, 1500);
+  }
+  for (let i = 0; i < 90; i++) {                               // knife marks
+    const a = hash(i, 81) * 1500, b = hash(i, 82) * 1500, t = hash(i, 83) * 6.28, l = 15 + 90 * hash(i, 84) ** 3;
+    x.strokeStyle = i % 2 ? 'rgba(15,6,2,0.5)' : 'rgba(225,165,105,0.2)'; x.lineWidth = 1.3;
+    x.beginPath(); x.moveTo(a, b); x.lineTo(a + l * Math.cos(t), b + l * Math.sin(t)); x.stroke();
+  }
+  for (let i = 0; i < 5; i++) {                                // where glasses stood
+    x.strokeStyle = 'rgba(18,7,2,0.3)'; x.lineWidth = 5; x.beginPath(); x.arc(250 + 1000 * hash(i, 91), 250 + 1000 * hash(i, 92), 42, hash(i, 93) * 6, hash(i, 93) * 6 + 5); x.stroke();
+  }
+  x.strokeStyle = 'rgba(16,6,2,0.55)'; x.lineWidth = 5;        // a groove cut round the edge
+  for (const r of [705, 688]) { x.beginPath(); x.arc(750, 750, r, 0, 7); x.stroke(); }
+});
+
+// The log wall behind everyone: 28 units wide, from y = -3 up to y = 5.
+const WU = 80, WIN = [-5.1, 5.1], WINY = [0.5, 3.1], WINW = 1.15;
+const WALL = sheet(28 * WU, 8 * WU, x => {
+  const Y = y => (5 - y) * WU, X = v => (v + 14) * WU;
+  for (let i = 0; i < 11; i++) {                               // round logs, stacked
+    const y = i * 0.75 * WU, h = 0.75 * WU, gr = x.createLinearGradient(0, y, 0, y + h), v = hash(i, 31) * 10;
+    gr.addColorStop(0, '#0c0604'); gr.addColorStop(0.55, `rgb(${58 + v},${34 + v * 0.6},${20 + v * 0.3})`); gr.addColorStop(0.85, `rgb(${74 + v},${42 + v * 0.6},${23 + v * 0.3})`); gr.addColorStop(1, '#070302');
+    x.fillStyle = gr; x.fillRect(0, y, 28 * WU, h);
+    for (let k = 0; k < 60; k++) {
+      const a = hash(i, k + 300) * 28 * WU, b = y + (0.15 + 0.75 * hash(i, k + 500)) * h;
+      x.strokeStyle = 'rgba(10,4,2,0.4)'; x.lineWidth = 1.5; x.beginPath(); x.moveTo(a, b); x.lineTo(a + 40 + 160 * hash(k, i), b + 3); x.stroke();
+    }
+  }
+  for (const w of WIN) {                                       // windows onto a blue night
+    const a = X(w - WINW), t = Y(WINY[1]), ww = 2 * WINW * WU, hh = (WINY[1] - WINY[0]) * WU;
+    x.fillStyle = '#1d0f08'; x.fillRect(a - 16, t - 16, ww + 32, hh + 32);
+    const gr = x.createLinearGradient(0, t, 0, t + hh); gr.addColorStop(0, '#16283e'); gr.addColorStop(1, '#4b6a86');
+    x.fillStyle = gr; x.fillRect(a, t, ww, hh);
+    x.save(); x.beginPath(); x.rect(a, t, ww, hh); x.clip();
+    x.fillStyle = '#0a141f';                                    // firs outside
+    for (let k = 0; k < 6; k++) { const fx = a + ww * (k + 0.2 + 0.5 * hash(k, w + 20)) / 6, fh = hh * (0.4 + 0.4 * hash(k, w + 33)); for (let j = 0; j < 4; j++) { x.beginPath(); x.moveTo(fx, t + hh - fh + j * fh * 0.2); x.lineTo(fx + 9 + j * 7, t + hh - fh + (j + 1.6) * fh * 0.24); x.lineTo(fx - 9 - j * 7, t + hh - fh + (j + 1.6) * fh * 0.24); x.fill(); } }
+    x.fillStyle = '#8fa6b8'; x.beginPath(); x.ellipse(a + ww / 2, t + hh + 4, ww * 0.62, 17, 0, 0, 7); x.fill();
+    x.restore();
+    x.fillStyle = '#1d0f08'; x.fillRect(a + ww / 2 - 5, t, 10, hh); x.fillRect(a, t + hh * 0.42, ww, 9);
+  }
+  // a shelf of bottles in the middle
+  x.fillStyle = '#0b0503'; x.fillRect(X(-2.3), Y(1.15), 4.6 * WU, 11);
+  for (let k = 0; k < 9; k++) {
+    const bx = X(-2.05 + k * 0.5), h = 38 + 52 * hash(k, 61), w = 12 + 8 * hash(k, 62);
+    x.fillStyle = ['#1c120a', '#20180b', '#14120c'][k % 3]; x.beginPath(); x.roundRect(bx - w, Y(1.15) - h, 2 * w, h, 5); x.fill(); x.fillRect(bx - 5, Y(1.15) - h - 14, 10, 16);
+    x.fillStyle = 'rgba(255,170,90,0.28)'; x.fillRect(bx - w + 4, Y(1.15) - h + 9, 2.5, h - 20);
+  }
+});
+
+// Both surfaces shrink evenly along a screen row, so one row at a time is exact.
+function rows(y0, y1, step, fn) {
+  for (let y = y0; y < y1; y += step) { const t = (L.H / 2 - y - step / 2) / L.F; fn(y, step, -SP + t * CP, CP + t * SP); }
+}
+function paintWall() {
+  const foot = proj(0, -3, WALL_Z).y, dz = WALL_Z - cam.z;
+  rows(0, foot, 2, (y, h, ry, rz) => {
+    const d = dz / rz, k = L.F / d, wy = cam.y + d * ry;
+    ctx.drawImage(WALL, 0, (5 - wy) * WU, 28 * WU, 2 * WU / k, L.W / 2 + (-14 - cam.x) * k, y, 28 * k, h + 0.6);
+  });
+  ctx.fillStyle = '#050302'; ctx.fillRect(0, foot, L.W, L.H - foot);
+  for (const [w, x0] of WIN.entries()) for (let i = 0; i < 26; i++) {               // snow, falling outside
+    const t = (now * (0.00008 + 0.00007 * hash(i, w)) + hash(i, w + 5)) % 1;
+    const a = proj(x0 + (hash(i, w + 9) * 2 - 1) * WINW * 0.94 + 0.05 * Math.sin(now / 900 + i), WINY[1] - t * (WINY[1] - WINY[0]), WALL_Z);
+    ctx.fillStyle = 'rgba(214,230,244,0.6)'; ctx.fillRect(a.x, a.y, 2, 2);
+  }
+  // candle warmth in the middle, darkness toward the corners
+  const c = proj(0, 0.5, WALL_Z), gr = ctx.createRadialGradient(c.x, c.y, 0, c.x, c.y, L.F * 0.72);
+  gr.addColorStop(0, `rgba(4,2,1,${1 - 0.72 * glow})`); gr.addColorStop(0.55, `rgba(4,2,1,${1 - 0.5 * glow})`); gr.addColorStop(1, 'rgba(4,2,1,0.93)');
+  ctx.fillStyle = gr; ctx.fillRect(0, 0, L.W, foot + 1);
+}
+function rim(r, y) { return Array.from({ length: 90 }, (_, i) => { const a = polar(i / 90 * 6.283, r); return proj(a.x, y, a.z); }); }
+function paintTable() {
+  ctx.fillStyle = '#0d0603'; trace(rim(TABLE.r, -0.4)); ctx.fill();
+  const edge = rim(TABLE.r, 0), top = Math.min(...edge.map(e => e.y));
+  ctx.save(); trace(edge); ctx.clip();
+  const T = WOOD.width / (2 * TABLE.r);
+  rows(top, L.H, 2, (y, h, ry, rz) => {
+    const d = -cam.y / ry, k = L.F / d, z = cam.z + d * rz;
+    ctx.drawImage(WOOD, 0, (TABLE.z + TABLE.r - z) * T, WOOD.width, Math.max(1, 2 * d / (L.F * Math.abs(ry)) * T), L.W / 2 + (-TABLE.r - cam.x) * k, y, 2 * TABLE.r * k, h + 0.6);
+  });
+  // darkness first, then a pool of light under each flame (squashed, as it lies flat)
+  const pool = (x, z, r, stops, mode) => {
+    const c = proj(x, 0, z); ctx.save(); ctx.globalCompositeOperation = mode; ctx.translate(c.x, c.y); ctx.scale(1, 0.62);
+    const gr = ctx.createRadialGradient(0, 0, 0, 0, 0, r * c.k); stops.forEach(([a, col]) => gr.addColorStop(a, col));
+    ctx.fillStyle = gr; ctx.fillRect(-L.W * 2, -L.H * 3, L.W * 4, L.H * 6); ctx.restore();
+  };
+  pool(0, 2.2, 6.6, [[0, `rgba(8,3,1,${1 - 0.88 * glow})`], [0.45, `rgba(8,3,1,${1 - 0.72 * glow})`], [1, 'rgba(8,3,1,0.9)']], 'source-over');
+  for (const c of L.candles) pool(c.x, c.z, 3.6, [[0, `rgba(255,150,62,${0.42 * glow})`], [0.3, `rgba(220,105,36,${0.17 * glow})`], [1, 'rgba(120,40,10,0)']], 'lighter');
+  ctx.restore();
+  ctx.lineWidth = 1.6; ctx.strokeStyle = `rgba(255,176,98,${0.32 * glow})`; trace(edge); ctx.stroke();    // lit lip
+}
+
+// ── the others ───────────────────────────────────────────────────────────────
+// Five shapes in the dark. Drawn in room units, y up = negative, tabletop at 0.
+const P2 = d => new Path2D(d);
+const BODY = P2('M-1.7 9 L-1.7 2 C-1.65 -.3 -1.3 -1.25 -.5 -1.62 L.5 -1.62 C1.3 -1.25 1.65 -.3 1.7 2 L1.7 9Z');
+const HEAD = P2('M-.52 -2.3 C-.52 -3.1 .52 -3.1 .52 -2.3 C.5 -1.75 .28 -1.4 0 -1.4 C-.28 -1.4 -.5 -1.75 -.52 -2.3Z');
+const FOLK = [
+  { over: P2('M-.98 -1.2 C-1.05 -2.3 -.62 -3.05 .08 -3.35 C.66 -3 1.05 -2.3 .98 -1.2 C.5 -1.45 -.5 -1.45 -.98 -1.2Z'), hole: [0, -2.2, 0.55, 0.72] },                       // the hood
+  { lines: P2('M-.3 -2.85 C-.5 -3.3 -1.05 -3.2 -1.2 -3.85 M-.62 -3.18 C-.6 -3.45 -.5 -3.6 -.55 -3.8 M-.98 -3.3 C-1.25 -3.25 -1.4 -3.3 -1.5 -3.45 M.3 -2.85 C.5 -3.3 1.05 -3.2 1.2 -3.85 M.62 -3.18 C.6 -3.45 .5 -3.6 .55 -3.8 M.98 -3.3 C1.25 -3.25 1.4 -3.3 1.5 -3.45'),
+    over: P2('M-1.2 -1.1 C-1 -1.7 -.6 -1.75 0 -1.45 C.6 -1.75 1 -1.7 1.2 -1.1 C.5 -.85 -.5 -.85 -1.2 -1.1Z') },                                                               // the antlers
+  { over: P2('M-.74 -2.55 L-.74 -3.05 C-.5 -3.4 .5 -3.4 .74 -3.05 L.74 -2.55 C.88 -2.2 .84 -1.8 .7 -1.6 L.5 -1.85 L.5 -2.52 L-.5 -2.52 L-.5 -1.85 L-.7 -1.6 C-.84 -1.8 -.88 -2.2 -.74 -2.55Z'), beard: true },   // the ushanka
+  { over: P2('M0 -3.12 C-.85 -3.1 -.85 -2 -.62 -1.5 L-.95 -1.05 L0 -1.32 L.95 -1.05 L.62 -1.5 C.85 -2 .85 -3.1 0 -3.12Z'), hole: [0, -2.2, 0.42, 0.56] },                       // the headscarf
+  { over: P2('M-1.2 -2.55 C-.8 -2.72 -.6 -2.7 -.52 -2.74 L-.4 -3.5 C-.15 -3.62 .15 -3.42 .4 -3.54 L.52 -2.74 C.6 -2.7 .8 -2.72 1.2 -2.55 C.6 -2.38 -.6 -2.38 -1.2 -2.55Z'), beard: true },                      // the wide hat
+];
+const BEARD = P2('M-.46 -2.02 C-.3 -1.9 .3 -1.9 .46 -2.02 C.5 -1.4 .2 -.95 .02 -.72 C-.2 -.95 -.5 -1.4 -.46 -2.02Z');
+const FOLDS = P2('M-1.2 .3 C-1.1 -.5 -.9 -1 -.6 -1.35 M-.8 .4 C-.75 -.3 -.6 -.8 -.35 -1.2 M1.2 .3 C1.1 -.5 .9 -1 .6 -1.35 M.8 .4 C.75 -.3 .6 -.8 .35 -1.2');
+const here = [];                                               // how far each has stepped out of the dark
+
+function paintFolk(dt) {
+  const list = L.seats.map((_, q) => q).slice(1).sort((a, b) => seatAt(b, 6.6).z - seatAt(a, 6.6).z);
+  for (let q = L.seats.length; q < 7; q++) here[q] = 0;
+  const c0 = L.candles[0];
+  for (const q of list) {                                      // their shadows, huge on the logs
+    const s = seatAt(q, 6.6), a = proj(s.x * 1.22 - c0.x * 0.2 + 0.05 * Math.sin(now / 330), -0.5, WALL_Z);
+    ctx.save(); ctx.translate(a.x, a.y); ctx.scale(a.k * 1.45, a.k * 1.3); ctx.fillStyle = ctx.strokeStyle = `rgba(0,0,0,${0.42 * (here[q] ?? 0)})`; ctx.lineWidth = 0.1;
+    ctx.fill(BODY); ctx.fill(FOLK[q - 1].over); ctx.restore();
+  }
+  for (const q of list) {
+    here[q] = (here[q] ?? 0) + (1 - (here[q] ?? 0)) * (1 - Math.exp(-dt / 500));
+    const gone = g && g.phase !== 'over' && g.isOut[q], f = FOLK[q - 1], s = seatAt(q, 6.6);
+    const breath = 0.03 * Math.sin(now / 1100 + q * 2), a = proj(s.x, breath, s.z), lit = glow * here[q] * (gone ? 0.35 : 1);
+    const tone = (r, gg, b) => `rgb(${r * lit | 0},${gg * lit | 0},${b * lit | 0})`;
+    ctx.save(); ctx.globalAlpha = here[q]; ctx.translate(a.x, a.y); const big = f.lines ? 0.88 : 1; ctx.scale(a.k * big, a.k * big); ctx.lineCap = ctx.lineJoin = 'round';
+    const gr = ctx.createLinearGradient(0, 1.6, 0, -3.5);      // lit from below, like a ghost story
+    gr.addColorStop(0, tone(5, 3, 2)); gr.addColorStop(0.32, tone(80, 44, 25)); gr.addColorStop(0.6, tone(50, 29, 19)); gr.addColorStop(1, tone(22, 14, 11));
+    ctx.fillStyle = gr; ctx.strokeStyle = tone(82, 54, 34); ctx.lineWidth = 0.13;
+    ctx.fill(BODY); if (f.lines) ctx.stroke(f.lines);
+    ctx.lineWidth = 0.02; ctx.strokeStyle = `rgba(0,0,0,0.45)`; ctx.stroke(FOLDS);
+    ctx.lineWidth = 0.022; const edge = ctx.createLinearGradient(0, 1.3, 0, -1.6); edge.addColorStop(0, 'rgba(255,172,96,0)'); edge.addColorStop(1, `rgba(255,172,96,${0.24 * lit})`);
+    ctx.strokeStyle = edge; ctx.stroke(BODY);
+    ctx.fillStyle = tone(26, 14, 9); ctx.fill(HEAD);
+    if (f.beard) { ctx.fillStyle = tone(98, 74, 54); ctx.fill(BEARD); ctx.lineWidth = 0.018; ctx.strokeStyle = 'rgba(0,0,0,0.4)'; for (let i = -3; i <= 3; i++) { ctx.beginPath(); ctx.moveTo(i * 0.11, -1.9); ctx.quadraticCurveTo(i * 0.12, -1.4, i * 0.03, -0.9); ctx.stroke(); } }
+    ctx.fillStyle = gr; ctx.fill(f.over);
+    ctx.lineWidth = 0.022; ctx.strokeStyle = `rgba(255,172,96,${0.36 * lit})`; ctx.stroke(f.over);
+    if (f.hole) { ctx.fillStyle = '#050201'; ctx.beginPath(); ctx.ellipse(...f.hole, 0, 0, 7); ctx.fill(); }
+    eyes(q, s, gone);
+    ctx.restore();
+  }
+}
+// They watch whoever has to move. When your time runs short, they all watch you.
+function eyes(q, s, gone) {
+  let look = { x: cam.x, z: -6 }, wide = 0;
+  if (g && g.phase !== 'over' && gutter < 0.15) {
+    const who = g.phase === 'opening' ? g.attacker : g.defender;
+    look = who === HUMAN ? look : who === q ? { x: 0, z: 1.2 } : seatAt(who, 6.5);
+    if (who === q) wide = 0.35;
+  } else wide = gutter * 0.6;
+  const dx = Math.max(-1, Math.min(1, (look.x - s.x) / 6)) * 0.09, dy = look.z > 0 && look.z < 2 ? 0.06 : 0;
+  const beat = 2600 + 700 * q, k = Math.floor(now / beat), into = now % beat, at = hash(k, q) * (beat - 200);
+  let open = into > at && into < at + 130 ? 0.1 : 1;
+  if (gone) open = 0.12;                                       // out of the game: dozing
+  for (const side of [-1, 1]) {
+    const x = side * 0.2 + dx, y = -2.27 + dy, r = 0.075 * (1 + wide);
+    if (!gone) {
+      const gr = ctx.createRadialGradient(x, y, 0, x, y, r * 5);
+      gr.addColorStop(0, `rgba(255,140,40,${0.5 * open})`); gr.addColorStop(1, 'rgba(255,90,20,0)');
+      ctx.fillStyle = gr; ctx.fillRect(x - r * 5, y - r * 5, r * 10, r * 10);
+    }
+    ctx.fillStyle = gone ? 'rgba(170,110,60,0.5)' : '#ffd890';
+    ctx.beginPath(); ctx.ellipse(x, y, r, r * open, 0, 0, 7); ctx.fill();
+    if (open > 0.5) { ctx.fillStyle = '#2a0d02'; ctx.beginPath(); ctx.arc(x + dx * 0.25, y + dy * 0.3, r * 0.34, 0, 7); ctx.fill(); }
+  }
+}
+// Knuckles over the bottom of each fan, so somebody is holding it.
+function paintGrip(q) {
+  if (!g.hands[q].length) return;
+  const s = seatAt(q, 5.0), a = proj(s.x, 0.3, s.z);
+  ctx.save(); ctx.translate(a.x, a.y); ctx.scale(a.k, a.k); ctx.lineCap = 'round';
+  for (const [w, r, gg, b] of [[0.2, 12, 6, 4], [0.14, 104, 62, 38]]) {
+    ctx.lineWidth = w; ctx.strokeStyle = `rgb(${r * glow | 0},${gg * glow | 0},${b * glow | 0})`;
+    for (let i = 0; i < 4; i++) { ctx.beginPath(); ctx.moveTo(-0.27 + i * 0.18, 0.2); ctx.lineTo(-0.25 + i * 0.165, -0.08 + 0.03 * Math.abs(i - 1.5)); ctx.stroke(); }
+  }
+  ctx.restore();
+}
+
+function paintCandles() {
+  L.candles.forEach((c, n) => {
+    const a = proj(c.x, 0, c.z);
+    ctx.save(); ctx.translate(a.x, a.y); ctx.scale(a.k, a.k);
+    ctx.fillStyle = 'rgba(0,0,0,0.5)'; ctx.beginPath(); ctx.ellipse(0, 0.06, 0.5, 0.24, 0, 0, 7); ctx.fill();
+    ctx.fillStyle = '#5b3a1c'; ctx.beginPath(); ctx.ellipse(0, 0, 0.42, 0.2, 0, 0, 7); ctx.fill();                 // brass dish
+    ctx.strokeStyle = 'rgba(255,196,112,0.65)'; ctx.lineWidth = 0.025; ctx.stroke();
+    const h = c.h, gr = ctx.createLinearGradient(0, -h, 0, 0.05);
+    gr.addColorStop(0, '#ffdb96'); gr.addColorStop(0.3, '#d79a55'); gr.addColorStop(1, '#6d3f20');
+    ctx.fillStyle = gr; ctx.beginPath(); ctx.moveTo(-0.17, -h); ctx.lineTo(-0.19, 0.02); ctx.quadraticCurveTo(0, 0.13, 0.19, 0.02); ctx.lineTo(0.17, -h); ctx.fill();
+    for (let i = 0; i < 4; i++) { const x = -0.14 + i * 0.095, l = h * (0.25 + 0.6 * hash(i, n + 50)); ctx.beginPath(); ctx.roundRect(x - 0.035, -h, 0.08, l, 0.04); ctx.fill(); }   // drips
+    ctx.fillStyle = '#ffe9b8'; ctx.beginPath(); ctx.ellipse(0, -h, 0.17, 0.065, 0, 0, 7); ctx.fill();
+    ctx.strokeStyle = '#2a1206'; ctx.lineWidth = 0.03; ctx.beginPath(); ctx.moveTo(0, -h); ctx.lineTo(0.01, -h - 0.12); ctx.stroke();
+    // flame: leans and shivers, shrinks when time is running out
+    const t = now / 1000 + n * 9, big = (0.52 + 0.05 * Math.sin(t * 9) + 0.04 * Math.sin(t * 17)) * (1 - 0.6 * gutter), lean = 0.05 * Math.sin(t * 2.3) + (0.03 + 0.09 * gutter) * Math.sin(t * 11);
+    ctx.globalCompositeOperation = 'lighter';
+    const halo = ctx.createRadialGradient(0, -h - 0.3, 0, 0, -h - 0.3, 2.5);
+    halo.addColorStop(0, `rgba(255,160,70,${0.5 * glow})`); halo.addColorStop(0.25, `rgba(230,100,32,${0.16 * glow})`); halo.addColorStop(1, 'rgba(160,50,10,0)');
+    ctx.fillStyle = halo; ctx.fillRect(-2.5, -h - 2.8, 5, 5);
+    ctx.globalCompositeOperation = 'source-over';
+    for (const [k, col] of [[1, 'rgba(255,138,38,0.9)'], [0.68, '#ffcf6b'], [0.38, '#fff6d8']]) {
+      const H = big * k, w = 0.125 * k * (1 - 0.4 * gutter), y = -h - 0.05;
+      ctx.fillStyle = col; ctx.beginPath(); ctx.moveTo(lean * k, y - H);
+      ctx.bezierCurveTo(lean * 0.4 + w * 0.5, y - H * 0.6, w * 1.5, y - H * 0.1, 0, y); ctx.bezierCurveTo(-w * 1.5, y - H * 0.1, lean * 0.4 - w * 0.5, y - H * 0.6, lean * k, y - H); ctx.fill();
+    }
+    ctx.restore();
+  });
+}
+function paintDust() {                                         // specks drifting through the light
+  for (let i = 0; i < 34; i++) {
+    const t = now / 1000, x = (hash(i, 1) - 0.5) * 8 + 0.6 * Math.sin(t * 0.13 + i), z = hash(i, 2) * 5 - 0.5 + 0.5 * Math.cos(t * 0.11 + i * 2);
+    const y = (hash(i, 3) * 3 + t * 0.05 * (0.5 + hash(i, 4))) % 3, a = proj(x, y, z);
+    ctx.fillStyle = `rgba(255,190,120,${0.4 * lightAt(x, y, z) * Math.sin(Math.PI * y / 3)})`; ctx.beginPath(); ctx.arc(a.x, a.y, 0.6 + hash(i, 5), 0, 7); ctx.fill();
+  }
 }
 
 // ── table furniture ──────────────────────────────────────────────────────────
@@ -538,16 +872,17 @@ function wick(x, y, len, frac, seed) {
 
 // A faint curved arrow from the attacker to the defender.
 function roleArrow() {
-  const A = anchor(g.attacker), D = anchor(g.defender);
+  const spot = q => { const s = q === HUMAN ? { x: 0, z: -1.5 } : seatAt(q, 4.1); return { x: s.x, y: s.z }; };   // y here = depth
+  const A = spot(g.attacker), D = spot(g.defender), O = { x: 0, y: 1.2 };
   const M = { x: (A.x + D.x) / 2, y: (A.y + D.y) / 2 }, dist = Math.hypot(D.x - A.x, D.y - A.y);
   // Neighbours: bow gently toward the middle. Across the table: swing wide around it.
-  const C = Math.hypot(M.x - L.cx, M.y - L.cy) > dist * 0.25
-    ? { x: M.x * 0.6 + L.cx * 0.4, y: M.y * 0.6 + L.cy * 0.4 }
-    : { x: M.x - (D.y - A.y) * 0.75, y: M.y + (D.x - A.x) * 0.75 };
+  const C = Math.hypot(M.x - O.x, M.y - O.y) > dist * 0.25
+    ? { x: M.x * 0.6 + O.x * 0.4, y: M.y * 0.6 + O.y * 0.4 }
+    : { x: M.x + (D.y - A.y) * 0.75, y: M.y - (D.x - A.x) * 0.75 };
   const q = t => [(1 - t) ** 2 * A.x + 2 * (1 - t) * t * C.x + t * t * D.x, (1 - t) ** 2 * A.y + 2 * (1 - t) * t * C.y + t * t * D.y];
-  const pts = Array.from({ length: 30 }, (_, i) => q(0.2 + 0.6 * i / 29));
-  ctx.lineWidth = 1.4; ctx.lineCap = 'round';
-  ctx.strokeStyle = rgba(INK, 0.32);
+  const pts = Array.from({ length: 30 }, (_, i) => { const [x, z] = q(0.14 + 0.72 * i / 29), a = proj(x, 0, z); return [a.x, a.y]; });
+  ctx.lineWidth = 2; ctx.lineCap = 'round';
+  ctx.strokeStyle = rgba([255, 214, 160], 0.42);          // chalk on the wood
   ctx.stroke(inked(pts, g.bout * 31 + g.defender, 1.2, false));
   const [ex, ey] = pts[29], [px, py] = pts[26], ang = Math.atan2(ey - py, ex - px);
   ctx.beginPath();
@@ -562,21 +897,30 @@ function trumpArt(x, y, size) {
   return trumpCache.art;
 }
 
+// Everything that isn't cards: wall, people, table. Cards and words go on top.
+function drawRoom(dt) {
+  paintWall(); paintFolk(dt); paintTable();
+}
 function drawGame(dt) {
   placeAll();
   animate(dt);
-  const { cx, cy, ch, cw } = L;
-
+  const { cx, ch, cw } = L;
+  drawRoom(dt);
   if (g.phase !== 'over') roleArrow();
 
-  for (const [c, sp] of [...sprites.entries()].sort((a, b) => a[1].zd - b[1].zd)) drawCard(c, sp);
+  const all = [...sprites.entries()].sort((a, b) => a[1].zd - b[1].zd);
+  const held = all.filter(([, sp]) => sp.zd < 0);              // the others' fans, behind the candles
+  for (let q = 1; q < g.n; q++) { for (const [c, sp] of held) if (sp.key === 'hand' + q) drawCard(c, sp); paintGrip(q); }
+  paintCandles(); vignette();
+  for (const [c, sp] of all) if (sp.zd >= 0) drawCard(c, sp);
+  paintDust();
 
   // trump suit, always spelled out beside the deck (and in its place once it's gone)
   ctx.lineWidth = 1.2;
-  if (g.deck.length) {
-    txt(String(g.deck.length), L.deck.x, L.deck.y + ch * 0.5 + 22, 16, { a: 0.45 });
-    drawSuitArt(trumpArt(L.deck.x - cw * 0.95, L.deck.y + ch * 0.5 + 22, 11), 0.85);
-  } else drawSuitArt(trumpArt(L.deck.x, L.deck.y, 18), 0.5);
+  const mark = g.deck.length ? proj(L.deck.x - 0.45, 0, L.deck.z - 1.05) : proj(L.deck.x, 0, L.deck.z);
+  if (g.deck.length) txt(String(g.deck.length), mark.x + 26, mark.y, 18, { a: 0.75 });
+  ctx.save(); ctx.translate(mark.x, mark.y);
+  drawSuitArt(trumpArt(0, 0, g.deck.length ? 12 : 20), 0.9, E.RED[g.trump] ? [224, 74, 48] : [240, 214, 170]); ctx.restore();
 
   // names, and what each person is doing right now
   const roleOf = q => g.phase === 'over' || g.isOut[q] ? null
@@ -584,52 +928,48 @@ function drawGame(dt) {
     : q === g.attacker ? 'attacking' : null;
   for (let q = 1; q < g.n; q++) {
     const role = roleOf(q);
-    txt(g.names[q], L.seats[q].x, nameY(q), 21, { a: g.isOut[q] ? 0.22 : role ? 1 : 0.5, weight: role ? 400 : 300 });
-    if (role) txt(role, L.seats[q].x, nameY(q) + 19, 14, { a: 0.6 });
+    const at = nameAt(q);
+    txt(g.names[q], at.x, at.y, 21, { a: g.isOut[q] ? 0.22 : role ? 1 : 0.5, weight: role ? 400 : 300 });
+    if (role) txt(role, at.x, at.y + 18, 14, { a: 0.75 });
   }
   const mine = roleOf(HUMAN);
   if (mine) txt(mine === 'attacking' ? 'you attack' : mine === 'defending' ? 'you defend' : mine === 'picking up' ? 'you pick up' : 'you defend next',
-    cx, L.seats[0].y - ch * 0.5 - 48, 17, { a: 0.8, weight: 400 });
+    cx, L.handTop - 40, 18, { a: 0.9, weight: 400 });
 
   // perevodnoy: an empty slot to drop a same-number card into
   const xfer = E.transferCards(g, HUMAN);
   if (xfer.length) {
-    const gp = ghostXY(), lit = selected != null && xfer.includes(selected);
-    ctx.save(); ctx.translate(gp.x, gp.y); ctx.scale(L.ch / REF_H, L.ch / REF_H);
-    ctx.setLineDash([5, 6]); ctx.lineWidth = 1.2 * REF_H / L.ch;
-    ctx.strokeStyle = rgba(INK, lit ? 0.75 : 0.35 + 0.1 * Math.sin(now / 300)); ctx.stroke(BACK.outline[0]);
-    ctx.restore();
-    txt('pass on', gp.x, gp.y, 16, { a: lit ? 0.85 : 0.5 });
+    const spot = ghostSpot(), gp = proj(spot.x, 0, spot.z), lit = selected != null && xfer.includes(selected);
+    ctx.save(); ctx.setLineDash([6, 6]); ctx.lineWidth = 1.6;
+    ctx.strokeStyle = rgba(INK, lit ? 0.9 : 0.5 + 0.12 * Math.sin(now / 300)); trace(quadOf(spot)); ctx.stroke(); ctx.restore();
+    txt('pass on', gp.x, gp.y, 16, { a: lit ? 0.95 : 0.7 });
   }
 
   // whose clock is burning
   if (g.phase !== 'over' && g.deadline != null && holdUntil != null && now >= holdUntil) {
     const S = g.settings, left = g.deadline - clock;
-    const at = q => q === HUMAN ? [cx, L.seats[0].y - ch * 0.5 - 24, 130] : [L.seats[q].x, nameY(q) + (roleOf(q) ? 36 : 16), 70];
+    const at = q => q === HUMAN ? [cx, L.handTop - 16, 130] : [nameAt(q).x, nameAt(q).y + (roleOf(q) ? 38 : 20), 70];
     let w = null;
     if (g.phase === 'opening') w = [...at(g.attacker), left / S.openMs];
     else if (g.phase === 'battle' && E.uncovered(g) > 0) w = [...at(g.defender), left / S.defendMs];
-    else {
-      const below = g.table.length > 3 ? cy + ch * 1.36 : cy + ch * 0.82;
-      w = [cx, below, 90, left / (g.phase === 'taking' ? S.takeMs : S.windowMs)];
-    }
+    else w = [...at(HUMAN), left / (g.phase === 'taking' ? S.takeMs : S.windowMs)];
     wick(w[0], w[1], w[2], w[3], g.bout * 7 + g.phase.length);
   }
 
   // your "take"
   if (g.defender === HUMAN && g.phase === 'battle' && E.uncovered(g) > 0) {
     const hw = Math.min(L.W * 0.45, (g.hands[HUMAN].length - 1) * cw * 0.33 + cw * 0.5);
-    button('take', Math.min(L.W - 50, cx + hw + 60), L.seats[0].y, 26, humanTake, { a: 0.75, seed: 21 });
+    button('take', Math.min(L.W - 50, cx + hw + 60), L.handY - ch * 0.12, 30, humanTake, { a: 0.75, seed: 21 });
   }
   // your "pass": once every bot has added what it wants, close the window now
   if (humanCanPass()) {
     const hw = Math.min(L.W * 0.45, (g.hands[HUMAN].length - 1) * cw * 0.33 + cw * 0.5);
-    button('pass', Math.min(L.W - 50, cx + hw + 60), L.seats[0].y, 26, humanPass, { a: 0.75, seed: 22 });
+    button('pass', Math.min(L.W - 50, cx + hw + 60), L.handY - ch * 0.12, 30, humanPass, { a: 0.75, seed: 22 });
   }
 
   // little words that drift up and fade: "pass", "take"
   floats = floats.filter(f => now - f.born < 1700);
-  for (const f of floats) { const t = (now - f.born) / 1700; txt(f.text, f.x, f.y + f.dy - t * 14, 18, { a: 0.8 * (1 - t) }); }
+  for (const f of floats) { const t = (now - f.born) / 1700; txt(f.text, f.x, f.y + f.dy - t * 14, 21, { a: 1 - t * t }); }
 
   if (g.phase === 'over' && overAt != null && now - overAt > 1500) drawOver();
 }
@@ -660,13 +1000,10 @@ function star(x, y, a) {
 }
 
 // ── input ────────────────────────────────────────────────────────────────────
-const inCard = (sp, x, y) => {
-  if (!sp) return false;
-  const dx = x - sp.x, dy = y - sp.y, c = Math.cos(-sp.rot), s = Math.sin(-sp.rot);
-  return Math.abs(dx * c - dy * s) < L.cw * sp.s / 2 && Math.abs(dx * s + dy * c) < L.ch * sp.s / 2;
-};
+const inQuad = (q, x, y) => !!q && q.every((a, i) => { const b = q[(i + 1) % 4]; return (b.x - a.x) * (y - a.y) - (b.y - a.y) * (x - a.x) >= 0; });
+const inCard = (sp, x, y) => !!sp && inQuad(sp.quad, x, y);
 function handHit() {
-  const mine = g.hands[HUMAN].map(c => [c, sprites.get(c)]).filter(([, sp]) => sp).sort((a, b) => b[1].z - a[1].z);
+  const mine = g.hands[HUMAN].map(c => [c, sprites.get(c)]).filter(([, sp]) => sp).sort((a, b) => b[1].to.o - a[1].to.o);
   for (const [c, sp] of mine) if (inCard(sp, p.mouseX, p.mouseY)) return c;
   return null;
 }
@@ -685,7 +1022,7 @@ function onPress() {
   if (screen !== 'game' || g.phase === 'over' || holdUntil == null || now < holdUntil) return;
 
   const xfer = E.transferCards(g, HUMAN);
-  if (xfer.length && inCard({ ...ghostXY(), rot: 0, s: 1 }, p.mouseX, p.mouseY)) {   // the "pass on" slot
+  if (xfer.length && inQuad(quadOf(ghostSpot()), p.mouseX, p.mouseY)) {   // the "pass on" slot
     const val = c => E.rankOf(c) + (E.suitOf(c) === g.trump ? 13 : 0);
     const card = xfer.includes(selected) ? selected : [...xfer].sort((a, b) => val(a) - val(b))[0];
     E.apply(g, { type: 'transfer', p: HUMAN, cards: [card] }, clock);
@@ -716,22 +1053,34 @@ function onPress() {
 }
 
 // ── candlelight ──────────────────────────────────────────────────────────────
-function candle() {
+function candle(dt) {
   const t = now;
   flick = 0.95 + 0.03 * Math.sin(t * 0.0067) + 0.02 * Math.sin(t * 0.0171 + 1.3) + 0.03 * (p.noise(t * 0.0025) - 0.5);
-  const { W, H } = L, R = Math.max(W, H);
-  let gr = ctx.createRadialGradient(W * 0.5, H * 0.66, 0, W * 0.5, H * 0.66, R * 0.75);
-  gr.addColorStop(0, `rgba(255,236,210,${0.06 * flick})`);
-  gr.addColorStop(0.45, `rgba(255,228,200,${0.022 * flick})`);
-  gr.addColorStop(1, 'rgba(0,0,0,0)');
-  ctx.fillStyle = gr; ctx.fillRect(0, 0, W, H);
+  // The candles are your clock too: in the last 40% of your own time they start to die.
+  let want = 0;
+  if (g && g.phase !== 'over' && g.deadline != null && holdUntil != null && now >= holdUntil) {
+    const mine = g.phase === 'opening' ? g.attacker === HUMAN && g.settings.openMs : g.phase === 'battle' && E.uncovered(g) > 0 && g.defender === HUMAN && g.settings.defendMs;
+    if (mine) want = Math.max(0, Math.min(1, 1 - (g.deadline - clock) / mine / 0.4));
+  }
+  gutter += (want - gutter) * (1 - Math.exp(-dt / (want > gutter ? 250 : 120)));
+  glow = Math.min(1, flick + 0.03) * (1 - 0.42 * gutter - 0.1 * gutter * p.noise(t * 0.012));
+  // your head drifts a little toward the mouse, which is what sells the depth
+  const mx = p.mouseX ? Math.max(-1, Math.min(1, p.mouseX / p.width * 2 - 1)) : 0, my = p.mouseY ? Math.max(-1, Math.min(1, p.mouseY / p.height * 2 - 1)) : 0;
+  const e = 1 - Math.exp(-dt / 260);
+  cam.x += (mx * 0.5 + 0.05 * Math.sin(t / 2300) - cam.x) * e;
+  cam.y += (7.2 - my * 0.16 + 0.03 * Math.sin(t / 1700) - cam.y) * e;
 }
+const GRAIN = sheet(256, 256, x => { const d = x.createImageData(256, 256); for (let i = 0; i < d.data.length; i += 4) { const v = Math.random() * 255; d.data[i] = d.data[i + 1] = d.data[i + 2] = v; d.data[i + 3] = 15; } x.putImageData(d, 0, 0); });
 function vignette() {
   const { W, H } = L;
-  const gr = ctx.createRadialGradient(W / 2, H * 0.55, Math.min(W, H) * 0.32, W / 2, H * 0.55, Math.max(W, H) * 0.78);
+  const gr = ctx.createRadialGradient(W / 2, H * 0.5, Math.min(W, H) * 0.34, W / 2, H * 0.5, Math.max(W, H) * 0.7);
   gr.addColorStop(0, 'rgba(0,0,0,0)');
-  gr.addColorStop(1, 'rgba(0,0,0,0.8)');
+  gr.addColorStop(1, `rgba(0,0,0,${0.86 + 0.1 * gutter})`);
   ctx.fillStyle = gr; ctx.fillRect(0, 0, W, H);
+}
+function grain() {
+  const ox = Math.random() * 256 | 0, oy = Math.random() * 256 | 0;
+  for (let x = -ox; x < L.W; x += 256) for (let y = -oy; y < L.H; y += 256) ctx.drawImage(GRAIN, x, y);
 }
 
 // ── p5 ───────────────────────────────────────────────────────────────────────
@@ -743,7 +1092,7 @@ new p5(sk => {
     // dev shortcuts: index.html#deal5 deals straight in; #deal5auto lets a bot play your seat
     const m = location.hash.match(/^#deal(\d)?(auto)?/);
     if (m) { setup.players = Number(m[1] ?? 4); startGame(); if (m[2]) bots[HUMAN] = new Bot(HUMAN); }
-    window.durak = { get g() { return g; }, sprites, ghost: () => ghostXY() };                // poke at the game from the console
+    window.durak = { get g() { return g; }, sprites, ghost: () => { const s = ghostSpot(); return proj(s.x, 0, s.z); } };                // poke at the game from the console
   };
   p.windowResized = () => p.resizeCanvas(p.windowWidth, p.windowHeight);
   p.draw = () => {
@@ -752,15 +1101,20 @@ new p5(sk => {
     buttons = [];
     layout();
     p.background(0);
-    candle();
-    if (screen === 'setup') drawSetup();
+    candle(dt);
+    if (screen === 'setup') {
+      drawRoom(dt); paintCandles(); vignette(); paintDust();
+      const dim = ctx.createLinearGradient(0, L.H * 0.36, 0, L.H * 0.56); dim.addColorStop(0, 'rgba(6,2,1,0)'); dim.addColorStop(1, 'rgba(6,2,1,0.5)');
+      ctx.fillStyle = dim; ctx.fillRect(0, L.H * 0.36, L.W, L.H * 0.64);
+      drawSetup();
+    }
     else {
       gameStep(dt);
       hoverCard = g.phase === 'over' ? null : handHit();
       drawGame(dt);
       if (holdUntil == null) holdUntil = dealCursor + 700;   // first frame queued the deal
     }
-    vignette();
+    grain();
     const over = buttons.some(b => Math.abs(p.mouseX - b.x) < b.w / 2 && Math.abs(p.mouseY - b.y) < b.h / 2)
       || (screen === 'game' && hoverCard != null);
     p.cursor(over ? 'pointer' : 'default');

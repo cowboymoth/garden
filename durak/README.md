@@ -1,7 +1,7 @@
 # durak
 
-The Russian card game, house rules, you against bots. Hand-drawn ink on black,
-by candlelight.
+The Russian card game, house rules, you against bots. A cabin at night,
+by candlelight: a flat 2D canvas drawn through a perspective camera so it looks 3D.
 
 ```
 cd durak && python3 -m http.server 8000      →  http://localhost:8000
@@ -20,7 +20,7 @@ node sim.js                                   →  10,000 bot games, every rule 
 it beats (if it could beat several, click the card, then the attack). `take` (or T / space) picks
 up. With **perevodnoy** on, a card matching the attack's number can be passed on: click it, or click
 the dashed "pass on" slot. Passing on only changes who defends; turns still go round from whoever
-opened the attack. When every bot is done throwing in, `pass` (or P / space) closes the window early. The wick is the clock — at *fast*: 15 s to open, 8 s to defend, 3 s for last
+opened the attack. When every bot is done throwing in, `pass` (or P / space) closes the window early. The wick is the clock, and the candles gutter when yours is running out — at *fast*: 15 s to open, 8 s to defend, 3 s for last
 throw-ins; *normal* doubles that, *slow* is 5× (bots keep the normal pace).
 
 **Dev shortcuts:** `index.html#deal5` skips setup with 5 players; `#deal5auto` also lets a bot play your
