@@ -1,0 +1,35 @@
+BALATRO SCORE BAR - WINDOWS SETUP
+
+You need: Balatro on Steam, and the Ulanzi TC002 clock on the same Wi-Fi
+network as this PC.
+
+1. ADD THE MOD LOADER (LOVELY)
+   - Download lovely-x86_64-pc-windows-msvc.zip from
+     https://github.com/ethangreen-dev/lovely-injector/releases/latest
+   - In Steam, right-click Balatro > Manage > Browse local files.
+   - Copy winmm.dll from the zip into that folder.
+
+2. ADD THE SCORE BAR
+   - Press Windows+R, type  %AppData%\Balatro  and press Enter.
+   - Make a folder called Mods in there if there isn't one.
+   - Copy the BalatroBar folder (the one next to this file) into Mods.
+     It should end up as  Mods\BalatroBar\lovely.toml
+
+3. TELL IT WHERE THE CLOCK IS
+   - Find the clock's IP address on its device page in Ulanzi Studio.
+   - Open Mods\BalatroBar\settings.lua with Notepad, put the address between
+     the quotes, and save:   address = "192.168.1.50",
+
+4. PLAY
+   - Start Balatro from Steam as usual. A text window opens beside the game;
+     that is Lovely. It should say "Balatro score bar: connected to ...".
+
+IF IT DOESN'T WORK
+   - No text window: winmm.dll is in the wrong folder (step 1).
+   - "did not start" or no score bar message: check the folder in step 2.
+   - "can't reach": wrong address, or the clock is off or on other Wi-Fi.
+     The address can change if the router restarts.
+
+TO REMOVE IT
+   Delete the BalatroBar folder from Mods. To remove all mods, also delete
+   winmm.dll from the game folder.

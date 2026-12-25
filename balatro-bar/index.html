@@ -1,0 +1,160 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Balatro bar preview</title>
+<meta name="viewport" content="width=device-width">
+<style>
+:root{--bg:#f7f4ec;--ink:#24231f;--dim:#6f6b60;--line:#cfc9ba;--blue:#0068c4;--red:#c9302a}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--ink);font:14px/1.5 ui-monospace,"SF Mono",Menlo,Consolas,monospace;padding:24px 20px 48px}
+main{max-width:940px;margin:auto}
+h1{font:inherit;margin:0 0 14px}h1 b{font-weight:700}h1 i{font-style:normal;color:var(--dim)}
+/* the clock from the front, drawn flat like the cards. Sizes are % of its 20.5 cm width */
+main{container-type:inline-size}
+#clock{position:relative;padding-top:5.2%;margin-bottom:18px;user-select:none}
+#body{position:relative;border:1px solid var(--ink);border-radius:8px;padding:3% 1.7% 1.4%;background:#e4e0d5}
+#screen{position:relative;background:#0b0b0d;border-radius:3px;padding:1.6% 1.7% 3.4%}
+#screen small{position:absolute;bottom:.6%;font-size:clamp(6px,1.05vw,10px);line-height:1.6;color:#85858a}
+#glass{position:relative;aspect-ratio:52/16;overflow:hidden;isolation:isolate}
+#glass canvas{position:absolute;inset:0;width:100%;height:100%}
+#glow{filter:blur(9px);mix-blend-mode:screen;opacity:.45;pointer-events:none}
+#knob,#strip,#power{position:absolute;border:1px solid var(--ink)}
+#knob{left:9.6%;top:0;width:13.6%;height:calc(5.2cqw + 1px);border-radius:4px 4px 0 0;background:repeating-linear-gradient(90deg,transparent 0 7px,#24231f55 7px 8px),#d9583f}
+#strip{left:30%;top:2.2cqw;width:60%;height:calc(3cqw + 1px);border-radius:6px 6px 0 0;background:var(--ink);color:#b9b4a6;display:flex;justify-content:space-between;align-items:center;padding:0 4%;font-size:clamp(8px,1.5vw,13px);line-height:1}
+#power{left:-6px;top:15%;width:6px;height:8%;background:#d9583f;border-right:0;border-radius:2px 0 0 2px}
+#dock{margin:0 1.6%;height:2.6cqw;border:1px solid var(--ink);border-top:0;border-radius:0 0 6px 6px}
+#info{display:flex;flex-wrap:wrap;gap:2px 20px;margin:18px 0 6px;color:var(--dim)}
+#info b{color:var(--ink);font-weight:600}
+#cards{display:flex;gap:8px;padding-top:14px}
+.card{flex:1;max-width:84px;height:92px;border:1px solid var(--ink);border-radius:3px;background:#fffdf7;color:var(--ink);font-family:inherit;font-weight:600;font-size:20px;line-height:1.2;text-align:left;cursor:pointer;padding:8px 10px;display:flex;flex-direction:column;justify-content:space-between}
+.card span{font-size:24px;align-self:flex-end}
+.card.red{color:var(--red)}.card.on{transform:translateY(-12px);background:var(--ink);color:var(--bg);border-color:var(--ink)}.card.on.red{color:#ff8d84}.card.off{opacity:.4}
+.row{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;margin-top:12px}
+.row>span{width:76px;color:var(--dim)}
+button.b{border:0;background:none;color:var(--ink);font:inherit;padding:3px 0;cursor:pointer}
+button.b::before{content:"[ "}button.b::after{content:" ]"}
+button.b:hover:not(:disabled){background:var(--ink);color:var(--bg)}
+button.play{color:var(--blue);font-weight:700}button.disc{color:var(--red);font-weight:700}
+select{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:3px;padding:3px 6px;max-width:100%}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+button:disabled{opacity:.4;cursor:default}
+label{cursor:pointer}input{accent-color:var(--ink)}
+#stat{font-style:normal;color:var(--dim)}.live #sim{display:none}
+#err{color:var(--red);white-space:pre-wrap}
+@media (max-width:600px){#cards{gap:4px}.card{padding:5px;height:76px;font-size:16px}.row>span{width:100%}}
+</style>
+<main>
+<h1><i>~/garden/balatro-bar $</i> <b>preview</b> <i>--size 52x16</i></h1>
+<div id="clock"><div id="knob"></div><div id="strip" aria-hidden="true"><span>&#8722;</span><span>Ulanzi</span><span>+</span></div>
+<div id="body"><i id="power"></i><div id="screen"><div id="glass"><canvas id="led" width="1040" height="320"></canvas><canvas id="glow" width="52" height="16"></canvas></div><small style="left:1.8%">U-Clock TC002</small><small style="right:1.8%">Pixbar</small></div></div>
+<div id="dock"></div></div>
+<div id="err" role="alert"></div>
+<div class="row"><span>Showing</span><select id="src" aria-label="Source"><option value="sim">Pretend game</option><option value="live">Real Balatro</option></select><em id="stat"></em></div>
+<div id="sim">
+<div id="info"></div>
+<div id="cards"></div>
+<div class="row"><button class="b play" id="play">Play hand</button><button class="b disc" id="disc">Discard</button><button class="b" id="auto">Watch it play</button><button class="b" id="reset">New run</button></div>
+<div class="row"><span>Jokers</span><label><input type="checkbox" id="j1" checked> Joker, +4 mult</label><label><input type="checkbox" id="j2"> Banner, +30 chips per discard left</label><label><input type="checkbox" id="j3"> Cavendish, X3 mult</label></div>
+<div class="row"><span>Jump to</span><button class="b" data-s="flame">Flaming hand</button><button class="b" data-s="big">Monster hand</button><button class="b" data-s="huge">Absurd hand</button><button class="b" data-s="boss">Boss intro</button><button class="b" data-s="beaten">Blind beaten</button><button class="b" data-s="pack">Open pack</button><button class="b" data-s="joker">Buy a joker</button><select id="jk" aria-label="Which joker"></select><button class="b" data-s="shop">Shop</button><button class="b" data-s="menu">Title screen</button><button class="b" data-s="over">Game over</button></div>
+<div class="row"><span>Refresh</span><select id="fps" aria-label="Refresh rate"><option value="8">8 per second (factory firmware)</option><option value="60">60 per second (would need custom firmware)</option></select></div>
+</div>
+</main>
+<script src="fengari-web.js"></script>
+<script>
+const $=id=>document.getElementById(id), W=52,H=16;
+/* ---------- run bar.lua in the browser ---------- */
+const {lua,lauxlib,lualib,to_luastring,to_jsstring}=fengari, L=lauxlib.luaL_newstate(); lualib.luaL_openlibs(L);
+function fail(){const m=to_jsstring(lua.lua_tostring(L,-1));lua.lua_settop(L,0);$('err').textContent='bar.lua: '+m;throw Error(m)}
+const push=v=>typeof v==='number'?lua.lua_pushnumber(L,v):lua.lua_pushstring(L,to_luastring(String(v)));
+function send(kind,data={}){lua.lua_getglobal(L,to_luastring('bar_event'));push(kind);lua.lua_newtable(L);
+  for(const k in data){push(data[k]);lua.lua_setfield(L,-2,to_luastring(k))}
+  if(lua.lua_pcall(L,2,0,0))fail()}
+const px=new Uint32Array(W*H);
+function frame(t){lua.lua_getglobal(L,to_luastring('bar_frame'));lua.lua_pushnumber(L,t);if(lua.lua_pcall(L,1,1,0))fail();
+  for(let i=0;i<W*H;i++){lua.lua_rawgeti(L,-1,i+1);px[i]=lua.lua_tonumber(L,-1);lua.lua_pop(L,1)}lua.lua_pop(L,1)}
+/* ---------- LED look ---------- */
+const led=$('led').getContext('2d'),glow=$('glow').getContext('2d'),gi=glow.createImageData(W,H);
+function paint(){led.fillStyle='#050506';led.fillRect(0,0,1040,320);
+  for(let i=0;i<W*H;i++){const c=px[i],r=c>>16&255,g=c>>8&255,b=c&255;
+    led.fillStyle=c?`rgb(${Math.max(r,14)},${Math.max(g,14)},${Math.max(b,15)})`:'#0e0e10';
+    led.fillRect(i%W*20+1.5,(i/W|0)*20+1.5,17,17);gi.data.set([r,g,b,255],i*4)}
+  glow.putImageData(gi,0,0)}
+/* frames sent by the real game (the mod posts them to serve.py exactly as it will to the clock) */
+let lastDraw=-1,liveAt=-1e9,seen=false;
+new EventSource('live').onmessage=e=>{const a=JSON.parse(e.data);if(a.length!==W*H)return;liveAt=performance.now();
+  if(!seen){seen=true;$('src').value='live'}if($('src').value==='live'){px.set(a);paint()}};
+function loop(ms){const live=performance.now()-liveAt<4000;$('stat').textContent=live?'Balatro is connected':'Balatro is not running';if(!live&&seen){seen=false;$('src').value='sim'}
+  document.body.classList.toggle('live',$('src').value==='live');if($('src').value==='live')return requestAnimationFrame(loop);const t=ms/1000,f=+$('fps').value;if(t-lastDraw>=1/f-.004){lastDraw=t;frame(t);paint()}requestAnimationFrame(loop)}
+/* ---------- pretend Balatro (real hand values and blind sizes) ---------- */
+const HANDS={'HIGH CARD':[5,1],'PAIR':[10,2],'TWO PAIR':[20,2],'3 OF A KIND':[30,3],'STRAIGHT':[30,4],'FLUSH':[35,4],'FULL HOUSE':[40,4],'4 OF A KIND':[60,7],'STR FLUSH':[100,8]};
+const BASE=[300,800,2000,5000,11000,20000,35000,50000];
+const RANK={11:'J',12:'Q',13:'K',14:'A'},chipsOf=r=>r===14?11:Math.min(r,10);
+let packs=0,g,scoreNow=0,run=0,busy=false,auto=false;
+const wait=ms=>{const id=run;return new Promise((ok,no)=>setTimeout(()=>id===run?ok():no('stale'),ms))};
+function evaluate(cs){const by={};cs.forEach(c=>(by[c.r]??=[]).push(c));const gs=Object.values(by).sort((a,b)=>b.length-a.length||b[0].r-a[0].r);
+  const fl=cs.length===5&&cs.every(c=>c.s===cs[0].s),rs=[...new Set(cs.map(c=>c.r))].sort((a,b)=>a-b);
+  const st=rs.length===5&&(rs[4]-rs[0]===4||rs.join()==='2,3,4,5,14'),n=gs.map(x=>x.length);
+  if(st&&fl)return['STR FLUSH',cs];if(n[0]===4)return['4 OF A KIND',gs[0]];if(n[0]===3&&n[1]===2)return['FULL HOUSE',cs];
+  if(fl)return['FLUSH',cs];if(st)return['STRAIGHT',cs];if(n[0]===3)return['3 OF A KIND',gs[0]];
+  if(n[0]===2&&n[1]===2)return['TWO PAIR',[...gs[0],...gs[1]]];if(n[0]===2)return['PAIR',gs[0]];return['HIGH CARD',gs[0]]}
+const picked=()=>g.hand.filter(c=>c.on);
+function blind(){const b=BASE[Math.min(7,g.ante-1)];
+  return[{blind:'SMALL BLIND',target:b,r:0,g:140,b:255,prize:3},{blind:'BIG BLIND',target:b*1.5,r:255,g:150,b:20,prize:4},
+    g.ante%2?{blind:'THE GOAD',target:b*2,r:225,g:80,b:165,prize:5,debuff:'♠',note:'spades score nothing'}:{blind:'THE WALL',target:b*4,r:150,g:80,b:215,prize:5,note:'extra large blind'}][g.stage]}
+function sync(){const b=g.b;scoreNow=g.score;send('state',{score:g.score,target:b.target,hands:g.hands,discards:g.discards,ante:g.ante,money:g.money,blind:b.blind,r:b.r,g:b.g,b:b.b})}
+function deal(){while(g.hand.length<8&&g.deck.length)g.hand.push(g.deck.pop());g.hand.sort((a,b)=>b.r-a.r)}
+function preview(){const p=picked();if(!p.length)return send('idle');const[n]=evaluate(p),h=HANDS[n];send('select',{name:n,level:1,chips:h[0],mult:h[1]})}
+function draw(){const b=g.b;$('info').innerHTML=`<span><b>${b.blind}</b>${b.note?' ('+b.note+')':''}</span><span>Score <b>${g.score.toLocaleString()}</b> of ${b.target.toLocaleString()}</span><span>Hands <b>${g.hands}</b></span><span>Discards <b>${g.discards}</b></span><span>Money <b>$${g.money}</b></span><span>Ante <b>${g.ante}</b></span>`;
+  $('cards').replaceChildren(...g.hand.map(c=>{const e=document.createElement('button');e.className='card'+('♥♦'.includes(c.s)?' red':'')+(c.on?' on':'')+(b.debuff===c.s?' off':'');
+    e.innerHTML=(RANK[c.r]||c.r)+'<span>'+c.s+'</span>';e.setAttribute('aria-pressed',!!c.on);e.onclick=()=>{if(busy||(!c.on&&picked().length>4))return;c.on=!c.on;draw();preview()};return e}));
+  $('play').disabled=busy||!picked().length;$('disc').disabled=busy||!picked().length||!g.discards;$('auto').textContent=auto?'Stop':'Watch it play'}
+function startBlind(){g.b=blind();g.score=0;g.hands=4;g.discards=3;g.deck=[];for(const s of'♠♥♣♦')for(let r=2;r<15;r++)g.deck.push({r,s});
+  for(let i=51;i>0;i--){const j=Math.random()*(i+1)|0;[g.deck[i],g.deck[j]]=[g.deck[j],g.deck[i]]}g.hand=[];deal();sync();send('blind');draw()}
+/* score one hand: base, then each card, then each joker, speeding up like the game */
+async function tally(name,chips,mult,steps,level=1){send('select',{name,level,chips,mult});await wait(500);let gap=430;
+  for(const[k,v]of steps){if(k==='chips')chips+=v;else if(k==='mult')mult+=v;else mult*=v;
+    send('step',{chips,mult,label:k==='x'?'X'+v:'+'+v,side:k});await wait(gap);gap=Math.max(170,gap*.93)}
+  await wait(400);const gain=Math.floor(chips*mult),from=scoreNow;send('total',{gain});await wait(1250);
+  for(let i=1;i<=15;i++){send('state',{score:from+Math.floor(gain*i/15),left:Math.floor(gain*(1-i/15))});await wait(33)}
+  await wait(900);return gain}
+async function play(){const p=picked();if(busy||!p.length)return;busy=true;const[n,sc]=evaluate(p),h=HANDS[n];g.hands--;sync();draw();
+  const steps=p.filter(c=>sc.includes(c)&&c.s!==g.b.debuff).map(c=>['chips',chipsOf(c.r)]);
+  if($('j1').checked)steps.push(['mult',4]);if($('j2').checked&&g.discards)steps.push(['chips',30*g.discards]);if($('j3').checked)steps.push(['x',3]);
+  const gain=await tally(n,h[0],h[1],steps);g.score+=gain;g.best=Math.max(g.best,gain);g.hand=g.hand.filter(c=>!c.on);deal();draw();
+  if(g.score>=g.b.target){const prize=g.b.prize+g.hands;send('beaten',{prize});await wait(2600);g.money+=prize;sync();send('shop');draw();await wait(2200);
+    if(++g.stage>2){g.stage=0;g.ante++}startBlind();await wait(1900);sync();send('idle')}
+  else if(!g.hands){send('gameover',{best:g.best});draw();await wait(7000);newRun();return}
+  else{sync();send('idle')}
+  busy=false;draw()}
+function discard(){if(busy||!g.discards||!picked().length)return;send('discard');g.discards--;g.hand=g.hand.filter(c=>!c.on);deal();sync();send('idle');draw()}
+async function newRun(){run++;busy=true;g={ante:1,stage:0,money:4,best:0};startBlind();try{await wait(1900);send('idle');busy=false;draw()}catch{}}
+/* autoplay: choose the best 5 or fewer cards, showing a few options first */
+function bestPick(){let best=[],top=-1;for(let m=1;m<256;m++){const c=g.hand.filter((_,i)=>m>>i&1);if(c.length>5)continue;const[n,s]=evaluate(c),h=HANDS[n];
+  const v=(h[0]+s.reduce((a,x)=>a+(x.s===g.b.debuff?0:chipsOf(x.r)),0))*h[1]-c.length*.01;if(v>top){top=v;best=c}}return best}
+async function autoplay(){while(auto){if(busy){await wait(200);continue}
+  g.hand.forEach(c=>c.on=false);draw();send('idle');await wait(900);
+  for(const c of bestPick()){if(!auto||busy)break;c.on=true;draw();preview();await wait(320)}
+  if(!auto)break;await wait(900);if(auto)await play()}}
+const quiet=p=>p.catch(e=>{if(e!=='stale')throw e});
+/* jump-to scenes: a throwaway blind, then back to your game */
+async function scene(s){run++;auto=false;busy=true;draw();
+  const st=(o)=>(scoreNow=o?.score||0,send('state',{score:0,target:2000,hands:3,discards:2,ante:3,money:23,blind:'SMALL BLIND',r:0,g:140,b:255,...o}));
+  if(s==='flame'){st({score:450});await tally('FLUSH',35,4,[['chips',11],['chips',10],['chips',10],['chips',9],['chips',7],['mult',4],['chips',30],['mult',12],['x',3]]);send('beaten',{prize:6});await wait(2600)}
+  if(s==='big'){st({target:5000,r:255,g:150,b:20});await tally('FULL HOUSE',190,20,[['chips',10],['chips',10],['chips',10],['chips',8],['chips',8],['mult',15],['x',3],['chips',120],['x',2],['x',4],['x',3]],7);send('beaten',{prize:8});await wait(2600)}
+  if(s==='huge'){st({target:100000,r:150,g:80,b:215});await tally('4 OF A KIND',540,55,[['chips',11],['chips',11],['mult',40],['x',3],['x',2],['chips',250],['x',4],['x',3],['x',5],['x',10],['x',10],['x',12],['x',15]],17);send('beaten',{prize:9});await wait(2600)}
+  if(s==='boss'){st({target:8000,blind:'THE WALL',r:150,g:80,b:215});send('blind');await wait(3500)}
+  if(s==='beaten'){st({score:2300});send('beaten',{prize:7});await wait(3500)}
+  if(s==='pack'){st();const k=['Arcana','Celestial','Buffoon','Standard','Spectral'][packs++%5];send('pack',{pack:k,n:k==='Buffoon'||k==='Spectral'?2:packs%2?3:5});await wait(4200)}
+  if(s==='joker'){const k=$('jk');st();send('shop');await wait(350);const n=k.value;send('joker',{name:n});k.selectedIndex=(k.selectedIndex+1)%k.length;await wait(4600)}
+  if(s==='shop'){st();send('shop');await wait(3500)}
+  if(s==='menu'){send('menu');await wait(7000)}
+  if(s==='over'){st({score:1200});send('gameover',{best:840});await wait(9000)}
+  busy=false;if(g.score>=g.b.target||!g.hands)return newRun();if(g.hand.length<8)deal();sync();draw();preview()}
+$('play').onclick=()=>quiet(play());$('disc').onclick=discard;$('reset').onclick=()=>{auto=false;newRun()};
+$('auto').onclick=()=>{auto=!auto;draw();if(auto)quiet(autoplay())};
+document.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>quiet(scene(b.dataset.s)));
+fetch('bar.lua',{cache:'no-store'}).then(r=>r.text()).then(src=>{if(lauxlib.luaL_dostring(L,to_luastring(src)))fail();
+  // the list of jokers comes straight from bar.lua, plus a few that use the shared animation
+  const own=[...src.matchAll(/JK\["([^"]+)"\] = /g)].map(m=>m[1]).sort();
+  for(const[l,a]of[['Has its own',own],['Shared one',['Half Joker','Delayed Gratification','Certificate',"Driver's License"]]]){const g=document.createElement('optgroup');g.label=l;a.forEach(n=>g.append(new Option(n)));$('jk').append(g)}
+  $('jk').onchange=()=>quiet(scene('joker'));
+  newRun();requestAnimationFrame(loop)})
+ .catch(e=>$('err').textContent||=String(e)+'  (open this through ./preview.sh, not by double-clicking)');
+</script></html>

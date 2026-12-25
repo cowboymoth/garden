@@ -1,0 +1,10 @@
+# Tells Lovely (the mod loader) to add our starter code to the end of the game's main.lua.
+[manifest]
+version = "1.0.0"
+priority = 0
+
+[[patches]]
+[patches.copy]
+target = "main.lua"
+position = "append"
+sources = ["loader.lua"]
