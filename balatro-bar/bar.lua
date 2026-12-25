@@ -687,6 +687,29 @@ JK["DNA"] = function(t)
     if x % 3 == 0 then local k = floor(x/3) % 4; seg(x, y1, x, y2, 1, ({RED,GREEN,GOLD,BLUE})[k+1], 0.45) end
     px(x, y1, z > 0 and SKY or {50,110,170}); px(x, y1+1, z > 0 and SKY or {50,110,170}); px(x, y2, z < 0 and PINK or {150,70,100}); px(x, y2+1, z < 0 and PINK or {150,70,100}) end
 end
+JK["Supernova"] = function(t)
+  stars(t, 0)
+  if t < 1.1 then                                                    -- swells up, then falls in on itself
+    local r = t < 0.75 and 2.5 + t*5 + sin(t*22)*0.5 or 6.2*(1 - ((t-0.75)/0.35)^2) + 0.6
+    local hot = clamp(t/0.75); local c = t < 0.75 and mix({255,225,120}, {255,90,40}, hot) or mix({255,90,40}, WHITE, clamp((t-0.75)*4))
+    disc(26, 7.5, r+1.6, c, 0.3); disc(26, 7.5, r, c); disc(26, 7.5, r*0.5, mix(c, WHITE, 0.55))
+    return
+  end
+  local s = t - 1.1
+  for y = 0, H-1 do for x = 0, W-1 do                                -- glowing cloud behind two shockwaves
+    local dx, dy = x-26, (y-7.5)*1.25; local d, a = sqrt(dx*dx + dy*dy), math.atan(dy/(dx+0.01))
+    local edge = s*30 + sin(a*6)*1.5
+    if d < edge then
+      local v = 0.5 + 0.5*sin(d*0.55 - t*5 + sin(a*4 + t)*1.6)
+      px(x, y, mix({120,40,220}, mix({255,60,120}, {255,190,70}, v), clamp(1.2 - d/24)), (0.25 + 0.5*v)*clamp(1.5 - s*0.55))
+    end
+    if abs(d - edge) < 1.3 then px(x, y, WHITE, clamp(1.3 - s)) end
+    if abs(d - s*17) < 0.9 then px(x, y, SKY, clamp(1.4 - s)) end
+  end end
+  for i = 1, 22 do local a = i*2.4; local q = s*(16 + rnd(i)*26); px(26 + cos(a)*q, 7.5 + sin(a)*q*0.7, i % 2 == 0 and GOLD or WHITE, clamp(1.5 - s)) end
+  if s > 0.35 then local k = clamp((s-0.35)/0.4); jok(18, 0, 1, function(c) return mix(WHITE, c, k), k end) end   -- and guess who's in there
+  flash(1.3 - s/0.22)
+end
 local DIPPER = { {5,4}, {13,2}, {20,5}, {27,7}, {29,13}, {42,13}, {44,6} }
 JK["Constellation"] = function(t)
   stars(t, 0)
@@ -736,7 +759,7 @@ end
 local BEAT = { ["Gros Michel"]=0.44, ["Cavendish"]=0.44, ["Oops! All 6s"]=0.95, ["Rocket"]=0.8, ["Mr. Bones"]=0.68, ["Ice Cream"]=0.5,
   ["Vampire"]=1.34, ["Wee Joker"]=1.34, ["Invisible Joker"]=1.54, ["Popcorn"]=0.4, ["Egg"]=1.09, ["Burglar"]=1.29, ["Golden Joker"]=0.79,
   ["8 Ball"]=1.34, ["Stuntman"]=0.54, ["Brainstorm"]=0.6, ["Diet Cola"]=0.79, ["Glass Joker"]=0.94, ["Bull"]=0.79, ["Misprint"]=1.69,
-  ["Acrobat"]=1.59, ["Obelisk"]=0.99, ["Photograph"]=0.69, ["Ramen"]=0.4, ["Blueprint"]=1.4, ["Constellation"]=0.7 }
+  ["Acrobat"]=1.59, ["Obelisk"]=0.99, ["Photograph"]=0.69, ["Ramen"]=0.4, ["Blueprint"]=1.4, ["Constellation"]=0.7, ["Supernova"]=1.09 }
 local OVER = { ["Ride the Bus"]=2.05, ["Rocket"]=1.9, ["Space Joker"]=2.2, ["Glass Joker"]=2.15 }   -- these leave the screen, so stop there
 -- real seconds since he got it -> the animation's own clock, or nil when it's over
 function jk_clock(name, s)
