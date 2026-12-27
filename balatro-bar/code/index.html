@@ -156,5 +156,5 @@ fetch('bar.lua',{cache:'no-store'}).then(r=>r.text()).then(src=>{if(lauxlib.luaL
   for(const[l,a]of[['Has its own',own],['Shared one',['Half Joker','Delayed Gratification','Certificate',"Driver's License"]]]){const g=document.createElement('optgroup');g.label=l;a.forEach(n=>g.append(new Option(n)));$('jk').append(g)}
   $('jk').onchange=()=>quiet(scene('joker'));
   newRun();requestAnimationFrame(loop)})
- .catch(e=>$('err').textContent||=String(e)+'  (open this through ./preview.sh, not by double-clicking)');
+ .catch(e=>$('err').textContent||=String(e)+'  (open this with the Balatro Preview app or preview.sh, not by double-clicking)');
 </script></html>

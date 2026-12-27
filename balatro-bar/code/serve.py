@@ -2,12 +2,14 @@
    POST /api/custom?name=...  a screenful of pixels
    POST /api/switchDiyApp     "show that app now"
 The page listens on /live and draws whatever arrives."""
-import http.server, json, os, sys, threading
-# Options: --lan lets another computer on your Wi-Fi send to this fake clock; a number picks the port.
+import http.server, json, os, sys, threading, time
+# Options: --lan lets another computer on your Wi-Fi send to this fake clock; a number picks the port;
+# --auto-quit stops the server once no preview page has been open for 5 minutes.
 HOST = "0.0.0.0" if "--lan" in sys.argv else "127.0.0.1"
 PORT = next((int(a) for a in sys.argv[1:] if a.isdigit()), 8652)
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 new, latest, count = threading.Condition(), None, 0
+viewers, last_seen, IDLE = 0, time.time(), float(os.environ.get("BAR_IDLE", 300))
 
 class Clock(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *a): pass
@@ -26,6 +28,8 @@ class Clock(http.server.SimpleHTTPRequestHandler):
     def do_GET(self):
         if self.path != "/live": return super().do_GET()
         self.send_response(200); self.send_header("Content-Type", "text/event-stream"); self.end_headers()
+        global viewers, last_seen
+        with new: viewers += 1
         seen = count
         try:
             while True:
@@ -33,6 +37,13 @@ class Clock(http.server.SimpleHTTPRequestHandler):
                     new.wait_for(lambda: count != seen, 10); fresh, seen, frame = count != seen, count, latest
                 self.wfile.write(f"data: {frame}\n\n".encode() if fresh else b": still here\n\n"); self.wfile.flush()
         except OSError: pass
+        finally:
+            with new: viewers -= 1; last_seen = time.time()
+
+def auto_quit():
+    while viewers or time.time() - last_seen < IDLE: time.sleep(1)
+    os._exit(0)
+if "--auto-quit" in sys.argv: threading.Thread(target=auto_quit, daemon=True).start()
 
 class S(http.server.ThreadingHTTPServer): daemon_threads = True
 print(f"http://localhost:{PORT}", flush=True)

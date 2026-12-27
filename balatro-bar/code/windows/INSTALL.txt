@@ -21,10 +21,16 @@ network as this PC.
      the quotes, and save:   address = "192.168.1.50",
 
 4. PLAY
-   - Start Balatro from Steam as usual. A text window opens beside the game;
-     that is Lovely. It should say "Balatro score bar: connected to ...".
+   - Press Play in Steam as usual, or use your normal Balatro shortcut.
+   - The first time, a text window opens beside the game; that is Lovely.
+     It should say "Balatro score bar: connected to ...".
+
+5. HIDE THE TEXT WINDOW (once step 4 works)
+   - In Steam, right-click Balatro > Properties > General > Launch Options
+     and type:   --disable-console
 
 IF IT DOESN'T WORK
+   - Turn the text window back on by clearing the Launch Options in step 5.
    - No text window: winmm.dll is in the wrong folder (step 1).
    - "did not start" or no score bar message: check the folder in step 2.
    - "can't reach": wrong address, or the clock is off or on other Wi-Fi.
